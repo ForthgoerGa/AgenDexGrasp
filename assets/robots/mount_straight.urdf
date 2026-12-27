@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="mount_straight">
+  <link name="lh_connector">
+    <visual>
+      <geometry>
+        <mesh filename="components/mount_straight/xarm7_quick_replace_linkerhand_l30/meshes/linkerhand_connector.STL" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="components/mount_straight/xarm7_quick_replace_linkerhand_l30/meshes/linkerhand_connector.STL" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.039" rpy="0 0 0" />
+      <mass value="0.3893" />
+      <inertia ixx="1.8e-4" ixy="0" ixz="0" iyy="1.9e-4" iyz="0" izz="2.3e-4" />
+    </inertial>
+  </link>
+</robot>

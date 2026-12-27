@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dg-assets"
+version = "0.1.0"
+description = "The trusted asset catalog tracks lineage, separates asset splits, and checks which embodiments qualify."
+requires-python = ">=3.11"
+dependencies = ["dg-contracts", "numpy"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.pyi", "py.typed"]

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="mount_quick">
+  <link name="Xhand_____SLDASM">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="components/mount_quick/xarm7_quick_replace_xhandPRO/meshes/base_link.STL" />
+      </geometry>
+      <material>
+        <color rgba="0.82352941 0.87058824 0.98039216 1.00000000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="components/mount_quick/xarm7_quick_replace_xhandPRO/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0501712 0.0581654 0.0000145" rpy="0 0 0" />
+      <mass value="0.4428072" />
+      <inertia ixx="0.0002726" ixy="0" ixz="0" iyy="0.0002431" iyz="0.0000201" izz="0.0002042" />
+    </inertial>
+  </link>
+</robot>

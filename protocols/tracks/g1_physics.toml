@@ -1,0 +1,7 @@
+[tracks.G1]
+description = "Privileged live geometry and poses with per-episode handles. A nonempty object velocity snapshot enables the g1_physics sensor."
+physics_fields = [
+    "hand_upward_force_n", "hand_net_force_n", "hand_contact_targets",
+    "mass_kg", "linear_velocity_m_s", "external_support_n", "fixture_contact_n",
+    "link_contact_forces_n",
+]

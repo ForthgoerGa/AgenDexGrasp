@@ -1,0 +1,29 @@
+[tracks.G0]
+description = "Initial settled object geometry and poses at obs_seq==0 only; proprioception thereafter."
+allow_privileged_geometry = true
+pose_updates = "initial_only"
+
+[tracks.G1]
+description = "Causal live object geometry and poses with randomized per-episode anonymous handles."
+allow_privileged_geometry = true
+pose_updates = "causal_live"
+
+[tracks.V_M]
+description = "Calibrated RGB-D, proprioception, and target mask handle; no ground-truth poses."
+allow_privileged_geometry = false
+pose_updates = "none"
+
+[tracks.V_L]
+description = "Calibrated RGB-D, proprioception, and natural language instruction."
+allow_privileged_geometry = false
+pose_updates = "none"
+
+[tracks.REAL]
+description = "Physical hardware sensor streams with optional wrist force/tactile summary."
+allow_privileged_geometry = false
+pose_updates = "none"
+
+[tracks.PC0]
+description = "Single-view visible target and environment XYZ in world metres at reset, separated by simulator instance. Proprioception only after the first frame."
+allow_privileged_geometry = false
+pose_updates = "none"

@@ -1,0 +1,56 @@
+"""Bind each evaluation to a fixed policy, roster, geometry and scoring code."""
+from pathlib import Path
+import hashlib, json, sys
+from datetime import datetime,timezone
+LOCK=Path('frozen.json')
+VERSION=Path('@SIM_ROOT@/VERSION')
+HANDS=('XHand','Shadow','Wuji')
+WINDOW=[1872,2000]
+def sha(path):
+ return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+def files():
+ names='release.py evaluate.py audit.py stats.py agent.py worker.py inputs.py rawpool.py scene.py motor.py physics_start.py physics.kit rig.py kit.sh python.sh launch.sh policy.py arm.py pads.py features.py geom.py grip20_shape.py judge.py axis.npz bound.npz fit.py n0645.py n0705.py n0725.py pinch.py segment.py four_agent.py five_agent.py six_agent.py seven_agent.py eight_agent.py'.split()
+ src='../../../cross_a077_tri/'
+ names+=[src+s for s in ['tri.json','code/a055.json','fit/rig0.pkl','fit/rig8.pkl','fit/rig16.pkl']]
+ names.extend(['../../../fg_roles_v2/judge.py',str(VERSION)])
+ for s in ('train','test'):
+  names.extend(['../'+s+'/'+p for p in ('manifest.json','panel.jsonl')])
+ return {k:sha(k) for k in names}
+def roster():
+ a,b=sets=[list(map(json.loads,open('../'+s+'/panel.jsonl'))) for s in ('train','test')]
+ assert [len(a),len(b)]==[8000,2000]
+ for k in ('sha','family','id'):
+  x,y=[set(r[k] for r in rows) for rows in sets]
+  assert not x&y
+  if k!='family':assert len(x)+len(y)==10000
+ for s,rows in zip(('train','test'),sets):
+  d=Path('..')/s
+  for k,v in json.loads((d/'manifest.json').read_text())['hashes'].items():assert sha(d/k)==v
+  for r in rows:
+   x=r['length'];a0=(.5-r['fraction'])*x;gap=min(.006,.03*x)
+   assert r['status']=='visual_review_v3' and r['axis'] in [[-1,0,0],[1,0,0]]
+   assert abs(a0+gap-r['grip_min_m'])<1e-8 and abs(a0-gap-r['protected_max_m'])<1e-8
+ assert sha('judge.py')==sha('../../../fg_roles_v2/judge.py')
+ def info(rows):return dict(objects=len(rows),categories=len({r['cat'] for r in rows}),families=len({r['family'] for r in rows}))
+ return dict(train=info(a[:128]),test=info(b[slice(*WINDOW)]))
+def verify(h=None,lo=None,hi=None,budget=None):
+ m=json.loads(LOCK.read_text())
+ assert files()==m['sha256'] and m['test_range']==WINDOW
+ if lo is not None:assert [lo,hi]==WINDOW
+ if h is not None:
+  assert m['hands'][h]['budget']==budget
+  return m['hands'][h]['policy']
+ return m
+if __name__=='__main__':
+ if len(sys.argv)==1:
+  print(roster())
+  if LOCK.exists():verify();print('verified',sha(LOCK))
+ else:
+  assert not LOCK.exists() and not list(Path('assets').glob('test*.npz'))
+  pairs=[s.split(',') for s in sys.argv[1:]]
+  assert len(pairs)==3
+  hands={h:dict(policy=p,budget=int(b),training_folder=d) for h,(p,b,d) in zip(HANDS,pairs)}
+  m=dict(utc=datetime.now(timezone.utc).isoformat(),isaac_sim=VERSION.read_text().strip(),backend='Kit / CPU PhysX TGS, 480 Hz',inputs='object XYZ, environment XYZ, robot joint positions, fixed calibration',train_range=[0,128],test_range=WINDOW,roster=roster(),hands=hands,sha256=files())
+  with LOCK.open('x') as f:json.dump(m,f,indent=2)
+  verify()
+  print(sha(LOCK))

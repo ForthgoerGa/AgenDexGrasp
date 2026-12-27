@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "canonical_chain": {
+    "arm_joints": [
+      {"name": "joint1", "origin_xyz_m": [0.0, 0.0, 0.267], "axis": [0, 0, 1], "limit_rad": [-6.28, 6.28]},
+      {"name": "joint2", "origin_xyz_m": [0.0, 0.0, 0.0], "axis": [0, 1, 0], "limit_rad": [-2.059, 2.0944]},
+      {"name": "joint3", "origin_xyz_m": [0.0, 0.0, 0.293], "axis": [0, 0, 1], "limit_rad": [-6.28, 6.28]},
+      {"name": "joint4", "origin_xyz_m": [0.0525, 0.0, 0.0], "axis": [0, 1, 0], "limit_rad": [-0.19198, 3.927]},
+      {"name": "joint5", "origin_xyz_m": [0.0775, 0.0, 0.3425], "axis": [0, 0, 1], "limit_rad": [-6.28, 6.28]},
+      {"name": "joint6", "origin_xyz_m": [0.0, 0.0, 0.0], "axis": [0, 1, 0], "limit_rad": [-1.69297, 3.14159]},
+      {"name": "joint7", "origin_xyz_m": [0.076, 0.0, 0.097], "axis": [0, 0, 1], "limit_rad": [-6.28, 6.28]}
+    ],
+    "palm_offset_m": [0.0, 0.0, 0.12],
+    "hand_joints": [
+      {"suffix": "hand_thumb_bend_joint", "limit_rad": [0.0, 1.8326]},
+      {"suffix": "hand_thumb_rota_joint1", "limit_rad": [-0.7, 1.5708]},
+      {"suffix": "hand_thumb_rota_joint2", "limit_rad": [0.0, 1.5708]},
+      {"suffix": "hand_index_bend_joint", "limit_rad": [-0.1745, 0.1745]},
+      {"suffix": "hand_index_joint1", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_index_joint2", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_mid_joint1", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_mid_joint2", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_ring_joint1", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_ring_joint2", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_pinky_joint1", "limit_rad": [0.0, 1.9199]},
+      {"suffix": "hand_pinky_joint2", "limit_rad": [0.0, 1.9199]}
+    ]
+  },
+  "ready_v1": ["xarm7_xhand_2camfe_right", "xarm7_xhand_2camfe_left"],
+  "staging": [
+    "xarm7_xhand_3camfe_left",
+    "xarm7_leap_right",
+    "xarm7_wuji_left",
+    "xarm7_shadow_right_40l",
+    "xarm7_shadow_right_36l"
+  ],
+  "blocked": ["patro_xhand_095_right", "allegro_floating"]
+}

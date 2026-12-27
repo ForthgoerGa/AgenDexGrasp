@@ -1,0 +1,64 @@
+environment_id = "tabletop_v1"
+split = "train"
+split_spec = "assets/splits/xhand_v1_spec.json"
+tracks = ["G0", "G1", "PC0"]
+control_hz = 120.0
+settle_steps = 240
+work_surface_z_m = 0.0
+work_surface_xy_m = [[0.12, -0.50], [0.94, 0.50]]
+
+[installation]
+base_z_m = -0.10
+dual_half_spacing_m = 0.36
+dual_yaw_deg = 60.0
+left_hand = "same"
+arm_home_rad = [-0.41499271, -0.72507228, -0.2062358, 0.82642338, -0.13518598, 1.54091101, -0.56547571]
+
+[installation.finger_home_rad]
+xhand = [1.12, 0.42, 0.22, -0.05, 0.25, 0.23, 0.19, 0.18, 0.22, 0.23, 0.28, 0.3]
+shadow = [0.0, 0.21, 0.17, 0.09, 0.0, 0.21, 0.17, 0.09, 0.0, 0.23, 0.19, 0.1, 0.04, 0.0, 0.25, 0.2, 0.1, 0.75, 0.38, 0.0, 0.15, 0.12]
+
+[physics]
+gravity_z_m_s2 = -9.81
+floor_center_m = [0.33, 0.0, -0.55]
+floor_size_m = [60.0, 60.0, 0.04]
+static_friction = 0.85
+dynamic_friction = 0.75
+pad_static_friction = 1.23
+pad_dynamic_friction = 1.15
+restitution = 0.0
+
+[samples]
+T1 = ["bottle", "mug", "cellphone", "bowl"]
+T3 = ["clutter12", "clutter20"]
+T5 = ["multi2", "multi3", "multi4", "multi5", "multi6"]
+T6 = ["carrier", "handle_free"]
+
+[pc0]
+width_px = 640
+height_px = 480
+vertical_fov_deg = 78.0
+near_m = 0.08
+far_m = 3.3
+yaw_jitter_rad = 0.09
+roll_jitter_rad = 0.065
+margin_px = 6
+mount_xy_ranges_m = [
+  [[1.01, 1.12], [-0.445, -0.365]],
+  [[1.01, 1.12], [-0.285, -0.205]],
+  [[1.01, 1.12], [-0.115, -0.045]],
+  [[1.01, 1.12], [0.045, 0.115]],
+  [[1.01, 1.12], [0.205, 0.285]],
+  [[1.01, 1.12], [0.365, 0.445]],
+  [[0.73, 0.76], [-0.68, -0.6]],
+  [[0.81, 0.84], [-0.64, -0.56]],
+  [[0.9, 0.93], [-0.68, -0.6]],
+  [[0.73, 0.76], [0.6, 0.68]],
+  [[0.81, 0.84], [0.56, 0.64]],
+  [[0.9, 0.93], [0.6, 0.68]],
+]
+tilt_deg_height_m = [
+  [[38.0, 48.0], [0.43, 0.64]],
+  [[49.0, 56.0], [0.46, 0.65]],
+  [[57.0, 65.0], [0.53, 0.66]],
+]

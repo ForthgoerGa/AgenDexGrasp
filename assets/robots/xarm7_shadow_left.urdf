@@ -1,0 +1,970 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="xarm7_shadow_left">
+  <link name="link_base">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.021131 0.0016302 0.056488" />
+      <mass value="0.88556" />
+      <inertia ixx="0.0030595" ixy="-0.00012259" ixz="-0.00062705" iyy="0.0037783" iyz="-0.00027023" izz="0.0020125" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/00_link_base.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/01_link_base.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="link1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0002 -0.03578 -0.006443" />
+      <mass value="2.507" />
+      <inertia ixx="0.0056406" ixy="-3e-05" ixz="-1.7e-06" iyy="0.003777" iyz="0.0005894" izz="0.0045654" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/02_link1.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/03_link1.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint1" type="revolute">
+    <origin rpy="0.0025586020201444626 -0.002476606983691454 -3.168329158143024e-06" xyz="-0.0022039751056581736 -0.0007005815277807415 0.2636098265647888" />
+    <parent link="link_base" />
+    <child link="link1" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="50" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.14" />
+    <dynamics damping="10" friction="1" />
+  </joint>
+  <link name="link2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00022 0.13322 0.02018" />
+      <mass value="2.2812" />
+      <inertia ixx="0.014141" ixy="-1.46e-05" ixz="-1.97e-05" iyy="0.0054715" iyz="0.004761" izz="0.011189" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/04_link2.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/05_link2.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint2" type="revolute">
+    <origin rpy="1.5721749067306519 0.0024748272262513638 -0.0030197047162801027" xyz="-0.00017316830053459853 0.00033116075792349875 4.555296868602454e-07" />
+    <parent link="link1" />
+    <child link="link2" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="50" lower="-2.059" upper="2.0944" velocity="3.14" />
+    <dynamics damping="10" friction="1" />
+  </joint>
+  <link name="link3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0464 0.022 -0.00804" />
+      <mass value="2.0" />
+      <inertia ixx="0.004105" ixy="-0.0003006" ixz="-0.00073" iyy="0.0034706" iyz="-0.0003843" izz="0.0038088" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/06_link3.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/07_link3.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint3" type="revolute">
+    <origin rpy="-1.5701134204864502 0.003013994311913848 -0.0015557213919237256" xyz="0.0010841364273801446 0.293586790561676 0.0002007078001042828" />
+    <parent link="link2" />
+    <child link="link3" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="30" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.14" />
+    <dynamics damping="5" friction="1" />
+  </joint>
+  <link name="link4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0703 0.12318 0.0131" />
+      <mass value="2.1212" />
+      <inertia ixx="0.008728" ixy="-0.001837" ixz="0.0010806" iyy="0.0048968" iyz="0.0025029" izz="0.0080239" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/08_link4.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/09_link4.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint4" type="revolute">
+    <origin rpy="-1.5782642364501953 -0.001526714419014752 0.003813103772699833" xyz="0.05282527208328247 0.0003467123315203935 -1.1017797305612476e-06" />
+    <parent link="link3" />
+    <child link="link4" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="30" lower="-0.19198" upper="3.927" velocity="3.14" />
+    <dynamics damping="5" friction="1" />
+  </joint>
+  <link name="link5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000192 -0.014597 -0.02198" />
+      <mass value="1.36" />
+      <inertia ixx="0.0048876" ixy="1.13e-05" ixz="-3.8e-06" iyy="0.0041832" iyz="-7.5e-06" izz="0.001731" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/10_link5.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/11_link5.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint5" type="revolute">
+    <origin rpy="-1.5663599967956543 0.00383954681456089 -0.008244277909398079" xyz="0.0761491060256958 0.3433822989463806 0.001526075298897922" />
+    <parent link="link4" />
+    <child link="link5" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="30" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.14" />
+    <dynamics damping="5" friction="1" />
+  </joint>
+  <link name="link6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.06824 -0.033418 0.00264" />
+      <mass value="1.345" />
+      <inertia ixx="0.001624" ixy="0.0003378" ixz="0.0002439" iyy="0.0017304" iyz="-0.0001153" izz="0.002288" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/12_link6.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="White" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/13_link6.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint6" type="revolute">
+    <origin rpy="-1.587185025215149 -0.008248893544077873 9.176050662063062e-05" xyz="-1.4519026990456041e-05 0.0010333184618502855 -1.6935382518568076e-05" />
+    <parent link="link5" />
+    <child link="link6" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="20" lower="-1.69297" upper="3.141592653589793" velocity="3.14" />
+    <dynamics damping="2" friction="1" />
+  </joint>
+  <link name="link7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0.0036 -0.01325" />
+      <mass value="0.17" />
+      <inertia ixx="0.00011" ixy="0.0" ixz="-0.0" iyy="8.95e-05" iyz="2.9e-06" izz="0.00018" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/14_link7.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="Silver" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/arm/15_link7.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="left_joint7" type="revolute">
+    <origin rpy="1.5854771137237549 -0.00025583416572771966 -0.00021642379579134285" xyz="0.07678716629743576 -0.0967235341668129 -0.001324725104495883" />
+    <parent link="link6" />
+    <child link="link7" />
+    <axis xyz="0 0 -1.0" />
+    <limit effort="20" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.14" />
+    <dynamics damping="2" friction="1" />
+  </joint>
+  <link name="left_palm">
+    <inertial>
+      <origin rpy="-0.1679250647072471 0.04643268296615992 -1.542522903299366" xyz="0.006 0 0.036" />
+      <mass value="4.0" />
+      <inertia ixx="0.01" ixy="-0.0" ixz="0.0" iyy="0.01" iyz="-0.0" izz="0.0075" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/palm_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.011 -0.0085 0.042" />
+      <geometry>
+        <box size="0.062 0.007 0.090" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.002 0.0035 0.042" />
+      <geometry>
+        <box size="0.036 0.017 0.090" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.029 0.0035 0.082" />
+      <geometry>
+        <box size="0.026 0.017 0.010" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="-0.2 0 -0.25" xyz="0.0265 0.001 0.07" />
+      <geometry>
+        <box size="0.026 0.014 0.018" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0315 0.0085 0.005" />
+      <geometry>
+        <box size="0.021 0.027 0.016" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0.48" xyz="0.0125 0.015 0.013" />
+      <geometry>
+        <box size="0.022 0.005 0.032" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.011 0 0.089" />
+      <geometry>
+        <box size="0.018 0.024 0.004" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="-0.03 0 0.013" />
+      <geometry>
+        <box size="0.020 0.024 0.032" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_ffknuckle">
+    <inertial>
+      <origin rpy="-2.047545928289858 0.011364244606314553 -0.007128520828102848" xyz="0 0 0" />
+      <mass value="0.008" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.0005" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_knuckle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_knuckle_E3M5.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_FFJ4" type="revolute">
+    <parent link="left_palm" />
+    <child link="left_ffknuckle" />
+    <origin rpy="0 0 0" xyz="0.033 0 0.095" />
+    <axis xyz="0 -1.0 0" />
+    <limit effort="2" lower="-0.349065850399" upper="0.349065850399" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_ffproximal">
+    <inertial>
+      <mass value="0.014" />
+      <origin xyz="0 0 0.023" rpy="0 0.01131224126368007 -1.570526236591334" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_proximal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <cylinder length="0.040" radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_FFJ3" type="revolute">
+    <parent link="left_ffknuckle" />
+    <child link="left_ffproximal" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="-0.261799387799" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_ffmiddle">
+    <inertial>
+      <origin rpy="0 0 -1.570494235572534" xyz="0 0 0.011" />
+      <mass value="0.012" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_middle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.0125" />
+      <geometry>
+        <cylinder length="0.025" radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_FFJ2" type="revolute">
+    <parent link="left_ffproximal" />
+    <child link="left_ffmiddle" />
+    <origin rpy="0 0 0" xyz="0 0 0.045" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_ffdistal">
+    <inertial>
+      <mass value="0.01" />
+      <origin xyz="0 0 0.015" rpy="0 0.008484101780550713 -1.5705122358934482" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_FFJ1" type="revolute">
+    <parent link="left_ffmiddle" />
+    <child link="left_ffdistal" />
+    <origin rpy="0 0 0" xyz="0 0 0.025" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_fftip">
+    <inertial>
+      <mass value="0.001" />
+      <inertia ixx="0.0" ixy="-0.0" ixz="0.0" iyy="0.0" iyz="-0.0" izz="0.0" />
+    </inertial>
+  </link>
+  <joint name="left_FFtip" type="fixed">
+    <parent link="left_ffdistal" />
+    <child link="left_fftip" />
+    <origin rpy="0 0 0" xyz="0 0 0.026" />
+  </joint>
+  <link name="left_mfknuckle">
+    <inertial>
+      <origin rpy="-2.047545928289858 0.011364244606314553 -0.007128520828102848" xyz="0 0 0" />
+      <mass value="0.008" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.0005" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_knuckle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_knuckle_E3M5.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_MFJ4" type="revolute">
+    <parent link="left_palm" />
+    <child link="left_mfknuckle" />
+    <origin rpy="0 0 0" xyz="0.011 0 0.099" />
+    <axis xyz="0 -1.0 0" />
+    <limit effort="2" lower="-0.349065850399" upper="0.349065850399" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_mfproximal">
+    <inertial>
+      <mass value="0.014" />
+      <origin xyz="0 0 0.023" rpy="0 0.01131224126368007 -1.570526236591334" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_proximal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <cylinder length="0.040" radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_MFJ3" type="revolute">
+    <parent link="left_mfknuckle" />
+    <child link="left_mfproximal" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="-0.261799387799" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_mfmiddle">
+    <inertial>
+      <origin rpy="0 0 -1.570494235572534" xyz="0 0 0.012" />
+      <mass value="0.012" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_middle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.0125" />
+      <geometry>
+        <cylinder length="0.025" radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_MFJ2" type="revolute">
+    <parent link="left_mfproximal" />
+    <child link="left_mfmiddle" />
+    <origin rpy="0 0 0" xyz="0 0 0.045" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_mfdistal">
+    <inertial>
+      <mass value="0.01" />
+      <origin xyz="0 0 0.015" rpy="0 0.008484101780550713 -1.5705122358934482" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_MFJ1" type="revolute">
+    <parent link="left_mfmiddle" />
+    <child link="left_mfdistal" />
+    <origin rpy="0 0 0" xyz="0 0 0.025" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_mftip">
+    <inertial>
+      <mass value="0.001" />
+      <inertia ixx="0.0" ixy="-0.0" ixz="0.0" iyy="0.0" iyz="-0.0" izz="0.0" />
+    </inertial>
+  </link>
+  <joint name="left_MFtip" type="fixed">
+    <parent link="left_mfdistal" />
+    <child link="left_mftip" />
+    <origin rpy="0 0 0" xyz="0 0 0.026" />
+  </joint>
+  <link name="left_rfknuckle">
+    <inertial>
+      <origin rpy="-2.047545928289858 0.011364244606314553 -0.007128520828102848" xyz="0 0 0" />
+      <mass value="0.008" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.0005" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_knuckle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_knuckle_E3M5.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_RFJ4" type="revolute">
+    <parent link="left_palm" />
+    <child link="left_rfknuckle" />
+    <origin rpy="0 0 0" xyz="-0.011 0 0.095" />
+    <axis xyz="0 1.0 0" />
+    <limit effort="2" lower="-0.349065850399" upper="0.349065850399" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_rfproximal">
+    <inertial>
+      <mass value="0.014" />
+      <origin xyz="0 0 0.023" rpy="0 0.01131224126368007 -1.570526236591334" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_proximal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <cylinder length="0.040" radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_RFJ3" type="revolute">
+    <parent link="left_rfknuckle" />
+    <child link="left_rfproximal" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="-0.261799387799" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_rfmiddle">
+    <inertial>
+      <origin rpy="0 0 -1.570494235572534" xyz="0 0 0.012" />
+      <mass value="0.012" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_middle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.0125" />
+      <geometry>
+        <cylinder length="0.025" radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_RFJ2" type="revolute">
+    <parent link="left_rfproximal" />
+    <child link="left_rfmiddle" />
+    <origin rpy="0 0 0" xyz="0 0 0.045" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_rfdistal">
+    <inertial>
+      <mass value="0.01" />
+      <origin xyz="0 0 0.015" rpy="0 0.008484101780550713 -1.5705122358934482" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_RFJ1" type="revolute">
+    <parent link="left_rfmiddle" />
+    <child link="left_rfdistal" />
+    <origin rpy="0 0 0" xyz="0 0 0.025" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_rftip">
+    <inertial>
+      <mass value="0.001" />
+      <inertia ixx="0.0" ixy="-0.0" ixz="0.0" iyy="0.0" iyz="-0.0" izz="0.0" />
+    </inertial>
+  </link>
+  <joint name="left_RFtip" type="fixed">
+    <parent link="left_rfdistal" />
+    <child link="left_rftip" />
+    <origin rpy="0 0 0" xyz="0 0 0.026" />
+  </joint>
+  <link name="left_lfmetacarpal">
+    <inertial>
+      <origin rpy="0.22009092437605474 0.03873968912491095 -1.5475360912392935" xyz="-0.014 -0.001 0.014" />
+      <mass value="0.075" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0.9599 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/lf_metacarpal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0.9599 0" xyz="0.026986375 0 0.019" />
+      <geometry>
+        <box size="0.018 0.024 0.040" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_LFJ5" type="revolute">
+    <parent link="left_palm" />
+    <child link="left_lfmetacarpal" />
+    <origin rpy="0 -0.9599 0" xyz="-0.033 0 0.02071" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="0.785398163397" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_lfknuckle">
+    <inertial>
+      <origin rpy="-2.047545928289858 0.011364244606314553 -0.007128520828102848" xyz="0 0 0" />
+      <mass value="0.008" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.0005" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_knuckle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_knuckle_E3M5.obj" scale="1.0 -1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_LFJ4" type="revolute">
+    <parent link="left_lfmetacarpal" />
+    <child link="left_lfknuckle" />
+    <origin rpy="0 0.9599 0" xyz="0.05397275 0 0.03779463" />
+    <axis xyz="0 1.0 0" />
+    <limit effort="2" lower="-0.349065850399" upper="0.349065850399" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_lfproximal">
+    <inertial>
+      <mass value="0.014" />
+      <origin xyz="0 0 0.023" rpy="0 0.01131224126368007 -1.570526236591334" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_proximal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <cylinder length="0.040" radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_LFJ3" type="revolute">
+    <parent link="left_lfknuckle" />
+    <child link="left_lfproximal" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="-0.261799387799" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_lfmiddle">
+    <inertial>
+      <origin rpy="0 0 -1.570494235572534" xyz="0 0 0.012" />
+      <mass value="0.012" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_middle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.0125" />
+      <geometry>
+        <cylinder length="0.025" radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.025" />
+      <geometry>
+        <sphere radius="0.007" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_LFJ2" type="revolute">
+    <parent link="left_lfproximal" />
+    <child link="left_lfmiddle" />
+    <origin rpy="0 0 0" xyz="0 0 0.045" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_lfdistal">
+    <inertial>
+      <mass value="0.01" />
+      <origin xyz="0 0 0.015" rpy="0 0.008484101780550713 -1.5705122358934482" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/f_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_LFJ1" type="revolute">
+    <parent link="left_lfmiddle" />
+    <child link="left_lfdistal" />
+    <origin rpy="0 0 0" xyz="0 0 0.025" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2" lower="0" upper="1.57079632679" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_lftip">
+    <inertial>
+      <mass value="0.001" />
+      <inertia ixx="0.0" ixy="-0.0" ixz="0.0" iyy="0.0" iyz="-0.0" izz="0.0" />
+    </inertial>
+  </link>
+  <joint name="left_LFtip" type="fixed">
+    <parent link="left_lfdistal" />
+    <child link="left_lftip" />
+    <origin rpy="0 0 0" xyz="0 0 0.026" />
+  </joint>
+  <link name="left_thbase">
+    <inertial>
+      <mass value="0.01" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.011" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_THJ5" type="revolute">
+    <parent link="left_palm" />
+    <child link="left_thbase" />
+    <origin rpy="0.785398163397 0 1.57079632679" xyz="0.034 0.00858 0.029" />
+    <axis xyz="0 0 1.0" />
+    <limit effort="5.0" lower="-1.0471975512" upper="1.0471975512" velocity="4.0" />
+    <dynamics damping="0.2" />
+  </joint>
+  <link name="left_thproximal">
+    <inertial>
+      <mass value="0.016" />
+      <origin rpy="-0.00038200074542042885 0.001964001262623749 -0.3845075233557715" xyz="0 0 0.017" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 -1.57079632679" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/th_proximal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/th_proximal_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_THJ4" type="revolute">
+    <parent link="left_thbase" />
+    <child link="left_thproximal" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="0 1.0 0" />
+    <limit effort="3" lower="0.0" upper="1.2217304764" velocity="4.0" />
+    <dynamics damping="0.2" />
+  </joint>
+  <link name="left_thhub">
+    <inertial>
+      <mass value="0.002" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <sphere radius="0.010" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_THJ3" type="revolute">
+    <parent link="left_thproximal" />
+    <child link="left_thhub" />
+    <origin rpy="0 0 0" xyz="0 0 0.038" />
+    <axis xyz="0 1.0 0" />
+    <limit effort="2.0" lower="-0.209439510239" upper="0.209439510239" velocity="4.0" />
+    <dynamics damping="0.2" />
+  </joint>
+  <link name="left_thmiddle">
+    <inertial>
+      <mass value="0.016" />
+      <origin rpy="0.0020422013813581478 -0.013994456785840428 -0.006014625176093502" xyz="0 0 0.016" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 -1.57079632679" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/th_middle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/collision/th_middle_E3M5.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_THJ2" type="revolute">
+    <parent link="left_thhub" />
+    <child link="left_thmiddle" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="2.0" lower="-0.698131700798" upper="0.698131700798" velocity="2.0" />
+    <dynamics damping="0.1" />
+  </joint>
+  <link name="left_thdistal">
+    <inertial>
+      <mass value="0.016" />
+      <origin rpy="0.010506558414807786 -0.09399434455500061 -0.010506558414807786" xyz="0 0 0.016" />
+      <inertia ixx="1e-05" ixy="-0.0" ixz="0.0" iyy="1e-05" iyz="-0.0" izz="1e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/th_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/xarm7_shadow/meshes/shadow/visual/th_distal_pst.obj" scale="0.001 -0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_THJ1" type="revolute">
+    <parent link="left_thmiddle" />
+    <child link="left_thdistal" />
+    <origin rpy="0 0 0" xyz="0 0 0.032" />
+    <axis xyz="-1.0 0 0" />
+    <limit effort="1.0" lower="-0.261799387799" upper="1.57079632679" velocity="4.0" />
+    <dynamics damping="0.2" />
+  </joint>
+  <link name="left_thtip">
+    <inertial>
+      <mass value="0.001" />
+      <inertia ixx="0.0" ixy="-0.0" ixz="0.0" iyy="0.0" iyz="-0.0" izz="0.0" />
+    </inertial>
+  </link>
+  <joint name="left_THtip" type="fixed">
+    <parent link="left_thdistal" />
+    <child link="left_thtip" />
+    <origin rpy="0 0 0" xyz="0 0 0.0275" />
+  </joint>
+  <joint name="shadow_mount_joint" type="fixed">
+    <parent link="link7" />
+    <child link="left_palm" />
+    <origin xyz="0 0 0.06" rpy="1.5707963267948966 0 1.5707963267948966" />
+  </joint>
+</robot>

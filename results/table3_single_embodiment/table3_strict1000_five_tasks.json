@@ -1,0 +1,1437 @@
+{
+  "benchmark": "AgenDexGrasp Single-Embodiment Unified Benchmark (Table III)",
+  "cells": [
+    {
+      "base_valid_n": 940,
+      "hand": "shadow",
+      "key": "T3__shadow__sealed-test",
+      "losses": 150,
+      "per_variant": {
+        "dense": {
+          "losses": 55,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 89.0,
+          "wilson_ci95_pct": [
+            85.95,
+            91.45
+          ],
+          "wins": 445
+        },
+        "ultra": {
+          "losses": 95,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 81.0,
+          "wilson_ci95_pct": [
+            77.33,
+            84.2
+          ],
+          "wins": 405
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "reserve_filled_n": 60,
+      "reserve_plan_sha256_by_tier": {
+        "1": "058099bb06df7a1e321b7c66331d156c5ae4fc03d6d8009da515f4eff069a036"
+      },
+      "schedule_sha256": "da7a0b8f79df694741c0d260bc84af4814ce373205fe049ae54a313a56a227f9",
+      "screening_sha256": "e519715703a624be380b27ac02d2b692c4a33b93e90744d7ed814a252ea58498",
+      "split": "sealed-test",
+      "task": "T3",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        82.65,
+        87.08
+      ],
+      "win_rate_pct": 85.0,
+      "wins": 850
+    },
+    {
+      "base_valid_n": 943,
+      "hand": "shadow",
+      "key": "T3__shadow__train",
+      "losses": 113,
+      "per_variant": {
+        "dense": {
+          "losses": 41,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 91.8,
+          "wilson_ci95_pct": [
+            89.06,
+            93.9
+          ],
+          "wins": 459
+        },
+        "ultra": {
+          "losses": 72,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 85.6,
+          "wilson_ci95_pct": [
+            82.25,
+            88.41
+          ],
+          "wins": 428
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "reserve_filled_n": 57,
+      "reserve_plan_sha256_by_tier": {
+        "1": "14831513c513141fad1f33ebee62253e7f7ab3d9f93e98a536bac3943f22a929"
+      },
+      "schedule_sha256": "b5da48013d2a1c432aa006f9945f9b31a75d0f9d8509fbdade76ef4105084d21",
+      "screening_sha256": "a87f2efc48c45bc7112ebc4965ea8db24dd00b7231b5ef2e209be2dcd0bb1545",
+      "split": "train",
+      "task": "T3",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        86.59,
+        90.52
+      ],
+      "win_rate_pct": 88.7,
+      "wins": 887
+    },
+    {
+      "base_valid_n": 940,
+      "hand": "wuji",
+      "key": "T3__wuji__sealed-test",
+      "losses": 90,
+      "per_variant": {
+        "dense": {
+          "losses": 49,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 90.2,
+          "wilson_ci95_pct": [
+            87.28,
+            92.51
+          ],
+          "wins": 451
+        },
+        "ultra": {
+          "losses": 41,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 91.8,
+          "wilson_ci95_pct": [
+            89.06,
+            93.9
+          ],
+          "wins": 459
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "reserve_filled_n": 60,
+      "reserve_plan_sha256_by_tier": {
+        "1": "4c0da46aadb5ebb26872093856c7df88a3e37eec49e25d3e730fba23ec2c385b"
+      },
+      "schedule_sha256": "3d87cd9bf729632712a1f112ac8c2fb1da46a4107e6aeb7c22a3cf162b319220",
+      "screening_sha256": "e519715703a624be380b27ac02d2b692c4a33b93e90744d7ed814a252ea58498",
+      "split": "sealed-test",
+      "task": "T3",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        89.07,
+        92.62
+      ],
+      "win_rate_pct": 91.0,
+      "wins": 910
+    },
+    {
+      "base_valid_n": 944,
+      "hand": "wuji",
+      "key": "T3__wuji__train",
+      "losses": 74,
+      "per_variant": {
+        "dense": {
+          "losses": 41,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 91.8,
+          "wilson_ci95_pct": [
+            89.06,
+            93.9
+          ],
+          "wins": 459
+        },
+        "ultra": {
+          "losses": 33,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 93.4,
+          "wilson_ci95_pct": [
+            90.88,
+            95.26
+          ],
+          "wins": 467
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "reserve_filled_n": 56,
+      "reserve_plan_sha256_by_tier": {
+        "1": "5338d136162b635856d15d1cbb97af45a0d3894d089cb4d760395160524236dd"
+      },
+      "schedule_sha256": "6b6c44144e9830465a26969d20ac99f20761911d0b69056f8964b3cb893cb1ae",
+      "screening_sha256": "a87f2efc48c45bc7112ebc4965ea8db24dd00b7231b5ef2e209be2dcd0bb1545",
+      "split": "train",
+      "task": "T3",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        90.81,
+        94.06
+      ],
+      "win_rate_pct": 92.6,
+      "wins": 926
+    },
+    {
+      "base_valid_n": 939,
+      "hand": "xhand",
+      "key": "T3__xhand__sealed-test",
+      "losses": 113,
+      "per_variant": {
+        "dense": {
+          "losses": 46,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 90.6,
+          "wilson_ci95_pct": [
+            87.72,
+            92.86
+          ],
+          "wins": 453
+        },
+        "ultra": {
+          "losses": 67,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 86.4,
+          "wilson_ci95_pct": [
+            83.12,
+            89.13
+          ],
+          "wins": 432
+        }
+      },
+      "policy_errors": 2,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "reserve_filled_n": 61,
+      "reserve_plan_sha256_by_tier": {
+        "1": "22a3feed9b18ad2f9e01849e6d6e6e84dbbb7466ffcca9e38e0ce6453ebaffde"
+      },
+      "schedule_sha256": "5efd105debfe67330adb2f91bc28e10ff00dd12ec901efc4358c7272f15a4990",
+      "screening_sha256": "e519715703a624be380b27ac02d2b692c4a33b93e90744d7ed814a252ea58498",
+      "split": "sealed-test",
+      "task": "T3",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        86.37,
+        90.33
+      ],
+      "win_rate_pct": 88.5,
+      "wins": 885
+    },
+    {
+      "base_valid_n": 942,
+      "hand": "xhand",
+      "key": "T3__xhand__train",
+      "losses": 75,
+      "per_variant": {
+        "dense": {
+          "losses": 32,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 93.6,
+          "wilson_ci95_pct": [
+            91.1,
+            95.43
+          ],
+          "wins": 468
+        },
+        "ultra": {
+          "losses": 43,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 91.2,
+          "wilson_ci95_pct": [
+            88.39,
+            93.38
+          ],
+          "wins": 456
+        }
+      },
+      "policy_errors": 1,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "reserve_filled_n": 58,
+      "reserve_plan_sha256_by_tier": {
+        "1": "8a9a8ce09b1fff92c84858e98c659040d9098f506ee9e83eef4a85abb761e116"
+      },
+      "schedule_sha256": "921d5eeaeba05e5c785f5ba644cc4abef144f32c722cf83148ae43b135c07ab9",
+      "screening_sha256": "a87f2efc48c45bc7112ebc4965ea8db24dd00b7231b5ef2e209be2dcd0bb1545",
+      "split": "train",
+      "task": "T3",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        90.59,
+        93.89
+      ],
+      "win_rate_pct": 92.4,
+      "wins": 924
+    },
+    {
+      "base_valid_n": 999,
+      "hand": "shadow",
+      "key": "T5__shadow__sealed-test",
+      "losses": 48,
+      "per_variant": {
+        "pair": {
+          "losses": 48,
+          "n": 1000,
+          "policy_errors": 0,
+          "rate_pct": 95.2,
+          "wilson_ci95_pct": [
+            93.69,
+            96.36
+          ],
+          "wins": 952
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "reserve_filled_n": 1,
+      "reserve_plan_sha256_by_tier": {
+        "1": "a37f399669baa5bd51c805d87c946b83efa2f605a3ed8d87a481964d8762baa7"
+      },
+      "schedule_sha256": "ebea69f58d1defa8e656ae3255977a36d6571bbf72778efbfb08d7f00200e7a2",
+      "screening_sha256": "f0fc4dab23df706cee31518e60fcdef2a716ab9befd84858cf7c94ccffbc3362",
+      "split": "sealed-test",
+      "task": "T5",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        93.69,
+        96.36
+      ],
+      "win_rate_pct": 95.2,
+      "wins": 952
+    },
+    {
+      "base_valid_n": 998,
+      "hand": "shadow",
+      "key": "T5__shadow__train",
+      "losses": 27,
+      "per_variant": {
+        "pair": {
+          "losses": 27,
+          "n": 1000,
+          "policy_errors": 0,
+          "rate_pct": 97.3,
+          "wilson_ci95_pct": [
+            96.1,
+            98.14
+          ],
+          "wins": 973
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "reserve_filled_n": 2,
+      "reserve_plan_sha256_by_tier": {
+        "1": "3996bb5bcf45aef5d23b01edfa4a25efdb02918f2cc7b8db48d832801d5d3394"
+      },
+      "schedule_sha256": "68cafc80ee4ff5dd8a53a0b1845112f26440efe76849d6cc80d92af2ad26e5d9",
+      "screening_sha256": "03c381abc947a6a4cc9c9502be02c9063e7a8870b831a56d930fedf1577e5cd6",
+      "split": "train",
+      "task": "T5",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        96.1,
+        98.14
+      ],
+      "win_rate_pct": 97.3,
+      "wins": 973
+    },
+    {
+      "base_valid_n": 999,
+      "hand": "wuji",
+      "key": "T5__wuji__sealed-test",
+      "losses": 44,
+      "per_variant": {
+        "pair": {
+          "losses": 44,
+          "n": 1000,
+          "policy_errors": 1,
+          "rate_pct": 95.5,
+          "wilson_ci95_pct": [
+            94.03,
+            96.62
+          ],
+          "wins": 955
+        }
+      },
+      "policy_errors": 1,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "reserve_filled_n": 1,
+      "reserve_plan_sha256_by_tier": {
+        "1": "a0efb48edb59c9c34dbfb776b2e6715f587e784a708cd28adfb80366a4b49c7e"
+      },
+      "schedule_sha256": "0347174a5e5485511dc1159bd203705a216a0ce58cd5ba379c58b9138bf6e019",
+      "screening_sha256": "f0fc4dab23df706cee31518e60fcdef2a716ab9befd84858cf7c94ccffbc3362",
+      "split": "sealed-test",
+      "task": "T5",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        94.03,
+        96.62
+      ],
+      "win_rate_pct": 95.5,
+      "wins": 955
+    },
+    {
+      "base_valid_n": 998,
+      "hand": "wuji",
+      "key": "T5__wuji__train",
+      "losses": 29,
+      "per_variant": {
+        "pair": {
+          "losses": 29,
+          "n": 1000,
+          "policy_errors": 0,
+          "rate_pct": 97.1,
+          "wilson_ci95_pct": [
+            95.87,
+            97.97
+          ],
+          "wins": 971
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "reserve_filled_n": 2,
+      "reserve_plan_sha256_by_tier": {
+        "1": "4d2c52253c220e537f122f71396495fc92ffb9e59bcc1bb3fd2613f35c1e31e1"
+      },
+      "schedule_sha256": "885f20ea440cca47ec40debaf5277985e34b56f1dac3f8803b17b632466e15a5",
+      "screening_sha256": "03c381abc947a6a4cc9c9502be02c9063e7a8870b831a56d930fedf1577e5cd6",
+      "split": "train",
+      "task": "T5",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        95.87,
+        97.97
+      ],
+      "win_rate_pct": 97.1,
+      "wins": 971
+    },
+    {
+      "base_valid_n": 999,
+      "hand": "xhand",
+      "key": "T5__xhand__sealed-test",
+      "losses": 66,
+      "per_variant": {
+        "pair": {
+          "losses": 66,
+          "n": 1000,
+          "policy_errors": 0,
+          "rate_pct": 93.4,
+          "wilson_ci95_pct": [
+            91.69,
+            94.78
+          ],
+          "wins": 934
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "reserve_filled_n": 1,
+      "reserve_plan_sha256_by_tier": {
+        "1": "109a692f2255357cfd6c962420dfbae5781818e5f1d79a4dcf05a685c1aee60c"
+      },
+      "schedule_sha256": "b7819a08ad2f2b27a5133f664199fe84b1b233e5d881cb008051f11e2d7f2a90",
+      "screening_sha256": "f0fc4dab23df706cee31518e60fcdef2a716ab9befd84858cf7c94ccffbc3362",
+      "split": "sealed-test",
+      "task": "T5",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        91.69,
+        94.78
+      ],
+      "win_rate_pct": 93.4,
+      "wins": 934
+    },
+    {
+      "base_valid_n": 998,
+      "hand": "xhand",
+      "key": "T5__xhand__train",
+      "losses": 27,
+      "per_variant": {
+        "pair": {
+          "losses": 27,
+          "n": 1000,
+          "policy_errors": 1,
+          "rate_pct": 97.2,
+          "wilson_ci95_pct": [
+            95.98,
+            98.06
+          ],
+          "wins": 972
+        }
+      },
+      "policy_errors": 1,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "reserve_filled_n": 2,
+      "reserve_plan_sha256_by_tier": {
+        "1": "6c429e0643a34b59912d5b331a486da9dce8b77020bb1d52c331575217a443e6"
+      },
+      "schedule_sha256": "341abb0fe74fb455d384702c309fbb5e919ee072d8002ec2fc31cc34a6c0166d",
+      "screening_sha256": "03c381abc947a6a4cc9c9502be02c9063e7a8870b831a56d930fedf1577e5cd6",
+      "split": "train",
+      "task": "T5",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        95.98,
+        98.06
+      ],
+      "win_rate_pct": 97.2,
+      "wins": 972
+    },
+    {
+      "base_valid_n": 1000,
+      "hand": "shadow",
+      "key": "T6__shadow__sealed-test",
+      "losses": 186,
+      "per_variant": {
+        "6A_handled": {
+          "losses": 37,
+          "n": 500,
+          "policy_errors": 2,
+          "rate_pct": 92.2,
+          "wilson_ci95_pct": [
+            89.51,
+            94.24
+          ],
+          "wins": 461
+        },
+        "6B_handle_free": {
+          "losses": 149,
+          "n": 500,
+          "policy_errors": 11,
+          "rate_pct": 68.0,
+          "wilson_ci95_pct": [
+            63.79,
+            71.94
+          ],
+          "wins": 340
+        }
+      },
+      "policy_errors": 13,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "reserve_filled_n": 0,
+      "reserve_plan_sha256_by_tier": null,
+      "schedule_sha256": "15247c2f2194d96765c961e63d25528a8ab8f4b4351094dc10224501095c20ce",
+      "screening_sha256": "99ceffd3c3ddf7ea33a8da2ccee4f71e7df4d0dfd29b18d6fd0738cd84c550ea",
+      "split": "sealed-test",
+      "task": "T6",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        77.51,
+        82.46
+      ],
+      "win_rate_pct": 80.1,
+      "wins": 801
+    },
+    {
+      "base_valid_n": 999,
+      "hand": "shadow",
+      "key": "T6__shadow__train",
+      "losses": 141,
+      "per_variant": {
+        "6A_handled": {
+          "losses": 23,
+          "n": 500,
+          "policy_errors": 3,
+          "rate_pct": 94.8,
+          "wilson_ci95_pct": [
+            92.49,
+            96.43
+          ],
+          "wins": 474
+        },
+        "6B_handle_free": {
+          "losses": 118,
+          "n": 500,
+          "policy_errors": 5,
+          "rate_pct": 75.4,
+          "wilson_ci95_pct": [
+            71.44,
+            78.97
+          ],
+          "wins": 377
+        }
+      },
+      "policy_errors": 8,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "reserve_filled_n": 1,
+      "reserve_plan_sha256_by_tier": {
+        "1": "0abbf247f8184a38a90bb75d0b0455ac343906a61090e6ee7e3c6a534b7adef0"
+      },
+      "schedule_sha256": "fb33c43d7481b22b9a80444c640bf5b8c0c8fa6245f6d8fd714fb31e5386de6c",
+      "screening_sha256": "8b4ec0dadcc27bc6ba564c39079df89398eaba336c986d1f597da87ded987c65",
+      "split": "train",
+      "task": "T6",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        82.76,
+        87.17
+      ],
+      "win_rate_pct": 85.1,
+      "wins": 851
+    },
+    {
+      "base_valid_n": 1000,
+      "hand": "wuji",
+      "key": "T6__wuji__sealed-test",
+      "losses": 208,
+      "per_variant": {
+        "6A_handled": {
+          "losses": 112,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 77.6,
+          "wilson_ci95_pct": [
+            73.74,
+            81.04
+          ],
+          "wins": 388
+        },
+        "6B_handle_free": {
+          "losses": 96,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 80.8,
+          "wilson_ci95_pct": [
+            77.12,
+            84.01
+          ],
+          "wins": 404
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "reserve_filled_n": 0,
+      "reserve_plan_sha256_by_tier": null,
+      "schedule_sha256": "1125aa4a3f94535e06f7527db7b102e5318ef59e37d4a645e967f3ba3b508f59",
+      "screening_sha256": "99ceffd3c3ddf7ea33a8da2ccee4f71e7df4d0dfd29b18d6fd0738cd84c550ea",
+      "split": "sealed-test",
+      "task": "T6",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        76.57,
+        81.6
+      ],
+      "win_rate_pct": 79.2,
+      "wins": 792
+    },
+    {
+      "base_valid_n": 999,
+      "hand": "wuji",
+      "key": "T6__wuji__train",
+      "losses": 166,
+      "per_variant": {
+        "6A_handled": {
+          "losses": 83,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 83.4,
+          "wilson_ci95_pct": [
+            79.89,
+            86.4
+          ],
+          "wins": 417
+        },
+        "6B_handle_free": {
+          "losses": 83,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 83.4,
+          "wilson_ci95_pct": [
+            79.89,
+            86.4
+          ],
+          "wins": 417
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "reserve_filled_n": 1,
+      "reserve_plan_sha256_by_tier": {
+        "1": "6f384c93ae4074616c5358b18e59860c9563c856e55e6db725e29283d9be3123"
+      },
+      "schedule_sha256": "10c7e05d1a970a790a155e4f7a9bb53f3ee9be8a7730f26e14085ce2d08617b3",
+      "screening_sha256": "8b4ec0dadcc27bc6ba564c39079df89398eaba336c986d1f597da87ded987c65",
+      "split": "train",
+      "task": "T6",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        80.97,
+        85.58
+      ],
+      "win_rate_pct": 83.4,
+      "wins": 834
+    },
+    {
+      "base_valid_n": 1000,
+      "hand": "xhand",
+      "key": "T6__xhand__sealed-test",
+      "losses": 223,
+      "per_variant": {
+        "6A_handled": {
+          "losses": 125,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 74.8,
+          "wilson_ci95_pct": [
+            70.82,
+            78.41
+          ],
+          "wins": 374
+        },
+        "6B_handle_free": {
+          "losses": 98,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 80.2,
+          "wilson_ci95_pct": [
+            76.48,
+            83.46
+          ],
+          "wins": 401
+        }
+      },
+      "policy_errors": 2,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "reserve_filled_n": 0,
+      "reserve_plan_sha256_by_tier": null,
+      "schedule_sha256": "2c729d638716386d0faa9d2eecd3f217cc2ec2e298df8277aadde0f1b6f0ff5f",
+      "screening_sha256": "99ceffd3c3ddf7ea33a8da2ccee4f71e7df4d0dfd29b18d6fd0738cd84c550ea",
+      "split": "sealed-test",
+      "task": "T6",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        74.81,
+        79.98
+      ],
+      "win_rate_pct": 77.5,
+      "wins": 775
+    },
+    {
+      "base_valid_n": 999,
+      "hand": "xhand",
+      "key": "T6__xhand__train",
+      "losses": 178,
+      "per_variant": {
+        "6A_handled": {
+          "losses": 107,
+          "n": 500,
+          "policy_errors": 3,
+          "rate_pct": 78.0,
+          "wilson_ci95_pct": [
+            74.16,
+            81.41
+          ],
+          "wins": 390
+        },
+        "6B_handle_free": {
+          "losses": 71,
+          "n": 500,
+          "policy_errors": 4,
+          "rate_pct": 85.0,
+          "wilson_ci95_pct": [
+            81.6,
+            87.86
+          ],
+          "wins": 425
+        }
+      },
+      "policy_errors": 7,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "reserve_filled_n": 1,
+      "reserve_plan_sha256_by_tier": {
+        "1": "2190e57c65d136ffe5704cce10f2041c68ab6ef57043579c0c59be19f5bd3e09"
+      },
+      "schedule_sha256": "e034d608020faf4b6e43c48d262da48d923bf958345c5e05037a3d0b7bc4a75d",
+      "screening_sha256": "8b4ec0dadcc27bc6ba564c39079df89398eaba336c986d1f597da87ded987c65",
+      "split": "train",
+      "task": "T6",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        78.97,
+        83.78
+      ],
+      "win_rate_pct": 81.5,
+      "wins": 815
+    },
+    {
+      "base_valid_n": 996,
+      "hand": "shadow",
+      "key": "T7_in_box__shadow__sealed-test",
+      "losses": 105,
+      "per_variant": {
+        "box_deep": {
+          "losses": 55,
+          "n": 500,
+          "policy_errors": 6,
+          "rate_pct": 87.8,
+          "wilson_ci95_pct": [
+            84.64,
+            90.38
+          ],
+          "wins": 439
+        },
+        "box_standard": {
+          "losses": 50,
+          "n": 500,
+          "policy_errors": 13,
+          "rate_pct": 87.4,
+          "wilson_ci95_pct": [
+            84.2,
+            90.03
+          ],
+          "wins": 437
+        }
+      },
+      "policy_errors": 19,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "reserve_filled_n": 4,
+      "reserve_plan_sha256_by_tier": {
+        "1": "a0ab34ae452e7c7421649d1f22cafc099a6f9ed7c47c7eedfd195cf7b8b1ce14"
+      },
+      "schedule_sha256": "d07b22f34ddbdad7fb5bd022e0d7c5321412bd28d4d1124f428f7101b2f1fe10",
+      "screening_sha256": "ad8cade72821459d2111be64fb9f5ea48dcf84c550ed75acf708586f80903a36",
+      "split": "sealed-test",
+      "task": "T7_in_box",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        85.41,
+        89.5
+      ],
+      "win_rate_pct": 87.6,
+      "wins": 876
+    },
+    {
+      "base_valid_n": 1000,
+      "hand": "shadow",
+      "key": "T7_in_box__shadow__train",
+      "losses": 80,
+      "per_variant": {
+        "box_deep": {
+          "losses": 40,
+          "n": 500,
+          "policy_errors": 7,
+          "rate_pct": 90.6,
+          "wilson_ci95_pct": [
+            87.72,
+            92.86
+          ],
+          "wins": 453
+        },
+        "box_standard": {
+          "losses": 40,
+          "n": 500,
+          "policy_errors": 11,
+          "rate_pct": 89.8,
+          "wilson_ci95_pct": [
+            86.84,
+            92.16
+          ],
+          "wins": 449
+        }
+      },
+      "policy_errors": 18,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "reserve_filled_n": 0,
+      "reserve_plan_sha256_by_tier": null,
+      "schedule_sha256": "4910d694ed00c918c17764d75014885f2ab8a783cd4dfb54b9f5b66b3c5b1e9f",
+      "screening_sha256": "9ff2d06a8f4e2b98a4c968a104e9a645a0e528f867109080d7dd68decc09f362",
+      "split": "train",
+      "task": "T7_in_box",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        88.2,
+        91.89
+      ],
+      "win_rate_pct": 90.2,
+      "wins": 902
+    },
+    {
+      "base_valid_n": 997,
+      "hand": "wuji",
+      "key": "T7_in_box__wuji__sealed-test",
+      "losses": 85,
+      "per_variant": {
+        "box_deep": {
+          "losses": 57,
+          "n": 500,
+          "policy_errors": 32,
+          "rate_pct": 82.2,
+          "wilson_ci95_pct": [
+            78.61,
+            85.3
+          ],
+          "wins": 411
+        },
+        "box_standard": {
+          "losses": 28,
+          "n": 500,
+          "policy_errors": 17,
+          "rate_pct": 91.0,
+          "wilson_ci95_pct": [
+            88.17,
+            93.21
+          ],
+          "wins": 455
+        }
+      },
+      "policy_errors": 49,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "reserve_filled_n": 3,
+      "reserve_plan_sha256_by_tier": {
+        "1": "5954057d0262e2b932dcf8fc598fe27a7e2a0d8061fde55ba9104e1cc32cab13"
+      },
+      "schedule_sha256": "eb230492990f4176526afdfd32a408371d9db97550fca147469575f48e1734a8",
+      "screening_sha256": "ad8cade72821459d2111be64fb9f5ea48dcf84c550ed75acf708586f80903a36",
+      "split": "sealed-test",
+      "task": "T7_in_box",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        84.35,
+        88.57
+      ],
+      "win_rate_pct": 86.6,
+      "wins": 866
+    },
+    {
+      "base_valid_n": 1000,
+      "hand": "wuji",
+      "key": "T7_in_box__wuji__train",
+      "losses": 107,
+      "per_variant": {
+        "box_deep": {
+          "losses": 61,
+          "n": 500,
+          "policy_errors": 14,
+          "rate_pct": 85.0,
+          "wilson_ci95_pct": [
+            81.6,
+            87.86
+          ],
+          "wins": 425
+        },
+        "box_standard": {
+          "losses": 46,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 90.6,
+          "wilson_ci95_pct": [
+            87.72,
+            92.86
+          ],
+          "wins": 453
+        }
+      },
+      "policy_errors": 15,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "reserve_filled_n": 0,
+      "reserve_plan_sha256_by_tier": null,
+      "schedule_sha256": "d7be03d1df44396f78d7458fa32d17836b7aafe64e7d2380fc47182f6aa86b0e",
+      "screening_sha256": "9ff2d06a8f4e2b98a4c968a104e9a645a0e528f867109080d7dd68decc09f362",
+      "split": "train",
+      "task": "T7_in_box",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        85.63,
+        89.69
+      ],
+      "win_rate_pct": 87.8,
+      "wins": 878
+    },
+    {
+      "base_valid_n": 997,
+      "hand": "xhand",
+      "key": "T7_in_box__xhand__sealed-test",
+      "losses": 140,
+      "per_variant": {
+        "box_deep": {
+          "losses": 102,
+          "n": 500,
+          "policy_errors": 2,
+          "rate_pct": 79.2,
+          "wilson_ci95_pct": [
+            75.43,
+            82.53
+          ],
+          "wins": 396
+        },
+        "box_standard": {
+          "losses": 38,
+          "n": 500,
+          "policy_errors": 2,
+          "rate_pct": 92.0,
+          "wilson_ci95_pct": [
+            89.29,
+            94.07
+          ],
+          "wins": 460
+        }
+      },
+      "policy_errors": 4,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "reserve_filled_n": 3,
+      "reserve_plan_sha256_by_tier": {
+        "1": "2829bc7ce4ded4f4a12397c8fa0d50fd4c4fbcfd1d8ac8f43af994f86b0417c8"
+      },
+      "schedule_sha256": "9a48917694e4190b0b0d577b0334cc1aeff8ae6e8de2bc6c8554d1e622031726",
+      "screening_sha256": "ad8cade72821459d2111be64fb9f5ea48dcf84c550ed75acf708586f80903a36",
+      "split": "sealed-test",
+      "task": "T7_in_box",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        83.29,
+        87.64
+      ],
+      "win_rate_pct": 85.6,
+      "wins": 856
+    },
+    {
+      "base_valid_n": 1000,
+      "hand": "xhand",
+      "key": "T7_in_box__xhand__train",
+      "losses": 141,
+      "per_variant": {
+        "box_deep": {
+          "losses": 112,
+          "n": 500,
+          "policy_errors": 4,
+          "rate_pct": 76.8,
+          "wilson_ci95_pct": [
+            72.9,
+            80.29
+          ],
+          "wins": 384
+        },
+        "box_standard": {
+          "losses": 29,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 94.2,
+          "wilson_ci95_pct": [
+            91.79,
+            95.93
+          ],
+          "wins": 471
+        }
+      },
+      "policy_errors": 4,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "reserve_filled_n": 0,
+      "reserve_plan_sha256_by_tier": null,
+      "schedule_sha256": "13df4edca8bf4db9988ea5c75172adf3fd04621562c03467917cb54bddb4fa42",
+      "screening_sha256": "9ff2d06a8f4e2b98a4c968a104e9a645a0e528f867109080d7dd68decc09f362",
+      "split": "train",
+      "task": "T7_in_box",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        83.18,
+        87.55
+      ],
+      "win_rate_pct": 85.5,
+      "wins": 855
+    },
+    {
+      "base_valid_n": 549,
+      "hand": "shadow",
+      "key": "T7_in_cabinet__shadow__sealed-test",
+      "losses": 226,
+      "per_variant": {
+        "cabinet_clutter": {
+          "losses": 119,
+          "n": 500,
+          "policy_errors": 2,
+          "rate_pct": 75.8,
+          "wilson_ci95_pct": [
+            71.86,
+            79.35
+          ],
+          "wins": 379
+        },
+        "cabinet_standard": {
+          "losses": 107,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 78.6,
+          "wilson_ci95_pct": [
+            74.79,
+            81.97
+          ],
+          "wins": 393
+        }
+      },
+      "policy_errors": 2,
+      "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+      "reserve_filled_n": 451,
+      "reserve_plan_sha256_by_tier": {
+        "1": "19242da7c0dd19a92e48f0a3423120eb61d458ba663dddf40d2a5dd424a34610",
+        "2": "1d8093784a7d5f989bc3a296aba1c351bbf502049b035c3b44c6190fdfb6601f",
+        "3": "a7622f81918e7f16471efb131c63dd53e643e2f8cb064cfa44827d9fe82dbe11"
+      },
+      "schedule_sha256": "d000bc933e794460abed0aa83a66c77f109c48d5ed97bd4b1c8d5df05fbddf2c",
+      "screening_sha256": "214982d77feab9a193617465e5783713e8c22c88ac1fe61d8db9f587308c4a96",
+      "split": "sealed-test",
+      "task": "T7_in_cabinet",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        74.5,
+        79.69
+      ],
+      "win_rate_pct": 77.2,
+      "wins": 772
+    },
+    {
+      "base_valid_n": 463,
+      "hand": "shadow",
+      "key": "T7_in_cabinet__shadow__train",
+      "losses": 121,
+      "per_variant": {
+        "cabinet_clutter": {
+          "losses": 15,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 97.0,
+          "wilson_ci95_pct": [
+            95.11,
+            98.17
+          ],
+          "wins": 485
+        },
+        "cabinet_standard": {
+          "losses": 106,
+          "n": 500,
+          "policy_errors": 29,
+          "rate_pct": 73.0,
+          "wilson_ci95_pct": [
+            68.94,
+            76.71
+          ],
+          "wins": 365
+        }
+      },
+      "policy_errors": 29,
+      "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+      "reserve_filled_n": 537,
+      "reserve_plan_sha256_by_tier": {
+        "1": "bb4932752ac43102c435209742c30847070889b7b053b80f8f5691437b3821db",
+        "2": "9487941ed54ef59ffe5de30b9987f1c93c39ea1b85ae7a0fee2d6d79bce3d2c0",
+        "3": "53584bc47eb49cec94035267862ce6c5af5d3051e186dd7cd71e11f82fc8a67c"
+      },
+      "schedule_sha256": "ea7ac4e5cb41bb460bbbc6af1080af625860e993a489152de9b2d13fdf352f62",
+      "screening_sha256": "72ce026be372fc21eb906f2e87b62f186cc1b997182310975bb4fdfae6009f47",
+      "split": "train",
+      "task": "T7_in_cabinet",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        82.65,
+        87.08
+      ],
+      "win_rate_pct": 85.0,
+      "wins": 850
+    },
+    {
+      "base_valid_n": 549,
+      "eligibility_mapping_sha256": "159d3f57bda477f5b9b061d4bc28aedd01ef2eda1df0b519056ed8bfe1577e56",
+      "evidence": {
+        "controller_sha256": "6bcd179472434df8942162ac55db1577250a30877d52e7b37e12faaa5ee3136a",
+        "environment": "namespace_strict",
+        "formal_evaluation": true,
+        "independent_complete_restores": 2,
+        "new_attempts": 723,
+        "note": "Historical cohort locked before reviewing Y9 scores. Three interrupted pre-control starts in a separate campaign were outside this cohort and remain unresolved there. Repeated placements cover five focal groups.",
+        "population_sha256": "425c9da0d3a5c5dda88d6a486c9135199bb75f429782fdec7a8c736bf65ecaba",
+        "prior_base_hmac_unverified": 549,
+        "prior_reserve_hmac_verified": 451,
+        "reused_verified_attempts": 277,
+        "selection": "fixed-original-population",
+        "signed_comparison_sha256": "1ae0187b035c5c192b1f0216247ddb7878d92083517b0f53b98250e5b26636e6",
+        "substitutions": 0,
+        "unresolved_members": 0,
+        "verified_bundles": 1000,
+        "verified_result_sha256": "d8170837e9db37ef4aaff9c4ea4dbc49b3789992804e57e292f186a03b081ae8"
+      },
+      "frozen_revision": "20ed652f81bf555bf580a55d335cc856dabdfc3a",
+      "hand": "wuji",
+      "key": "T7_in_cabinet__wuji__sealed-test",
+      "losses": 404,
+      "per_variant": {
+        "cabinet_clutter": {
+          "losses": 201,
+          "n": 500,
+          "policy_errors": 12,
+          "rate_pct": 57.4,
+          "wilson_ci95_pct": [
+            53.03,
+            61.66
+          ],
+          "wins": 287
+        },
+        "cabinet_standard": {
+          "losses": 203,
+          "n": 500,
+          "policy_errors": 4,
+          "rate_pct": 58.6,
+          "wilson_ci95_pct": [
+            54.23,
+            62.84
+          ],
+          "wins": 293
+        }
+      },
+      "policy_archive_sha256": "6fff73ab68e1da13b01305f937590b04a00399fe533f02b6bec4746fb7ab18da",
+      "policy_errors": 16,
+      "policy_path": "policies/cap-oracle-cloud-v2-wuji-cabinet-y9-20261222/policy",
+      "policy_sha256": "2370e3f1f3e8bf3535ba3707410ba1753f911b4da35e8bf4359b4087030eaef2",
+      "previous": {
+        "distinct_target_groups": 5,
+        "gain_pp": 1.5,
+        "group_sign_flip_p_two_sided": 0.25,
+        "paired": {
+          "lost": 420,
+          "net_gain": 15,
+          "regressed": 0,
+          "rescued": 15,
+          "retained": 565,
+          "union_count": 580
+        },
+        "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+        "reserve_plan_sha256_by_tier": {
+          "1": "13823e138ed6ec2c2714854c7a70cad780ddf5853a32d1060db5523c2668dd54",
+          "2": "4ba09a20b00b309ab130990003824b07be8e58ea687246af3344716ac086fa79",
+          "3": "18db2facf06662827c00dbcb9579390eab563cdaf235f360d7751843d208d51f"
+        },
+        "schedule_sha256": "59b51598d2b366601f18a4cf23a39b8788a9633abb6314a7d39a8b5e910cb844",
+        "win_rate_pct": 56.5,
+        "wins": 565
+      },
+      "reserve_filled_n": 451,
+      "reserve_plan_sha256_by_tier": {
+        "1": "a8f603ab906f4dec80539ba8f3f852d8a62e947aa12f3ca30620b6066f4041b6",
+        "2": "7577b0ac987fcc6d0558a6ee1100c9dfde59f9b54185095a851b7cf8cf54adf0",
+        "3": "9b54293e91942d56dd80e55a410ed940195a13f0e071e460edada6c342994305"
+      },
+      "schedule_sha256": "8e16de9caecc19b58da0f565d7ff6b59cdd67eb8b49f0955a9089671416e43b1",
+      "screening_sha256": "214982d77feab9a193617465e5783713e8c22c88ac1fe61d8db9f587308c4a96",
+      "split": "sealed-test",
+      "task": "T7_in_cabinet",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        54.92,
+        61.02
+      ],
+      "win_rate_pct": 58.0,
+      "wins": 580
+    },
+    {
+      "base_valid_n": 463,
+      "eligibility_mapping_sha256": "640016d592f086990f01d7586e6417bdb6e600cc997c86fef68f61e895ad469b",
+      "evidence": {
+        "environment": "dev_degraded",
+        "fold": 3,
+        "formal_evaluation": false,
+        "note": "Reused all 1,000 development-environment runs on the original fold 3 roster. Of these, 622 placements were absent from the earlier development panels. The rebound hashes describe the policy change on the original schedules.",
+        "reserve_counts_by_tier": {
+          "1": 365,
+          "2": 172,
+          "3": 0
+        },
+        "result_order_sha256": "f8dca61f45e6221db6086943e793bf2dd9fbb085f4ef7027bf8e1ff6b3833cee",
+        "roster_manifest_sha256": "3bae928b1e203837fea3e7ee38ed65838e22c8e1c4ba18eeef60501c2d36bb98"
+      },
+      "frozen_revision": "20ed652f81bf555bf580a55d335cc856dabdfc3a",
+      "hand": "wuji",
+      "key": "T7_in_cabinet__wuji__train",
+      "losses": 123,
+      "per_variant": {
+        "cabinet_clutter": {
+          "losses": 24,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 95.2,
+          "wilson_ci95_pct": [
+            92.96,
+            96.75
+          ],
+          "wins": 476
+        },
+        "cabinet_standard": {
+          "losses": 99,
+          "n": 500,
+          "policy_errors": 4,
+          "rate_pct": 79.4,
+          "wilson_ci95_pct": [
+            75.64,
+            82.71
+          ],
+          "wins": 397
+        }
+      },
+      "policy_archive_sha256": "6fff73ab68e1da13b01305f937590b04a00399fe533f02b6bec4746fb7ab18da",
+      "policy_errors": 4,
+      "policy_path": "policies/cap-oracle-cloud-v2-wuji-cabinet-y9-20261222/policy",
+      "policy_sha256": "2370e3f1f3e8bf3535ba3707410ba1753f911b4da35e8bf4359b4087030eaef2",
+      "previous": {
+        "distinct_target_groups": 11,
+        "gain_pp": 2.3,
+        "paired": {
+          "lost": 126,
+          "net_gain": 23,
+          "regressed": 1,
+          "rescued": 24,
+          "retained": 849,
+          "union_count": 874
+        },
+        "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+        "reserve_plan_sha256_by_tier": {
+          "1": "351516052e90e74f41d81cd9921eb19625647a60f3bf3dc205e8a6bbfdbec213",
+          "2": "f70ded2bcc54fc3723905a0360371292af00393f9cc941bd2ad5b5a48d83f09d",
+          "3": "e65aba22d5b4642b7589aa46ea266ee4bcf4fbcb8696ce4217d82897c0c0fe95"
+        },
+        "schedule_sha256": "ee8aabfc57f42d77f7c1eb91251f938d01abf77d5b818e1260f6e28c12278cab",
+        "win_rate_pct": 85.0,
+        "wins": 850
+      },
+      "reserve_filled_n": 537,
+      "reserve_plan_sha256_by_tier": {
+        "1": "60c190cc0818f5e8480264720a6e51452499c0a171a54422dbf6f37b7ff34eab",
+        "2": "d56629fea5501ea437476055459b803d19e6f8d11d04a7f8c06ba4664be1be12",
+        "3": "d6986d062cd738dc20800d2dbf2836062ca9538e8fa1c56396b77ed5549b82a1"
+      },
+      "schedule_sha256": "c9ef52e55e59795179152f166423429550ebc2385ab93379dbfff530959f7315",
+      "screening_sha256": "72ce026be372fc21eb906f2e87b62f186cc1b997182310975bb4fdfae6009f47",
+      "split": "train",
+      "task": "T7_in_cabinet",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        85.09,
+        89.22
+      ],
+      "win_rate_pct": 87.3,
+      "wins": 873
+    },
+    {
+      "base_valid_n": 549,
+      "hand": "xhand",
+      "key": "T7_in_cabinet__xhand__sealed-test",
+      "losses": 289,
+      "per_variant": {
+        "cabinet_clutter": {
+          "losses": 149,
+          "n": 500,
+          "policy_errors": 1,
+          "rate_pct": 70.0,
+          "wilson_ci95_pct": [
+            65.84,
+            73.85
+          ],
+          "wins": 350
+        },
+        "cabinet_standard": {
+          "losses": 140,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 72.0,
+          "wilson_ci95_pct": [
+            67.91,
+            75.76
+          ],
+          "wins": 360
+        }
+      },
+      "policy_errors": 1,
+      "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+      "reserve_filled_n": 451,
+      "reserve_plan_sha256_by_tier": {
+        "1": "9e2d3f1b3fff15e02242dcad49e23ca6ab6e23fff3eef4373a48a7a855d2b97f",
+        "2": "2348f1f8d5a5be44c8b5f2c6766e8175355f84cd7472d84709abe614687c9aa6",
+        "3": "2988b0b1a616ce35209520677d493b8832dec297a66975226794debbe1438d15"
+      },
+      "schedule_sha256": "95e4c59906d2c02d9ed85d3a37e7f1290159fbb0672fd31def19309a47d6a7b9",
+      "screening_sha256": "214982d77feab9a193617465e5783713e8c22c88ac1fe61d8db9f587308c4a96",
+      "split": "sealed-test",
+      "task": "T7_in_cabinet",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        68.11,
+        73.73
+      ],
+      "win_rate_pct": 71.0,
+      "wins": 710
+    },
+    {
+      "base_valid_n": 463,
+      "hand": "xhand",
+      "key": "T7_in_cabinet__xhand__train",
+      "losses": 156,
+      "per_variant": {
+        "cabinet_clutter": {
+          "losses": 26,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 94.8,
+          "wilson_ci95_pct": [
+            92.49,
+            96.43
+          ],
+          "wins": 474
+        },
+        "cabinet_standard": {
+          "losses": 130,
+          "n": 500,
+          "policy_errors": 0,
+          "rate_pct": 74.0,
+          "wilson_ci95_pct": [
+            69.98,
+            77.65
+          ],
+          "wins": 370
+        }
+      },
+      "policy_errors": 0,
+      "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+      "reserve_filled_n": 537,
+      "reserve_plan_sha256_by_tier": {
+        "1": "dc4b608812833b89b55ed66381f628387e570f0e8c875e5a9052c68db729a123",
+        "2": "30ec998377c84f73453030e8331bfdd7b0caf4cb0e255d8e6b6e950dddde7bd1",
+        "3": "6e4ac9e898874f0e6a56d3705a5c09321c32b5b2ee49744dd3fb8c35254dfbdc"
+      },
+      "schedule_sha256": "dc39950cfd42064b3c6cbb420eafd064a95e1f09d5a92beb057998790b75f37f",
+      "screening_sha256": "72ce026be372fc21eb906f2e87b62f186cc1b997182310975bb4fdfae6009f47",
+      "split": "train",
+      "task": "T7_in_cabinet",
+      "valid_n": 1000,
+      "wilson_ci95_pct": [
+        82.02,
+        86.52
+      ],
+      "win_rate_pct": 84.4,
+      "wins": 844
+    }
+  ],
+  "date_utc": "2026-12-22",
+  "overall_win_rate_pct": 86.23,
+  "protocol": "strict_1000_episodes_per_cell_variant_balanced",
+  "total_cells": 30,
+  "total_valid_episodes": 30000,
+  "total_wins": 25869
+}

@@ -1,0 +1,10 @@
+task_id = "T4"
+name = "tiny_object_grasping"
+status = "protocol_defined"
+default_track = "G1"
+max_thickness_m = 0.015
+min_lift_m = 0.08
+min_clearance_m = 0.06
+hold_s = 1.0
+requires_resolution_verification = true
+rejected_counterexamples = ["external_support", "adhesive_false_positive"]

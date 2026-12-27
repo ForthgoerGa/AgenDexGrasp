@@ -1,0 +1,17 @@
+{
+  "split_name": "xhand_v1",
+  "env_var": "AG_XHAND_V1_ROOT",
+  "required_files": ["objects.csv", "train.txt", "test.txt", "manifest.json", "SHA256SUMS"],
+  "expected_counts": {
+    "train_instances": 89278,
+    "test_instances": 9820,
+    "total_instances": 99098,
+    "train_base_models": 16261,
+    "test_base_models": 1789,
+    "train_groups": 16043,
+    "test_groups": 1785
+  },
+  "sha256sums_digest": "c31b888e818977d49ad0e42837a9bec30b8793b7bc6b6c7f4885a9f11a1c6408",
+  "disjoint_keys": ["asset_id", "base_model_id", "parent_id", "group_id"],
+  "validation_fold_rule": "group_id partition strictly inside train"
+}

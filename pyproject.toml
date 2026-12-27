@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agendexgrasp"
+version = "0.1.0"
+description = "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "trimesh>=4.0",
+  "Pillow>=10.1",
+]
+
+[project.optional-dependencies]
+mujoco = [
+  "mujoco>=3.2",
+  "fast-simplification>=0.1.7",
+]
+pc0 = [
+  "embreex>=2.17; platform_machine == 'x86_64'",
+]
+viewer = [
+  "viser>=1.0",
+]
+all = [
+  "mujoco>=3.2",
+  "fast-simplification>=0.1.7",
+  "viser>=1.0",
+]
+
+[project.urls]
+Homepage = "https://nus-lins-lab.github.io/AgenDexGraspWeb/"
+Repository = "https://github.com/ForthgoerGa/AgenDexGrasp"
+Paper = "https://arxiv.org/abs/2612.37328"
+
+[tool.setuptools]
+packages = [
+  "dg_contracts",
+  "dg_sdk",
+  "dg_primitives",
+  "cloud_grasp",
+  "real_world",
+]
+
+[tool.setuptools.package-dir]
+dg_contracts = "packages/dg_contracts/src/dg_contracts"
+dg_sdk = "packages/dg_sdk/src/dg_sdk"
+dg_primitives = "packages/dg_primitives/src/dg_primitives"
+cloud_grasp = "experiments/cross_embodiment/cloud_grasp"
+real_world = "real_world"
+
+[tool.setuptools.package-data]
+"*" = ["*.pyi", "py.typed", "*.json"]

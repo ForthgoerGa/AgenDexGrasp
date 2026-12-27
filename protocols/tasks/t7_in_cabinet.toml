@@ -1,0 +1,31 @@
+task_id = "T7"
+name = "in_cabinet"
+scene_type = "shelf"
+status = "locked"
+default_track = "PC0"
+x_front_m = 0.46
+depth_m = 0.34
+width_m = 0.48
+panel_thickness_m = 0.020
+z_floor_m = 0.020
+opening_direction = "-X"
+arm_base_m = [0.0, 0.0, -0.10]
+target_x_m = [0.55, 0.68]
+target_y_m = [-0.10, 0.10]
+camera_tilt_deg = [12, 35]
+top_blocked = true
+require_clear_extraction_zone = true
+hold_s = 1.0
+min_clearance_m = 0.08
+min_lift_m = 0.05
+max_penetration_m = 0.002
+max_fixture_contact_n = 10.0
+max_steps = 3600
+
+[variants.cabinet_standard]
+clear_height_m = 0.28
+object_count = [1, 1]
+
+[variants.cabinet_clutter]
+clear_height_m = 0.26
+object_count = [4, 5]

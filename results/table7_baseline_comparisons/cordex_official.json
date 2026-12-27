@@ -1,0 +1,40 @@
+{
+  "benchmark": "CorDex",
+  "scope": "270 paired held-out views using category-agnostic inference on 27 objects.",
+  "reference": "Archived CorDex",
+  "baseline": {
+    "successes": 162,
+    "n": 270,
+    "success_pct": 60.0,
+    "wilson_ci95_pct": [
+      54.06,
+      65.66
+    ]
+  },
+  "AgenDexGrasp": {
+    "successes": 222,
+    "n": 270,
+    "success_pct": 82.22,
+    "wilson_ci95_pct": [
+      77.22,
+      86.32
+    ]
+  },
+  "delta_pp": 22.22,
+  "paired": {
+    "both": 130,
+    "baseline_only": 32,
+    "candidate_only": 92,
+    "neither": 16,
+    "mcnemar_exact_two_sided_p": 6.528097537856775e-08
+  },
+  "reported_test": "Paired view McNemar",
+  "stratified_object_bootstrap_delta95_pp": [
+    11.85,
+    32.22
+  ],
+  "source_sha256": {
+    "comparison.json": "da706288bfe8216345fc5260ace92816bfd3e26818e8d46392870932c06cc82e",
+    "paired.jsonl": "8083c97b59d3860ac3e33044facb435ddb4ba696b652d36d3333b119aec211fa"
+  }
+}

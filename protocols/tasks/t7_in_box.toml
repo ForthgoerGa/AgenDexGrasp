@@ -1,0 +1,37 @@
+task_id = "T7"
+name = "in_box"
+scene_type = "deep_box"
+status = "ready_v1"
+default_track = "PC0"
+center_xy_m = [0.48, 0.0]
+thickness_m = 0.015
+floor_z_m = 0.015
+clutter_generation = "random_drop"
+drop_settle_steps = 240
+post_wall_settle_steps = 60
+hold_s = 1.0
+max_steps = 3600
+max_penetration_m = 0.002
+max_fixture_contact_n = 20.0
+require_clear_extraction_zone = true
+camera_tilt_deg = [50.0, 75.0]
+camera_z_m = [0.55, 0.75]
+rejected_counterexamples = ["external_support", "not_extracted", "spill"]
+
+[variants.box_standard]
+interior_m = [0.36, 0.30, 0.16]
+object_count = [3, 5]
+rim_z_m = 0.175
+min_extract_z_m = 0.195
+min_lift_m = 0.16
+min_clearance_m = 0.16
+wall_adjacent = false
+
+[variants.box_deep]
+interior_m = [0.34, 0.28, 0.20]
+object_count = [5, 7]
+rim_z_m = 0.215
+min_extract_z_m = 0.235
+min_lift_m = 0.20
+min_clearance_m = 0.20
+wall_adjacent = false

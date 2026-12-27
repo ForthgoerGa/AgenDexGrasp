@@ -1,0 +1,54 @@
+version = 2
+track = "ORACLE_CLOUD"
+source_commit = "e562288b58e16581650e17fcb8e067138c28f814"
+control_hz = 120
+first_tick = 0
+min_completed_tick = 480
+hold_s = 1.0
+gateway_reserve = 1
+completion = "A policy may finish after the minimum duration. Score the entire continuous episode once."
+recovery = "Retries use the current scene, measured joints and surface clouds."
+final_tick = "observe and check reference only"
+frame = "world_m_z_up"
+xyz = "float32_le"
+observation = ["tick", "object_xyz_m", "environment_xyz_m", "q_rad"]
+output = "absolute_joint_positions_rad_in_body_joint_order"
+static_calibration = "robot kinematics, limits, joint order, base and tool transforms"
+simulation = "full visual surfaces without camera occlusion"
+target_samples = 8192
+target_seed_offset = 805
+static_samples_per_mesh = 32768
+static_seed = 2026
+persistent_local_samples = true
+replay_min_points = 32
+minimum_height_filter = false
+policy_point_correspondence_required = false
+contact_or_force_input = false
+live_object_pose_input = false
+allow_hidden_instance_labels = false
+
+[extensions]
+T3 = "one target, support and live unlabelled clutter in environment"
+T5 = "two target masks, support and protected object in unlabelled environment"
+T6 = "one carrier, both measured arm and hand blocks in calibrated body order"
+T7_in_box = "provisional, one target, box panels and other objects in unlabelled environment"
+T7_in_cabinet = "provisional, one target, cabinet panels and other objects in unlabelled environment"
+dynamic_samples_per_other_object = 8192
+source_index = "zero-based object slot within the compiled scene"
+task_configuration = "entrypoint selection before reset"
+simulation_target_order = "episode-local anonymous mask slots"
+wire = "one sensor per mask, packed environment on the first sensor only"
+
+[max_ticks]
+T3 = 3600
+T5 = 3600
+T6 = 1320
+T7_in_box = 3600
+T7_in_cabinet = 3600
+
+[wall_s]
+T3 = 1800
+T5 = 1800
+T6 = 660
+T7_in_box = 1800
+T7_in_cabinet = 1800

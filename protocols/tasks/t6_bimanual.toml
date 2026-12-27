@@ -1,0 +1,12 @@
+task_id = "T6"
+name = "bimanual_grasping"
+status = "ready_v1"
+default_track = "G1"
+subtasks = ["6A_handled_carriers", "6B_handle_free_bodies"]
+min_lift_m = 0.10
+min_clearance_m = 0.10
+hold_s = 1.0
+max_tilt_deg = 10.0
+load_share_ratio_bounds = [0.25, 0.75]
+require_bilateral_contact = true
+rejected_counterexamples = ["single_arm_carry", "unilateral_touch", "wall_pinch"]

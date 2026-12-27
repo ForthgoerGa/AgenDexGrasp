@@ -1,0 +1,13 @@
+task_id = "T3"
+name = "dense_clutter_grasping"
+status = "ready_v1"
+default_track = "G1"
+object_tiers = [[9, 15], [16, 25]]
+min_visible_pixels = 16
+min_visible_fraction = 0.10
+min_lift_m = 0.10
+min_clearance_m = 0.10
+hold_s = 1.0
+extra_pick_lift_threshold_m = 0.10
+max_neighbor_displacement_warn_m = 0.01
+rejected_counterexamples = ["extra_pick", "table_spill", "wrong_target"]

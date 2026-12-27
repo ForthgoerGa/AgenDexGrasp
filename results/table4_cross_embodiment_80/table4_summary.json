@@ -1,0 +1,25 @@
+{
+  "table": "Table IV: Cross-embodiment performance on general object grasping (80 embodiments)",
+  "policy": "experiments/cross_embodiment/cloud_grasp/tri.json (zero-shot) + few.json (few-shot)",
+  "aggregates_pct": {
+    "seen_24_configs_train_objects": 93.01,
+    "seen_24_configs_test_objects": 92.89,
+    "seen_hands_unseen_arms_24_configs": {
+      "zero_shot": 91.66,
+      "few_shot": 92.03
+    },
+    "unseen_hands_seen_arms_16_configs": {
+      "zero_shot": 79.15,
+      "few_shot": 92.12
+    },
+    "unseen_hands_unseen_arms_16_configs": {
+      "zero_shot": 78.19,
+      "few_shot": 90.84
+    },
+    "all_56_unseen_configs": {
+      "zero_shot": 84.24,
+      "few_shot": 91.72
+    }
+  },
+  "total_configurations": 80
+}

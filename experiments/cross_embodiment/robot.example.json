@@ -1,0 +1,10 @@
+{
+  "arm_urdf": "models/arm.urdf",
+  "arm_base": "link_base",
+  "arm_joints": ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6", "joint7"],
+  "hand_urdf": "models/hand.urdf",
+  "hand_root": "right_hand_link",
+  "packages": {},
+  "T_world_base": null,
+  "T_last_palm": null
+}

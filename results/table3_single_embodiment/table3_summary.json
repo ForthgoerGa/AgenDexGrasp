@@ -1,0 +1,140 @@
+{
+  "table": "Table III: Single-embodiment grasping performance (arXiv:2612.37328v2)",
+  "averages_pct": {
+    "xhand": {
+      "train": 90.25,
+      "test": 87.78
+    },
+    "shadow": {
+      "train": 89.38,
+      "test": 87.01
+    },
+    "wuji": {
+      "train": 90.15,
+      "test": 86.63
+    },
+    "overall_test_mean": 87.14
+  },
+  "tasks": [
+    {
+      "task": "General object grasping",
+      "category": "Tabletop",
+      "train_objects": 5685,
+      "test_objects": 6376,
+      "xhand_train_sr_pct": 96.48,
+      "xhand_test_sr_pct": 96.17,
+      "shadow_train_sr_pct": 93.25,
+      "shadow_test_sr_pct": 93.52,
+      "wuji_train_sr_pct": 92.42,
+      "wuji_test_sr_pct": 92.58
+    },
+    {
+      "task": "Conditional grasping",
+      "category": "Tabletop",
+      "train_objects": 5685,
+      "test_objects": 6376,
+      "xhand_train_sr_pct": 93.53,
+      "xhand_test_sr_pct": 93.79,
+      "shadow_train_sr_pct": 86.74,
+      "shadow_test_sr_pct": 86.2,
+      "wuji_train_sr_pct": 88.39,
+      "wuji_test_sr_pct": 88.11
+    },
+    {
+      "task": "Dynamic object grasping",
+      "category": "Tabletop",
+      "train_objects": 5685,
+      "test_objects": 6376,
+      "xhand_train_sr_pct": 93.54,
+      "xhand_test_sr_pct": 93.17,
+      "shadow_train_sr_pct": 89.65,
+      "shadow_test_sr_pct": 89.73,
+      "wuji_train_sr_pct": 89.28,
+      "wuji_test_sr_pct": 89.58
+    },
+    {
+      "task": "Tiny/flat object grasping",
+      "category": "Tabletop",
+      "train_objects": 1000,
+      "test_objects": 1000,
+      "xhand_train_sr_pct": 88.7,
+      "xhand_test_sr_pct": 87.4,
+      "shadow_train_sr_pct": 92.2,
+      "shadow_test_sr_pct": 89.2,
+      "wuji_train_sr_pct": 93.1,
+      "wuji_test_sr_pct": 94.5
+    },
+    {
+      "task": "Functional grasping",
+      "category": "Tabletop",
+      "train_objects": 7692,
+      "test_objects": 1818,
+      "xhand_train_sr_pct": 89.29,
+      "xhand_test_sr_pct": 91.25,
+      "shadow_train_sr_pct": 85.66,
+      "shadow_test_sr_pct": 86.3,
+      "wuji_train_sr_pct": 90.15,
+      "wuji_test_sr_pct": 91.2
+    },
+    {
+      "task": "Multi-object grasping",
+      "category": "Tabletop",
+      "train_objects": 1000,
+      "test_objects": 1000,
+      "xhand_train_sr_pct": 97.2,
+      "xhand_test_sr_pct": 93.4,
+      "shadow_train_sr_pct": 97.3,
+      "shadow_test_sr_pct": 95.2,
+      "wuji_train_sr_pct": 97.1,
+      "wuji_test_sr_pct": 95.5
+    },
+    {
+      "task": "Grasping in dense clutter",
+      "category": "Tabletop",
+      "train_objects": 1000,
+      "test_objects": 1000,
+      "xhand_train_sr_pct": 92.4,
+      "xhand_test_sr_pct": 88.5,
+      "shadow_train_sr_pct": 88.7,
+      "shadow_test_sr_pct": 85.0,
+      "wuji_train_sr_pct": 92.6,
+      "wuji_test_sr_pct": 91.0
+    },
+    {
+      "task": "Bimanual grasping",
+      "category": "Tabletop",
+      "train_objects": 1000,
+      "test_objects": 1000,
+      "xhand_train_sr_pct": 81.5,
+      "xhand_test_sr_pct": 77.5,
+      "shadow_train_sr_pct": 85.1,
+      "shadow_test_sr_pct": 80.1,
+      "wuji_train_sr_pct": 83.4,
+      "wuji_test_sr_pct": 79.2
+    },
+    {
+      "task": "In-cabinet grasping",
+      "category": "Confined-Space",
+      "train_objects": 1000,
+      "test_objects": 1000,
+      "xhand_train_sr_pct": 84.4,
+      "xhand_test_sr_pct": 71.0,
+      "shadow_train_sr_pct": 85.0,
+      "shadow_test_sr_pct": 77.2,
+      "wuji_train_sr_pct": 87.3,
+      "wuji_test_sr_pct": 58.0
+    },
+    {
+      "task": "In-box grasping",
+      "category": "Confined-Space",
+      "train_objects": 1000,
+      "test_objects": 1000,
+      "xhand_train_sr_pct": 85.5,
+      "xhand_test_sr_pct": 85.6,
+      "shadow_train_sr_pct": 90.2,
+      "shadow_test_sr_pct": 87.6,
+      "wuji_train_sr_pct": 87.8,
+      "wuji_test_sr_pct": 86.6
+    }
+  ]
+}

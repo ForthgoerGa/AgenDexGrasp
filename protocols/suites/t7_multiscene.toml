@@ -1,0 +1,6 @@
+suite_id = "T7"
+name = "multi_scene_constraints"
+status = "suite_defined"
+scenes = ["tabletop", "shelf", "deep_box"]
+require_clear_extraction_zone = true
+rejected_counterexamples = ["external_support", "not_extracted"]

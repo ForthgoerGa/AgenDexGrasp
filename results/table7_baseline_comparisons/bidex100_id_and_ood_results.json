@@ -1,0 +1,184 @@
+{
+  "benchmark": "BiDex-100 Native MuJoCo Simulation Evaluation (ID and OOD Domains)",
+  "embodiment": "Dual Franka FR3 v2 + Dual Sharpa Hands (58-DoF at 25 Hz)",
+  "eval_dataset_h5_sha256": "7903a930c6596e98bb2d05ecb49a1b77341051900861e19f646cdfd512746b0a",
+  "paper_reporting_note": "The manuscript reports ID and OOD separately, with 50 trials per domain for each task. The VLA baselines use multi-view RGB images and proprioception. AgenDexGrasp uses 3D point clouds from calibrated depth cameras.",
+  "tasks": {
+    "row7_lower_shelf": {
+      "agendexgrasp": {
+        "ID": {
+          "n": 50,
+          "rate_pct": 96.0,
+          "wilson_ci95_pct": [
+            86.5,
+            98.9
+          ],
+          "wins": 48
+        },
+        "OOD": {
+          "n": 50,
+          "rate_pct": 98.0,
+          "wilson_ci95_pct": [
+            89.5,
+            99.6
+          ],
+          "wins": 49
+        },
+        "pooled_ID_OOD": {
+          "n": 100,
+          "rate_pct": 97.0,
+          "wins": 97
+        }
+      },
+      "dev_gate": {
+        "n": 20,
+        "rate_pct": 100.0,
+        "seed_range": "51000-51019",
+        "wins": 20
+      },
+      "frozen_policy_sha256": "f64d0c8075458f0a7ad13ccbfa2474c89286ff7de69873c861e1c65279e5c494",
+      "horizon_steps": 1281,
+      "official_leaderboard_baselines": {
+        "GR00T-N1.7": {
+          "ID_score": 83.0,
+          "ID_succ_pct": 70.0,
+          "OOD_score": 4.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "Galaxea-G0.5": {
+          "ID_score": 28.0,
+          "ID_succ_pct": 0.0,
+          "OOD_score": 0.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "InternVLA-A1.5": {
+          "ID_score": 0.0,
+          "ID_succ_pct": 0.0,
+          "OOD_score": 0.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "LingBot-VLA-v2": {
+          "ID_score": 65.0,
+          "ID_succ_pct": 38.0,
+          "OOD_score": 0.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "OpenDM-DM05": {
+          "ID_score": 5.0,
+          "ID_succ_pct": 2.0,
+          "OOD_score": 0.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "Xiaomi-XR1": {
+          "ID_score": 0.0,
+          "ID_succ_pct": 0.0,
+          "OOD_score": 0.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "pi0.5": {
+          "ID_score": 72.0,
+          "ID_succ_pct": 48.0,
+          "OOD_score": 1.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        }
+      },
+      "task_id": "Instruction_Following/take_teapot_into_tray_then_put_back_on_shelf"
+    },
+    "row8_basket": {
+      "agendexgrasp": {
+        "ID": {
+          "n": 50,
+          "rate_pct": 90.0,
+          "wilson_ci95_pct": [
+            78.6,
+            95.7
+          ],
+          "wins": 45
+        },
+        "OOD": {
+          "n": 50,
+          "rate_pct": 90.0,
+          "wilson_ci95_pct": [
+            78.6,
+            95.7
+          ],
+          "wins": 45
+        },
+        "pooled_ID_OOD": {
+          "n": 100,
+          "rate_pct": 90.0,
+          "wins": 90
+        }
+      },
+      "dev_gate": {
+        "n": 20,
+        "rate_pct": 95.0,
+        "seed_range": "52000-52019",
+        "wins": 19
+      },
+      "frozen_policy_sha256": "57778c9d0353e5f5c9e3970c1eaa0caf913c26e979fdf9b118a526048b0830fc",
+      "horizon_steps": 2616,
+      "official_leaderboard_baselines": {
+        "GR00T-N1.7": {
+          "ID_score": 65.0,
+          "ID_succ_pct": 32.0,
+          "OOD_score": 45.0,
+          "OOD_succ_pct": 10.0,
+          "n": 50
+        },
+        "Galaxea-G0.5": {
+          "ID_score": 48.0,
+          "ID_succ_pct": 18.0,
+          "OOD_score": 10.0,
+          "OOD_succ_pct": 2.0,
+          "n": 50
+        },
+        "InternVLA-A1.5": {
+          "ID_score": 1.0,
+          "ID_succ_pct": 0.0,
+          "OOD_score": 0.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "LingBot-VLA-v2": {
+          "ID_score": 71.0,
+          "ID_succ_pct": 46.0,
+          "OOD_score": 28.0,
+          "OOD_succ_pct": 4.0,
+          "n": 50
+        },
+        "OpenDM-DM05": {
+          "ID_score": 63.0,
+          "ID_succ_pct": 26.0,
+          "OOD_score": 35.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "Xiaomi-XR1": {
+          "ID_score": 48.0,
+          "ID_succ_pct": 0.0,
+          "OOD_score": 20.0,
+          "OOD_succ_pct": 0.0,
+          "n": 50
+        },
+        "pi0.5": {
+          "ID_score": 73.0,
+          "ID_succ_pct": 48.0,
+          "OOD_score": 44.0,
+          "OOD_succ_pct": 20.0,
+          "n": 50
+        }
+      },
+      "task_id": "Memory/drop_fruits_in_basket_then_remove_in_order"
+    }
+  },
+  "upstream_commit": "5d077559b0c648bd1c4f32261a8032785740cb01",
+  "upstream_repo": "https://github.com/robbyant-research/BiDex-100"
+}

@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+export PYTHONPATH="" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+exec nice -n 10 @LAB_ROOT@/bin/python -Bu "$@"

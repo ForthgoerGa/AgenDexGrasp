@@ -1,0 +1,159 @@
+{
+  "schema": "oracle_cloud_v2_policy_snapshot_v1",
+  "protocol": "ORACLE_CLOUD v2",
+  "protocol_sha256": "706f907fe47cabd07aa21e154772afa294c9652463bd30daf9410ed308685834",
+  "sampler_sha256": "4955049e22896f785252aece50a76b0ee802db8634ce6be4584aa0ab414cb55d",
+  "engine": "isaac",
+  "digest": "SHA-256 of json.dumps(policy_sources, sort_keys=True).encode(\"utf-8\"), using relative source paths under entries and skills as keys.",
+  "policies": [
+    {
+      "controller": "candidate",
+      "entry": "entries/oracle_cloud.py",
+      "entrypoint": "entries.oracle_cloud:run_candidate",
+      "file_count": 46,
+      "hand_closure_sha256": {
+        "shadow": "17064ef49669213e55b9e9a5769d55ae67bd5c7d51698c8a325572e486287d9d",
+        "wuji": "e1b5a6dc919922715cbc0212157971df0254b94d9e02c6b030a4d4412e574e9c",
+        "xhand": "4a3edb97276519d684c9df97b7627ad65d13ebecb1b4be826159c1556ec6ecc9"
+      },
+      "hands": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ],
+      "object_profile": "task-general-v1",
+      "path": "opc_t3",
+      "planned_episodes": 6000,
+      "policy_sha256": "ad6487517486a7c92330044e72ec102d430010367ef614abccb6a82c6417ab68",
+      "task": "T3",
+      "evaluated_hands_in_table3": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ]
+    },
+    {
+      "controller": "candidate",
+      "entry": "entries/oracle_cloud.py",
+      "entrypoint": "entries.oracle_cloud:run_candidate",
+      "file_count": 46,
+      "hand_closure_sha256": {
+        "shadow": "adeac3bb397fb0643c76ed36e11755fcbb540263ad63034137732ec0e2cd5a85",
+        "wuji": "7cecafd5b73950b50f2c0ec78343d61cee5bd0c528ab8854e59db1d425dae1a5",
+        "xhand": "2f8a5f5a6cf12493be41ed0d4b26cd5966e01196fbebde360e3f88f50d465975"
+      },
+      "hands": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ],
+      "object_profile": "task-general-v1",
+      "path": "opc_t5",
+      "planned_episodes": 6000,
+      "policy_sha256": "b1dd6b02bd6c508516518f42a5c92190d9dcd54ce9415ed1626114963a187a34",
+      "task": "T5",
+      "evaluated_hands_in_table3": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ]
+    },
+    {
+      "controller": "candidate",
+      "entry": "entries/oracle_cloud.py",
+      "entrypoint": "entries.oracle_cloud:run_candidate",
+      "file_count": 46,
+      "hand_closure_sha256": {
+        "shadow": "160831c5363b276b696148c98f072e55de4d40ad253e315c3da302b9a06f52de",
+        "wuji": "b1b243083a55746c2c56de63c30cb33f13818ea68060595496d9f3357e9e73dc",
+        "xhand": "fd139a4fed7d66dc983440ad67628df42cafc41f58dab08396569469608e004a"
+      },
+      "hands": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ],
+      "object_profile": "t6b-side20-v1",
+      "path": "opc_t6",
+      "planned_episodes": 6000,
+      "policy_sha256": "d408347692656da9074eb93850a50da4d16a8c7967f87c6dcc9595b17985ddc4",
+      "task": "T6",
+      "evaluated_hands_in_table3": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ]
+    },
+    {
+      "controller": "candidate",
+      "entry": "entries/oracle_cloud.py",
+      "entrypoint": "entries.oracle_cloud:run_box_candidate",
+      "file_count": 46,
+      "hand_closure_sha256": {
+        "shadow": "8bd256f8a649ac2dfaca3cee8c5784cb47461d7bb982bc72cd2243b1e1669d89",
+        "wuji": "50743cc50d304a8580a8da07e5753dd742e92c7e3389b9f0ff2c8cc6885886ad",
+        "xhand": "0ec801488a887b663b0e9cf07b06fb420887a097692e4477f4a25b14716c4597"
+      },
+      "hands": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ],
+      "object_profile": "box-min20-v1",
+      "path": "opc_t7_in_box",
+      "planned_episodes": 6000,
+      "policy_sha256": "9bed463c1fbc67293bcca210f53d8c3d24133c8a3d2618beb610b83f4a8c363d",
+      "task": "T7_in_box",
+      "evaluated_hands_in_table3": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ]
+    },
+    {
+      "controller": "candidate",
+      "entry": "entries/oracle_cloud.py",
+      "entrypoint": "entries.oracle_cloud:run_cabinet_candidate",
+      "file_count": 46,
+      "hand_closure_sha256": {
+        "shadow": "342bec580a17fe73fb063426d471bef62762371d02484e648c67c3cd20afc305",
+        "wuji": "94a965f326392b9f87ccfdf0469a2ee2cc4d96a42df692064caf9ea772390a60",
+        "xhand": "767715553215b90b76e9d9f8ee2c4b4009733fd32b2014f9ee75ba6a05b6f73a"
+      },
+      "hands": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ],
+      "object_profile": "cabinet-front-half-v3",
+      "path": "opc_t7_in_cabinet",
+      "planned_episodes": 6000,
+      "policy_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+      "task": "T7_in_cabinet",
+      "evaluated_hands_in_table3": [
+        "xhand",
+        "shadow"
+      ]
+    },
+    {
+      "task": "T7_in_cabinet",
+      "path": "opc_t7_in_cabinet_wuji",
+      "object_profile": "cabinet-front-half-v3",
+      "hands": [
+        "xhand",
+        "shadow",
+        "wuji"
+      ],
+      "evaluated_hands_in_table3": [
+        "wuji"
+      ],
+      "controller": "candidate",
+      "entry": "entries/oracle_cloud.py",
+      "entrypoint": "entries.oracle_cloud:run_cabinet_candidate",
+      "file_count": 46,
+      "policy_sha256": "2370e3f1f3e8bf3535ba3707410ba1753f911b4da35e8bf4359b4087030eaef2",
+      "parent_sha256": "43ff003d0c2c570fd844481ca5a2252dc233e5986fcb34ee5fadeb452b416205",
+      "note": "Merged active library snapshot including the final Wuji T7_in_cabinet controller evaluated in Table III."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dg-records"
+version = "0.1.0"
+description = "This trusted package defines audit events, episode bundles, cost ledgers, and internal interfaces."
+requires-python = ">=3.11"
+dependencies = ["dg-contracts", "numpy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.pyi", "py.typed"]

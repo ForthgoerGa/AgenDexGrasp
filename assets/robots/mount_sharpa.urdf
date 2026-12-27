@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="mount_sharpa">
+  <link name="right_hand_wrist">
+    <inertial>
+      <origin xyz="-2.34E-3 2.2E-4 1.5E-2" rpy="0 0 0" />
+      <mass value="0.0505" />
+      <inertia ixx="1.25E-5" ixy="7.33E-9" ixz="5.4E-8" iyy="1.13E-5" iyz="1.01E-8" izz="1.64E-5" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="components/mount_sharpa/meshes/wrist_B.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="components/mount_sharpa/meshes/wrist_collision.STL" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

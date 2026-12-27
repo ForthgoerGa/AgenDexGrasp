@@ -1,0 +1,84 @@
+version = 1
+control_hz = 120
+tolerance = 1e-6
+scope = "Active compiler scenes apply max_robot_force_n to each hand net force and arm contact median. Other motion and impact limits are telemetry references."
+
+measured_acceleration = "Prepend the reset position once so v_0 = 0 and the first acceleration is (q_1 - q_0) * control_hz^2. Report peak and three-tick same-direction acceleration."
+
+[max_steps]
+T1 = 1080
+T2 = 960
+T3 = 3600
+T4 = 960
+T5 = 3600
+T6 = 1320
+T7_tabletop = 1080
+T7_cabinet = 3600
+T7_box = 3600
+T8 = 1080
+T9 = 1080
+
+[standard]
+max_cmd_arm_vel_rad_s = 1.20
+max_meas_arm_vel_rad_s = 1.50
+
+[dual_or_confined]
+max_cmd_arm_vel_rad_s = 1.00
+max_meas_arm_vel_rad_s = 1.25
+
+[common]
+max_robot_force_n = 100.0
+max_meas_arm_vel_peak_rad_s = 1.85
+max_cmd_hand_vel_rad_s = 2.50
+max_meas_hand_vel_rad_s = 3.20
+max_meas_hand_vel_peak_rad_s = 4.00
+max_cmd_arm_accel_rad_s2 = 6.0
+max_meas_arm_accel_rad_s2 = 20.0
+max_meas_arm_accel_peak_rad_s2 = 45.0
+max_cmd_hand_accel_rad_s2 = 15.0
+max_cmd_arm_jerk_rad_s3 = 45.0
+max_rms_cmd_arm_jerk_rad_s3 = 15.0
+max_cmd_hand_jerk_rad_s3 = 120.0
+max_arm_contact_n = 2.0
+max_arm_contact_peak_n = 5.0
+max_table_contact_n = 20.0
+max_table_contact_peak_n = 35.0
+max_hand_impact_n = 35.0
+max_hand_impact_impulse_ns = 1.2
+max_hand_impact_peak_n = 80.0
+max_hand_crush_n = 60.0
+
+[windows]
+robot_force_median_ticks = 5
+measured_velocity_consecutive_ticks = 2
+measured_acceleration_consecutive_ticks = 3
+arm_contact_consecutive_ticks = 2
+table_contact_median_ticks = 3
+hand_net_force_median_ticks = 3
+hand_scalar_force_median_ticks = 3
+hand_net_impulse_ticks = 4
+peak_ticks = 1
+
+[planning]
+arm_vel_rad_s = 0.85
+dual_or_confined_arm_vel_rad_s = 0.75
+arm_accel_rad_s2 = 3.5
+arm_jerk_rad_s3 = 25.0
+hand_vel_rad_s = 1.80
+hand_accel_rad_s2 = 8.0
+hand_jerk_rad_s3 = 60.0
+
+[drive.arm]
+type = "acceleration"
+stiffness = 2000.0
+damping = 95.0
+armature = 0.01
+max_velocity_rad_s = 2.0
+
+[drive.finger]
+type = "force"
+stiffness = 5.0
+damping = 0.15
+armature = 0.00035
+effort_cap_nm = 0.85
+max_velocity_rad_s = 3.0

@@ -1,0 +1,116 @@
+{
+  "benchmark": "CMap unconditioned",
+  "checkpoint_sha256": "127e9ae305435e59c520631d25e0ef7563016f2af9ea282a673a0863fcdc26ad",
+  "comparison_note": "The original Shadow checkpoint receipts were reused. The unchanged Shadow v3 policy ran again in v4. Hardware and batching differ from the first Shadow run. The three hands carry equal weight. Wilson intervals describe proposal proportions and do not account for clustering by object.",
+  "frozen_sha256": "d6d905306e1b379f8704b5e04908b8703cfa1a7a00f73cd423a77b66f4c1c264",
+  "hands": {
+    "allegro": {
+      "agent_pass": 983,
+      "agent_sr_pct": 98.3,
+      "agent_wilson95_pct": [
+        97.2944,
+        98.93593
+      ],
+      "baseline_pass": 940,
+      "baseline_sr_pct": 94.0,
+      "baseline_wilson95_pct": [
+        92.35289,
+        95.31035
+      ],
+      "delta_pp": 4.3,
+      "n": 1000,
+      "paired": {
+        "agent_only": 60,
+        "both": 923,
+        "checkpoint_only": 17,
+        "neither": 0
+      }
+    },
+    "barrett": {
+      "agent_pass": 979,
+      "agent_sr_pct": 97.9,
+      "agent_wilson95_pct": [
+        96.81097,
+        98.62243
+      ],
+      "baseline_pass": 908,
+      "baseline_sr_pct": 90.8,
+      "baseline_wilson95_pct": [
+        88.84913,
+        92.43861
+      ],
+      "delta_pp": 7.1,
+      "n": 1000,
+      "paired": {
+        "agent_only": 89,
+        "both": 890,
+        "checkpoint_only": 18,
+        "neither": 3
+      }
+    },
+    "shadowhand": {
+      "agent_pass": 982,
+      "agent_sr_pct": 98.2,
+      "agent_wilson95_pct": [
+        97.17267,
+        98.85843
+      ],
+      "baseline_pass": 989,
+      "baseline_sr_pct": 98.9,
+      "baseline_wilson95_pct": [
+        98.04106,
+        99.38468
+      ],
+      "delta_pp": -0.7,
+      "n": 1000,
+      "paired": {
+        "agent_only": 11,
+        "both": 971,
+        "checkpoint_only": 18,
+        "neither": 0
+      }
+    }
+  },
+  "lock_sha256": "d8fcbf78bc08413dc3192c808dfaab4aab8604adbc124ac2f8c068d0f93e2c4b",
+  "method": "T(R,O) Grasp",
+  "metric": "Final translation relative to post-close at most 0.020 m after six perturbations",
+  "objects": 10,
+  "overall": {
+    "agent_pass": 2944,
+    "agent_sr_pct": 98.13333,
+    "agent_wilson95_pct": [
+      97.58387,
+      98.55968
+    ],
+    "baseline_pass": 2837,
+    "baseline_sr_pct": 94.56667,
+    "baseline_wilson95_pct": [
+      93.69706,
+      95.32228
+    ],
+    "delta_pp": 3.56667,
+    "n": 3000,
+    "paired": {
+      "agent_only": 160,
+      "both": 2784,
+      "checkpoint_only": 53,
+      "neither": 3
+    }
+  },
+  "paired_inputs_verified": true,
+  "paired_sha256": "76149c3385a2e3d78887b6e9dbdd23082426874e69042543c0d6d7f7efa4d837",
+  "policy": "v4",
+  "proposals_per_object_per_hand": 100,
+  "protocol": "100 closure steps, then 100 steps per direction in +X, +Y, +Z, -X, -Y, -Z under zero gravity. Score net displacement from the post-close origin after the sequence.",
+  "retries": 0,
+  "shadow_checkpoint_reused": true,
+  "simulator": "Isaac Gym Preview 4",
+  "training_n_per_hand": 2200,
+  "training_pass": {
+    "allegro": 2196,
+    "barrett": 2169,
+    "shadowhand": 2190
+  },
+  "validator_sha256": "431d4d3e4dde54e4c74b1bd850e207b045993f92a372cec42850e9e6add6621a",
+  "vq_sha256": "398bee28a30f901a39ae3d4e935d8763be6f068ffe0c35b88722adde82cf36ca"
+}

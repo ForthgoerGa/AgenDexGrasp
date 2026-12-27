@@ -1,0 +1,1 @@
+{"lanes": 12, "seed": 20261220, "quotas": {"train": 500, "test": 500}, "policies": {"xhand": {"sha": "0017475263d8a06ba692eb1851034557f6c4c1dedb639044383986f456b87886", "it": 502}, "shadow": {"sha": "f76d6417a079af19e330141b43d413ee9e451eda289a2f34c03bec24f123b7ed", "it": 502}, "wuji": {"sha": "3ff430b44ac82aaea83e699a65143603059be3bab568af564beefd7f878acbd3", "it": 502}}}

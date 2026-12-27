@@ -1,0 +1,7 @@
+{
+  "gate_sha256": "3fba3a662efbf30f5d717d99a00d3b72eb11f9ebf98efd645d8de9a437401daa",
+  "parent_sha256": "8e2951217b8aac1f56cf652aef844ac91980618af25992c542552fd1ba8e299f",
+  "stage": "target collision pieces before carrier construction",
+  "task": "T6B",
+  "version": "t6b-side20-v1"
+}

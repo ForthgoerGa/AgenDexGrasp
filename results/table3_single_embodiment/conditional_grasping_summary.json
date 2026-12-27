@@ -1,0 +1,1251 @@
+{
+  "test": {
+    "all": {
+      "all": {
+        "XHand": {
+          "objects": 6376,
+          "attempts": 6376,
+          "skip": 0,
+          "valid": 6376,
+          "wins": 5980,
+          "rate": 0.937892095357591,
+          "counts": {
+            "success": 5980,
+            "angle": 4,
+            "lift_zero": 302,
+            "lift_short": 90
+          }
+        },
+        "Shadow": {
+          "objects": 6376,
+          "attempts": 6376,
+          "skip": 0,
+          "valid": 6376,
+          "wins": 5496,
+          "rate": 0.8619824341279799,
+          "counts": {
+            "success": 5496,
+            "lift_zero": 774,
+            "lift_short": 105,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 6376,
+          "attempts": 6376,
+          "skip": 0,
+          "valid": 6376,
+          "wins": 5618,
+          "rate": 0.8811166875784191,
+          "counts": {
+            "lift_zero": 635,
+            "success": 5618,
+            "lift_short": 123
+          }
+        },
+        "all": {
+          "objects": 6376,
+          "attempts": 19128,
+          "skip": 0,
+          "valid": 19128,
+          "wins": 17094,
+          "rate": 0.89366373902133,
+          "counts": {
+            "success": 17094,
+            "lift_zero": 1711,
+            "angle": 5,
+            "lift_short": 318
+          }
+        }
+      }
+    },
+    "tilt": {
+      "0–<30°": {
+        "XHand": {
+          "objects": 1708,
+          "attempts": 1708,
+          "skip": 0,
+          "valid": 1708,
+          "wins": 1553,
+          "rate": 0.9092505854800936,
+          "counts": {
+            "success": 1553,
+            "lift_zero": 118,
+            "lift_short": 37
+          }
+        },
+        "Shadow": {
+          "objects": 1708,
+          "attempts": 1708,
+          "skip": 0,
+          "valid": 1708,
+          "wins": 1364,
+          "rate": 0.7985948477751756,
+          "counts": {
+            "success": 1364,
+            "lift_zero": 313,
+            "lift_short": 31
+          }
+        },
+        "Wuji": {
+          "objects": 1708,
+          "attempts": 1708,
+          "skip": 0,
+          "valid": 1708,
+          "wins": 1431,
+          "rate": 0.8378220140515222,
+          "counts": {
+            "lift_zero": 232,
+            "success": 1431,
+            "lift_short": 45
+          }
+        },
+        "all": {
+          "objects": 1708,
+          "attempts": 5124,
+          "skip": 0,
+          "valid": 5124,
+          "wins": 4348,
+          "rate": 0.8485558157689306,
+          "counts": {
+            "success": 4348,
+            "lift_zero": 663,
+            "lift_short": 113
+          }
+        }
+      },
+      "30–<45°": {
+        "XHand": {
+          "objects": 2027,
+          "attempts": 2027,
+          "skip": 0,
+          "valid": 2027,
+          "wins": 1938,
+          "rate": 0.9560927479033053,
+          "counts": {
+            "success": 1938,
+            "lift_zero": 56,
+            "lift_short": 33
+          }
+        },
+        "Shadow": {
+          "objects": 2027,
+          "attempts": 2027,
+          "skip": 0,
+          "valid": 2027,
+          "wins": 1789,
+          "rate": 0.8825851011346818,
+          "counts": {
+            "success": 1789,
+            "lift_zero": 209,
+            "lift_short": 29
+          }
+        },
+        "Wuji": {
+          "objects": 2027,
+          "attempts": 2027,
+          "skip": 0,
+          "valid": 2027,
+          "wins": 1835,
+          "rate": 0.9052787370498273,
+          "counts": {
+            "success": 1835,
+            "lift_zero": 156,
+            "lift_short": 36
+          }
+        },
+        "all": {
+          "objects": 2027,
+          "attempts": 6081,
+          "skip": 0,
+          "valid": 6081,
+          "wins": 5562,
+          "rate": 0.9146521953626048,
+          "counts": {
+            "success": 5562,
+            "lift_zero": 421,
+            "lift_short": 98
+          }
+        }
+      },
+      "45–<55°": {
+        "XHand": {
+          "objects": 1703,
+          "attempts": 1703,
+          "skip": 0,
+          "valid": 1703,
+          "wins": 1611,
+          "rate": 0.9459776864357017,
+          "counts": {
+            "success": 1611,
+            "lift_zero": 76,
+            "lift_short": 15,
+            "angle": 1
+          }
+        },
+        "Shadow": {
+          "objects": 1703,
+          "attempts": 1703,
+          "skip": 0,
+          "valid": 1703,
+          "wins": 1541,
+          "rate": 0.9048737522019965,
+          "counts": {
+            "lift_zero": 137,
+            "success": 1541,
+            "lift_short": 24,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 1703,
+          "attempts": 1703,
+          "skip": 0,
+          "valid": 1703,
+          "wins": 1532,
+          "rate": 0.8995889606576629,
+          "counts": {
+            "success": 1532,
+            "lift_short": 23,
+            "lift_zero": 148
+          }
+        },
+        "all": {
+          "objects": 1703,
+          "attempts": 5109,
+          "skip": 0,
+          "valid": 5109,
+          "wins": 4684,
+          "rate": 0.9168134664317871,
+          "counts": {
+            "success": 4684,
+            "lift_zero": 361,
+            "lift_short": 62,
+            "angle": 2
+          }
+        }
+      },
+      "55–<60°": {
+        "XHand": {
+          "objects": 938,
+          "attempts": 938,
+          "skip": 0,
+          "valid": 938,
+          "wins": 878,
+          "rate": 0.9360341151385928,
+          "counts": {
+            "success": 878,
+            "angle": 3,
+            "lift_zero": 52,
+            "lift_short": 5
+          }
+        },
+        "Shadow": {
+          "objects": 938,
+          "attempts": 938,
+          "skip": 0,
+          "valid": 938,
+          "wins": 802,
+          "rate": 0.8550106609808102,
+          "counts": {
+            "success": 802,
+            "lift_zero": 115,
+            "lift_short": 21
+          }
+        },
+        "Wuji": {
+          "objects": 938,
+          "attempts": 938,
+          "skip": 0,
+          "valid": 938,
+          "wins": 820,
+          "rate": 0.8742004264392325,
+          "counts": {
+            "success": 820,
+            "lift_zero": 99,
+            "lift_short": 19
+          }
+        },
+        "all": {
+          "objects": 938,
+          "attempts": 2814,
+          "skip": 0,
+          "valid": 2814,
+          "wins": 2500,
+          "rate": 0.8884150675195451,
+          "counts": {
+            "success": 2500,
+            "angle": 3,
+            "lift_zero": 266,
+            "lift_short": 45
+          }
+        }
+      }
+    },
+    "source": {
+      "Objaverse-XL": {
+        "XHand": {
+          "objects": 4737,
+          "attempts": 4737,
+          "skip": 0,
+          "valid": 4737,
+          "wins": 4403,
+          "rate": 0.9294912391809161,
+          "counts": {
+            "success": 4403,
+            "angle": 3,
+            "lift_zero": 260,
+            "lift_short": 71
+          }
+        },
+        "Shadow": {
+          "objects": 4737,
+          "attempts": 4737,
+          "skip": 0,
+          "valid": 4737,
+          "wins": 4045,
+          "rate": 0.8539159805784252,
+          "counts": {
+            "success": 4045,
+            "lift_zero": 615,
+            "lift_short": 76,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 4737,
+          "attempts": 4737,
+          "skip": 0,
+          "valid": 4737,
+          "wins": 4104,
+          "rate": 0.8663711209626346,
+          "counts": {
+            "lift_zero": 534,
+            "success": 4104,
+            "lift_short": 99
+          }
+        },
+        "all": {
+          "objects": 4737,
+          "attempts": 14211,
+          "skip": 0,
+          "valid": 14211,
+          "wins": 12552,
+          "rate": 0.8832594469073253,
+          "counts": {
+            "success": 12552,
+            "lift_zero": 1409,
+            "angle": 4,
+            "lift_short": 246
+          }
+        }
+      },
+      "UniDexGrasp": {
+        "XHand": {
+          "objects": 1639,
+          "attempts": 1639,
+          "skip": 0,
+          "valid": 1639,
+          "wins": 1577,
+          "rate": 0.9621720561317877,
+          "counts": {
+            "success": 1577,
+            "lift_short": 19,
+            "lift_zero": 42,
+            "angle": 1
+          }
+        },
+        "Shadow": {
+          "objects": 1639,
+          "attempts": 1639,
+          "skip": 0,
+          "valid": 1639,
+          "wins": 1451,
+          "rate": 0.8852959121415497,
+          "counts": {
+            "success": 1451,
+            "lift_zero": 159,
+            "lift_short": 29
+          }
+        },
+        "Wuji": {
+          "objects": 1639,
+          "attempts": 1639,
+          "skip": 0,
+          "valid": 1639,
+          "wins": 1514,
+          "rate": 0.9237339841366687,
+          "counts": {
+            "success": 1514,
+            "lift_zero": 101,
+            "lift_short": 24
+          }
+        },
+        "all": {
+          "objects": 1639,
+          "attempts": 4917,
+          "skip": 0,
+          "valid": 4917,
+          "wins": 4542,
+          "rate": 0.9237339841366687,
+          "counts": {
+            "success": 4542,
+            "lift_zero": 302,
+            "lift_short": 72,
+            "angle": 1
+          }
+        }
+      }
+    },
+    "shape": {
+      "compact": {
+        "XHand": {
+          "objects": 1051,
+          "attempts": 1051,
+          "skip": 0,
+          "valid": 1051,
+          "wins": 981,
+          "rate": 0.9333967649857279,
+          "counts": {
+            "success": 981,
+            "angle": 3,
+            "lift_zero": 61,
+            "lift_short": 6
+          }
+        },
+        "Shadow": {
+          "objects": 1051,
+          "attempts": 1051,
+          "skip": 0,
+          "valid": 1051,
+          "wins": 907,
+          "rate": 0.8629876308277831,
+          "counts": {
+            "success": 907,
+            "lift_zero": 122,
+            "lift_short": 22
+          }
+        },
+        "Wuji": {
+          "objects": 1051,
+          "attempts": 1051,
+          "skip": 0,
+          "valid": 1051,
+          "wins": 914,
+          "rate": 0.8696479543292103,
+          "counts": {
+            "success": 914,
+            "lift_zero": 114,
+            "lift_short": 23
+          }
+        },
+        "all": {
+          "objects": 1051,
+          "attempts": 3153,
+          "skip": 0,
+          "valid": 3153,
+          "wins": 2802,
+          "rate": 0.8886774500475737,
+          "counts": {
+            "success": 2802,
+            "angle": 3,
+            "lift_zero": 297,
+            "lift_short": 51
+          }
+        }
+      },
+      "flat": {
+        "XHand": {
+          "objects": 1327,
+          "attempts": 1327,
+          "skip": 0,
+          "valid": 1327,
+          "wins": 1226,
+          "rate": 0.9238884702336096,
+          "counts": {
+            "success": 1226,
+            "lift_zero": 72,
+            "lift_short": 29
+          }
+        },
+        "Shadow": {
+          "objects": 1327,
+          "attempts": 1327,
+          "skip": 0,
+          "valid": 1327,
+          "wins": 1107,
+          "rate": 0.8342125094197438,
+          "counts": {
+            "success": 1107,
+            "lift_zero": 197,
+            "lift_short": 23
+          }
+        },
+        "Wuji": {
+          "objects": 1327,
+          "attempts": 1327,
+          "skip": 0,
+          "valid": 1327,
+          "wins": 1039,
+          "rate": 0.7829691032403918,
+          "counts": {
+            "lift_zero": 239,
+            "success": 1039,
+            "lift_short": 49
+          }
+        },
+        "all": {
+          "objects": 1327,
+          "attempts": 3981,
+          "skip": 0,
+          "valid": 3981,
+          "wins": 3372,
+          "rate": 0.8470233609645818,
+          "counts": {
+            "success": 3372,
+            "lift_zero": 508,
+            "lift_short": 101
+          }
+        }
+      },
+      "other": {
+        "XHand": {
+          "objects": 2298,
+          "attempts": 2298,
+          "skip": 0,
+          "valid": 2298,
+          "wins": 2186,
+          "rate": 0.9512619669277633,
+          "counts": {
+            "success": 2186,
+            "lift_zero": 82,
+            "lift_short": 29,
+            "angle": 1
+          }
+        },
+        "Shadow": {
+          "objects": 2298,
+          "attempts": 2298,
+          "skip": 0,
+          "valid": 2298,
+          "wins": 2066,
+          "rate": 0.8990426457789382,
+          "counts": {
+            "success": 2066,
+            "lift_short": 36,
+            "lift_zero": 195,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 2298,
+          "attempts": 2298,
+          "skip": 0,
+          "valid": 2298,
+          "wins": 2098,
+          "rate": 0.9129677980852916,
+          "counts": {
+            "success": 2098,
+            "lift_short": 31,
+            "lift_zero": 169
+          }
+        },
+        "all": {
+          "objects": 2298,
+          "attempts": 6894,
+          "skip": 0,
+          "valid": 6894,
+          "wins": 6350,
+          "rate": 0.921090803597331,
+          "counts": {
+            "success": 6350,
+            "lift_zero": 446,
+            "lift_short": 96,
+            "angle": 2
+          }
+        }
+      },
+      "rod": {
+        "XHand": {
+          "objects": 1700,
+          "attempts": 1700,
+          "skip": 0,
+          "valid": 1700,
+          "wins": 1587,
+          "rate": 0.9335294117647058,
+          "counts": {
+            "success": 1587,
+            "lift_zero": 87,
+            "lift_short": 26
+          }
+        },
+        "Shadow": {
+          "objects": 1700,
+          "attempts": 1700,
+          "skip": 0,
+          "valid": 1700,
+          "wins": 1416,
+          "rate": 0.8329411764705882,
+          "counts": {
+            "success": 1416,
+            "lift_zero": 260,
+            "lift_short": 24
+          }
+        },
+        "Wuji": {
+          "objects": 1700,
+          "attempts": 1700,
+          "skip": 0,
+          "valid": 1700,
+          "wins": 1567,
+          "rate": 0.9217647058823529,
+          "counts": {
+            "success": 1567,
+            "lift_zero": 113,
+            "lift_short": 20
+          }
+        },
+        "all": {
+          "objects": 1700,
+          "attempts": 5100,
+          "skip": 0,
+          "valid": 5100,
+          "wins": 4570,
+          "rate": 0.8960784313725491,
+          "counts": {
+            "success": 4570,
+            "lift_zero": 460,
+            "lift_short": 70
+          }
+        }
+      }
+    }
+  },
+  "train": {
+    "all": {
+      "all": {
+        "XHand": {
+          "objects": 5685,
+          "attempts": 5685,
+          "skip": 0,
+          "valid": 5685,
+          "wins": 5317,
+          "rate": 0.9352682497801231,
+          "counts": {
+            "success": 5317,
+            "lift_zero": 270,
+            "lift_short": 96,
+            "angle": 2
+          }
+        },
+        "Shadow": {
+          "objects": 5685,
+          "attempts": 5685,
+          "skip": 0,
+          "valid": 5685,
+          "wins": 4931,
+          "rate": 0.8673702726473175,
+          "counts": {
+            "success": 4931,
+            "lift_short": 104,
+            "lift_zero": 647,
+            "angle": 3
+          }
+        },
+        "Wuji": {
+          "objects": 5685,
+          "attempts": 5685,
+          "skip": 0,
+          "valid": 5685,
+          "wins": 5025,
+          "rate": 0.8839050131926122,
+          "counts": {
+            "success": 5025,
+            "lift_zero": 557,
+            "lift_short": 102,
+            "angle": 1
+          }
+        },
+        "all": {
+          "objects": 5685,
+          "attempts": 17055,
+          "skip": 0,
+          "valid": 17055,
+          "wins": 15273,
+          "rate": 0.895514511873351,
+          "counts": {
+            "success": 15273,
+            "lift_short": 302,
+            "lift_zero": 1474,
+            "angle": 6
+          }
+        }
+      }
+    },
+    "tilt": {
+      "0–<30°": {
+        "XHand": {
+          "objects": 1523,
+          "attempts": 1523,
+          "skip": 0,
+          "valid": 1523,
+          "wins": 1365,
+          "rate": 0.8962573867367039,
+          "counts": {
+            "success": 1365,
+            "lift_zero": 116,
+            "lift_short": 42
+          }
+        },
+        "Shadow": {
+          "objects": 1523,
+          "attempts": 1523,
+          "skip": 0,
+          "valid": 1523,
+          "wins": 1230,
+          "rate": 0.8076165462902167,
+          "counts": {
+            "lift_short": 28,
+            "lift_zero": 265,
+            "success": 1230
+          }
+        },
+        "Wuji": {
+          "objects": 1523,
+          "attempts": 1523,
+          "skip": 0,
+          "valid": 1523,
+          "wins": 1258,
+          "rate": 0.8260013131976363,
+          "counts": {
+            "lift_zero": 227,
+            "success": 1258,
+            "lift_short": 38
+          }
+        },
+        "all": {
+          "objects": 1523,
+          "attempts": 4569,
+          "skip": 0,
+          "valid": 4569,
+          "wins": 3853,
+          "rate": 0.8432917487415189,
+          "counts": {
+            "success": 3853,
+            "lift_short": 108,
+            "lift_zero": 608
+          }
+        }
+      },
+      "30–<45°": {
+        "XHand": {
+          "objects": 1807,
+          "attempts": 1807,
+          "skip": 0,
+          "valid": 1807,
+          "wins": 1739,
+          "rate": 0.9623685666851135,
+          "counts": {
+            "success": 1739,
+            "lift_zero": 44,
+            "lift_short": 24
+          }
+        },
+        "Shadow": {
+          "objects": 1807,
+          "attempts": 1807,
+          "skip": 0,
+          "valid": 1807,
+          "wins": 1608,
+          "rate": 0.8898727172108467,
+          "counts": {
+            "success": 1608,
+            "lift_zero": 166,
+            "lift_short": 33
+          }
+        },
+        "Wuji": {
+          "objects": 1807,
+          "attempts": 1807,
+          "skip": 0,
+          "valid": 1807,
+          "wins": 1647,
+          "rate": 0.9114554510237963,
+          "counts": {
+            "success": 1647,
+            "lift_zero": 127,
+            "lift_short": 33
+          }
+        },
+        "all": {
+          "objects": 1807,
+          "attempts": 5421,
+          "skip": 0,
+          "valid": 5421,
+          "wins": 4994,
+          "rate": 0.9212322449732522,
+          "counts": {
+            "success": 4994,
+            "lift_zero": 337,
+            "lift_short": 90
+          }
+        }
+      },
+      "45–<55°": {
+        "XHand": {
+          "objects": 1518,
+          "attempts": 1518,
+          "skip": 0,
+          "valid": 1518,
+          "wins": 1438,
+          "rate": 0.9472990777338604,
+          "counts": {
+            "success": 1438,
+            "lift_zero": 64,
+            "lift_short": 15,
+            "angle": 1
+          }
+        },
+        "Shadow": {
+          "objects": 1518,
+          "attempts": 1518,
+          "skip": 0,
+          "valid": 1518,
+          "wins": 1389,
+          "rate": 0.9150197628458498,
+          "counts": {
+            "success": 1389,
+            "lift_zero": 107,
+            "lift_short": 21,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 1518,
+          "attempts": 1518,
+          "skip": 0,
+          "valid": 1518,
+          "wins": 1392,
+          "rate": 0.9169960474308301,
+          "counts": {
+            "success": 1392,
+            "lift_zero": 106,
+            "lift_short": 20
+          }
+        },
+        "all": {
+          "objects": 1518,
+          "attempts": 4554,
+          "skip": 0,
+          "valid": 4554,
+          "wins": 4219,
+          "rate": 0.9264382960035134,
+          "counts": {
+            "success": 4219,
+            "lift_zero": 277,
+            "lift_short": 56,
+            "angle": 2
+          }
+        }
+      },
+      "55–<60°": {
+        "XHand": {
+          "objects": 837,
+          "attempts": 837,
+          "skip": 0,
+          "valid": 837,
+          "wins": 775,
+          "rate": 0.9259259259259259,
+          "counts": {
+            "success": 775,
+            "lift_zero": 46,
+            "lift_short": 15,
+            "angle": 1
+          }
+        },
+        "Shadow": {
+          "objects": 837,
+          "attempts": 837,
+          "skip": 0,
+          "valid": 837,
+          "wins": 704,
+          "rate": 0.8410991636798089,
+          "counts": {
+            "success": 704,
+            "lift_zero": 109,
+            "lift_short": 22,
+            "angle": 2
+          }
+        },
+        "Wuji": {
+          "objects": 837,
+          "attempts": 837,
+          "skip": 0,
+          "valid": 837,
+          "wins": 728,
+          "rate": 0.8697729988052568,
+          "counts": {
+            "success": 728,
+            "lift_zero": 97,
+            "lift_short": 11,
+            "angle": 1
+          }
+        },
+        "all": {
+          "objects": 837,
+          "attempts": 2511,
+          "skip": 0,
+          "valid": 2511,
+          "wins": 2207,
+          "rate": 0.8789326961369972,
+          "counts": {
+            "success": 2207,
+            "lift_zero": 252,
+            "lift_short": 48,
+            "angle": 4
+          }
+        }
+      }
+    },
+    "source": {
+      "Objaverse-XL": {
+        "XHand": {
+          "objects": 4184,
+          "attempts": 4184,
+          "skip": 0,
+          "valid": 4184,
+          "wins": 3887,
+          "rate": 0.9290152963671128,
+          "counts": {
+            "success": 3887,
+            "lift_zero": 217,
+            "lift_short": 78,
+            "angle": 2
+          }
+        },
+        "Shadow": {
+          "objects": 4184,
+          "attempts": 4184,
+          "skip": 0,
+          "valid": 4184,
+          "wins": 3602,
+          "rate": 0.8608986615678776,
+          "counts": {
+            "success": 3602,
+            "lift_zero": 498,
+            "lift_short": 82,
+            "angle": 2
+          }
+        },
+        "Wuji": {
+          "objects": 4184,
+          "attempts": 4184,
+          "skip": 0,
+          "valid": 4184,
+          "wins": 3650,
+          "rate": 0.8723709369024857,
+          "counts": {
+            "success": 3650,
+            "lift_zero": 457,
+            "lift_short": 76,
+            "angle": 1
+          }
+        },
+        "all": {
+          "objects": 4184,
+          "attempts": 12552,
+          "skip": 0,
+          "valid": 12552,
+          "wins": 11139,
+          "rate": 0.8874282982791587,
+          "counts": {
+            "success": 11139,
+            "lift_zero": 1172,
+            "lift_short": 236,
+            "angle": 5
+          }
+        }
+      },
+      "UniDexGrasp": {
+        "XHand": {
+          "objects": 1501,
+          "attempts": 1501,
+          "skip": 0,
+          "valid": 1501,
+          "wins": 1430,
+          "rate": 0.9526982011992006,
+          "counts": {
+            "success": 1430,
+            "lift_short": 18,
+            "lift_zero": 53
+          }
+        },
+        "Shadow": {
+          "objects": 1501,
+          "attempts": 1501,
+          "skip": 0,
+          "valid": 1501,
+          "wins": 1329,
+          "rate": 0.8854097268487675,
+          "counts": {
+            "lift_short": 22,
+            "success": 1329,
+            "lift_zero": 149,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 1501,
+          "attempts": 1501,
+          "skip": 0,
+          "valid": 1501,
+          "wins": 1375,
+          "rate": 0.916055962691539,
+          "counts": {
+            "lift_zero": 100,
+            "success": 1375,
+            "lift_short": 26
+          }
+        },
+        "all": {
+          "objects": 1501,
+          "attempts": 4503,
+          "skip": 0,
+          "valid": 4503,
+          "wins": 4134,
+          "rate": 0.9180546302465024,
+          "counts": {
+            "success": 4134,
+            "lift_short": 66,
+            "lift_zero": 302,
+            "angle": 1
+          }
+        }
+      }
+    },
+    "shape": {
+      "compact": {
+        "XHand": {
+          "objects": 957,
+          "attempts": 957,
+          "skip": 0,
+          "valid": 957,
+          "wins": 895,
+          "rate": 0.93521421107628,
+          "counts": {
+            "success": 895,
+            "lift_zero": 48,
+            "lift_short": 12,
+            "angle": 2
+          }
+        },
+        "Shadow": {
+          "objects": 957,
+          "attempts": 957,
+          "skip": 0,
+          "valid": 957,
+          "wins": 822,
+          "rate": 0.8589341692789969,
+          "counts": {
+            "success": 822,
+            "lift_zero": 114,
+            "lift_short": 19,
+            "angle": 2
+          }
+        },
+        "Wuji": {
+          "objects": 957,
+          "attempts": 957,
+          "skip": 0,
+          "valid": 957,
+          "wins": 847,
+          "rate": 0.8850574712643678,
+          "counts": {
+            "success": 847,
+            "lift_zero": 97,
+            "lift_short": 12,
+            "angle": 1
+          }
+        },
+        "all": {
+          "objects": 957,
+          "attempts": 2871,
+          "skip": 0,
+          "valid": 2871,
+          "wins": 2564,
+          "rate": 0.8930686172065483,
+          "counts": {
+            "success": 2564,
+            "lift_zero": 259,
+            "lift_short": 43,
+            "angle": 5
+          }
+        }
+      },
+      "flat": {
+        "XHand": {
+          "objects": 1297,
+          "attempts": 1297,
+          "skip": 0,
+          "valid": 1297,
+          "wins": 1206,
+          "rate": 0.9298380878951427,
+          "counts": {
+            "success": 1206,
+            "lift_short": 30,
+            "lift_zero": 61
+          }
+        },
+        "Shadow": {
+          "objects": 1297,
+          "attempts": 1297,
+          "skip": 0,
+          "valid": 1297,
+          "wins": 1108,
+          "rate": 0.8542791056283732,
+          "counts": {
+            "success": 1108,
+            "lift_zero": 164,
+            "lift_short": 25
+          }
+        },
+        "Wuji": {
+          "objects": 1297,
+          "attempts": 1297,
+          "skip": 0,
+          "valid": 1297,
+          "wins": 1025,
+          "rate": 0.7902852737085582,
+          "counts": {
+            "success": 1025,
+            "lift_zero": 231,
+            "lift_short": 41
+          }
+        },
+        "all": {
+          "objects": 1297,
+          "attempts": 3891,
+          "skip": 0,
+          "valid": 3891,
+          "wins": 3339,
+          "rate": 0.8581341557440246,
+          "counts": {
+            "success": 3339,
+            "lift_short": 96,
+            "lift_zero": 456
+          }
+        }
+      },
+      "other": {
+        "XHand": {
+          "objects": 1970,
+          "attempts": 1970,
+          "skip": 0,
+          "valid": 1970,
+          "wins": 1866,
+          "rate": 0.9472081218274112,
+          "counts": {
+            "success": 1866,
+            "lift_zero": 76,
+            "lift_short": 28
+          }
+        },
+        "Shadow": {
+          "objects": 1970,
+          "attempts": 1970,
+          "skip": 0,
+          "valid": 1970,
+          "wins": 1767,
+          "rate": 0.8969543147208122,
+          "counts": {
+            "success": 1767,
+            "lift_zero": 168,
+            "lift_short": 34,
+            "angle": 1
+          }
+        },
+        "Wuji": {
+          "objects": 1970,
+          "attempts": 1970,
+          "skip": 0,
+          "valid": 1970,
+          "wins": 1800,
+          "rate": 0.9137055837563451,
+          "counts": {
+            "success": 1800,
+            "lift_zero": 136,
+            "lift_short": 34
+          }
+        },
+        "all": {
+          "objects": 1970,
+          "attempts": 5910,
+          "skip": 0,
+          "valid": 5910,
+          "wins": 5433,
+          "rate": 0.9192893401015229,
+          "counts": {
+            "success": 5433,
+            "lift_zero": 380,
+            "lift_short": 96,
+            "angle": 1
+          }
+        }
+      },
+      "rod": {
+        "XHand": {
+          "objects": 1461,
+          "attempts": 1461,
+          "skip": 0,
+          "valid": 1461,
+          "wins": 1350,
+          "rate": 0.9240246406570842,
+          "counts": {
+            "success": 1350,
+            "lift_zero": 85,
+            "lift_short": 26
+          }
+        },
+        "Shadow": {
+          "objects": 1461,
+          "attempts": 1461,
+          "skip": 0,
+          "valid": 1461,
+          "wins": 1234,
+          "rate": 0.8446269678302533,
+          "counts": {
+            "lift_short": 26,
+            "success": 1234,
+            "lift_zero": 201
+          }
+        },
+        "Wuji": {
+          "objects": 1461,
+          "attempts": 1461,
+          "skip": 0,
+          "valid": 1461,
+          "wins": 1353,
+          "rate": 0.9260780287474333,
+          "counts": {
+            "lift_zero": 93,
+            "success": 1353,
+            "lift_short": 15
+          }
+        },
+        "all": {
+          "objects": 1461,
+          "attempts": 4383,
+          "skip": 0,
+          "valid": 4383,
+          "wins": 3937,
+          "rate": 0.8982432124115902,
+          "counts": {
+            "success": 3937,
+            "lift_short": 67,
+            "lift_zero": 379
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+task_id = "T1"
+name = "general_6d_grasping"
+status = "ready_v1"
+default_track = "G1"
+min_lift_m = 0.10
+min_clearance_m = 0.10
+hold_s = 1.0
+max_penetration_m = 0.002
+control_hz = 120.0
+requires_side_approach_variant = true
+rejected_counterexamples = ["empty_grasp", "table_prop", "transient_lift"]

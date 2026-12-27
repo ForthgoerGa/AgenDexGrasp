@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.stl binary
+*.STL binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+assets/robots/** -whitespace
+policies/** -whitespace

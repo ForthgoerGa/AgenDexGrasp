@@ -1,0 +1,7 @@
+suite_id = "T9"
+name = "dynamic_scene_grasping"
+status = "suite_defined"
+modes = ["constant_conveyor", "accelerating_slide", "rolling_drop"]
+require_causal_clock = true
+forbid_future_trajectory_access = true
+rejected_counterexamples = ["post_stop_pickup", "out_of_window_catch"]

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "Cabinet/challenging.txt": "077d1ce9bcaa10d84d31ed327ff0fdf73d13b77698360bd0c958864c7f9b845b",
+    "Cabinet/general.txt": "11e96aec54bc34f8148e7c4e8110904a843d2100f5ec86e3ae4fa6c6274001c9",
+    "Cabinet/train_feasibility_v2.json": "136d2e3788dc7f606da22009016a7a6c4c440b8615e4f24ebf9ffb19c557463b"
+  },
+  "gate_sha256": "2b30d824b59c338de3162232f884213e6fef11be0b39038dd6e047383a1101f6",
+  "parent_sha256": "8e2951217b8aac1f56cf652aef844ac91980618af25992c542552fd1ba8e299f",
+  "version": "cabinet-clearance60-v2"
+}

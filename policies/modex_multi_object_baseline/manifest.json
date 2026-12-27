@@ -1,0 +1,44 @@
+{
+  "release": "cap-t5-modex-native-20261217-18",
+  "task": "T5",
+  "objects": 2,
+  "source": "AgenDexGrasp CaP for the native MoDex benchmark",
+  "source_batch": "native-table-v-20261217-18",
+  "source_manifest": "results/official/native-table-v-20261217-18/manifest.json",
+  "source_results": "results/official/native-table-v-20261217-18/t5_paired.csv",
+  "source_digest_field": "T5.runs.<source_run>.policy_sha256",
+  "digest": "SHA-256 of each original policy file in bytes",
+  "path_root": "manifest directory",
+  "policies": [
+    {
+      "path": "cap_t5_policy_v3.py.txt",
+      "source_run": "cap_t5_modex_v3",
+      "configuration_version": "Shadow / FR3+Shadow v3",
+      "policy_sha256": "d68db30609dcdc6ceb88c0f57c27b2725014a2e30b25422fa880e2e08b5e1aa6"
+    },
+    {
+      "path": "cap_t5_policy_v4.py.txt",
+      "source_run": "cap_t5_modex_v4",
+      "configuration_version": "Shadow / FR3+Shadow v4",
+      "policy_sha256": "a1beeee925c44e72d1a07731c6d9747f1d2aa22ee447b4a5f3f2a49b6069457e"
+    },
+    {
+      "path": "cap_t5_policy_v5.py.txt",
+      "source_run": "cap_t5_modex_v5c",
+      "configuration_version": "Shadow / FR3+Shadow v5c",
+      "policy_sha256": "0ed60737b49ba7e35f157d9f42312e0fa719a29894df59c8b53e13df290946b9"
+    },
+    {
+      "path": "cap_t5_policy_wuji.py.txt",
+      "source_run": "cap_t5_modex_wuji_v2",
+      "configuration_version": "Wuji v2",
+      "policy_sha256": "9538b1accdf46b3e0cacb4fa7498da299337dd59f6741c08763fc9a51fcd6978"
+    },
+    {
+      "path": "cap_t5_policy_fr3inspire.py.txt",
+      "source_run": "cap_t5_modex_fr3inspire_v3",
+      "configuration_version": "FR3+Inspire v3",
+      "policy_sha256": "485d70467a4e4340e7ae55aa9d73d3fb5bd09e9345c760799a7dfb239f3e45bc"
+    }
+  ]
+}

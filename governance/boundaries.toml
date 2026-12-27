@@ -1,0 +1,95 @@
+version = 1
+notice_paths = [
+  ".github", "governance", "checks", "envs",
+  "pyproject.toml", "assets", "protocols", "packages/dg_contracts",
+  "trusted/dg_records", "trusted/dg_assets", "trusted/dg_tasks",
+  "trusted/dg_observe", "trusted/dg_gateway",
+  "trusted/dg_runner", "trusted/dg_judge", "trusted/dg_sim"
+]
+engine_modules = ["carb", "isaaclab", "isaacsim", "omni", "pxr", "warp"]
+torch_module = "torch"
+engine_owner_file = "trusted/dg_sim/src/dg_sim/isaac_driver.py"
+experiment_engine_allowlist = ["experiments/render_rtx_demo.py"]
+max_source_bytes = 204800
+max_binary_asset_bytes = 20971520
+binary_asset_roots = ["assets/robots", "assets/sample_objects", "docs/assets", "results"]
+private_import_ratchet = []
+common_context = ["governance/boundaries.toml", "checks/verify.py"]
+
+[modules.dg_contracts]
+path = "packages/dg_contracts"
+imports = []
+context = "Public wire messages, SI units, coordinate frames, and schema compatibility."
+evidence = ["exposure", "score"]
+
+[modules.dg_sdk]
+path = "packages/dg_sdk"
+imports = ["dg_contracts"]
+context = "Public client adapters, replay test double, and sandbox worker."
+evidence = ["exposure"]
+
+[modules.dg_primitives]
+path = "packages/dg_primitives"
+imports = ["dg_contracts"]
+context = "SE(3) transforms, geometric hulls, and forward/inverse kinematics."
+evidence = ["reset"]
+
+[modules.skills]
+path = "library/skills"
+imports = ["dg_contracts", "dg_sdk", "dg_primitives"]
+context = "Reusable closed-loop dexterous grasping skills."
+evidence = ["exposure", "score"]
+
+[modules.entries]
+path = "library/entries"
+imports = ["dg_contracts", "dg_sdk", "dg_primitives", "skills"]
+context = "Task policy entry points and skill routing registries."
+evidence = ["exposure", "freeze"]
+
+[modules.dg_records]
+path = "trusted/dg_records"
+imports = ["dg_contracts"]
+context = "Hash-chained audit logs, episode bundles, and cost ledgers."
+evidence = ["score", "exposure"]
+
+[modules.dg_assets]
+path = "trusted/dg_assets"
+imports = ["dg_contracts"]
+context = "Asset provenance, split lineage, URDF inspection, and Tier-0 catalogs."
+evidence = ["assets", "reset"]
+
+[modules.dg_tasks]
+path = "trusted/dg_tasks"
+imports = ["dg_contracts", "dg_records", "dg_assets"]
+context = "Task specifications and deterministic episode compilers."
+evidence = ["assets", "score"]
+
+[modules.dg_sim]
+path = "trusted/dg_sim"
+imports = ["dg_contracts", "dg_records", "dg_assets"]
+context = "Embodiment assembly, deterministic CPU physics, and lazy Isaac Sim driver."
+evidence = ["reset", "score"]
+
+[modules.dg_observe]
+path = "trusted/dg_observe"
+imports = ["dg_contracts", "dg_records"]
+context = "Observation track projection allowlists and opaque handle mappings."
+evidence = ["exposure", "reset"]
+
+[modules.dg_judge]
+path = "trusted/dg_judge"
+imports = ["dg_contracts", "dg_records"]
+context = "Offline physical evaluation criteria and statistical comparison helpers."
+evidence = ["score", "freeze"]
+
+[modules.dg_gateway]
+path = "trusted/dg_gateway"
+imports = ["dg_contracts"]
+context = "Single-episode token authentication, MCP tool allowlists, and step budgets."
+evidence = ["exposure", "freeze"]
+
+[modules.dg_runner]
+path = "trusted/dg_runner"
+imports = ["dg_contracts", "dg_records"]
+context = "Episode execution, OS subprocess isolation, and runtime fault handling."
+evidence = ["exposure", "reset", "freeze"]

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dg-observe"
+version = "0.1.0"
+description = "The trusted projector selects observations by track, assigns opaque handles, and checks sentinel invariance."
+requires-python = ">=3.11"
+dependencies = ["dg-contracts", "dg-records"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.pyi", "py.typed"]

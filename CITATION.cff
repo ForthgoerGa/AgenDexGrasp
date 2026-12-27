@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+title: "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills"
+message: "If you use AgenDexGrasp in your research, please cite our paper."
+type: software
+license: MIT
+url: "https://nus-lins-lab.github.io/AgenDexGraspWeb/"
+repository-code: "https://github.com/ForthgoerGa/AgenDexGrasp"
+authors:
+  - family-names: Fei
+    given-names: Xin
+  - family-names: Chen
+    given-names: Yuhong
+  - family-names: Li
+    given-names: Jiawei
+  - family-names: Liao
+    given-names: Yijie
+  - family-names: Wu
+    given-names: Jiajin
+  - family-names: Liang
+    given-names: Zhuowei
+  - family-names: Yang
+    given-names: Rui
+  - family-names: Wang
+    given-names: Siheng
+  - family-names: Gu
+    given-names: Yijie
+  - family-names: Mu
+    given-names: Zhaoyu
+  - family-names: Liu
+    given-names: Zixuan
+  - family-names: Shao
+    given-names: Lin
+preferred-citation:
+  type: article
+  title: "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.37328"
+  authors:
+    - family-names: Fei
+      given-names: Xin
+    - family-names: Chen
+      given-names: Yuhong
+    - family-names: Li
+      given-names: Jiawei
+    - family-names: Liao
+      given-names: Yijie
+    - family-names: Wu
+      given-names: Jiajin
+    - family-names: Liang
+      given-names: Zhuowei
+    - family-names: Yang
+      given-names: Rui
+    - family-names: Wang
+      given-names: Siheng
+    - family-names: Gu
+      given-names: Yijie
+    - family-names: Mu
+      given-names: Zhaoyu
+    - family-names: Liu
+      given-names: Zixuan
+    - family-names: Shao
+      given-names: Lin

@@ -1,0 +1,186 @@
+{
+  "XHand.xArm6.Table.Parallel": [
+    "zero"
+  ],
+  "XHand.xArm6.Table.Vertical": [
+    "lead"
+  ],
+  "XHand.xArm6.Wall.Parallel": [
+    "lead"
+  ],
+  "XHand.xArm6.Wall.Vertical": [
+    "zero"
+  ],
+  "XHand.UR5.Table.Parallel": [
+    "zero"
+  ],
+  "XHand.UR5.Table.Vertical": [
+    "zero"
+  ],
+  "XHand.UR5.Wall.Parallel": [
+    "zero"
+  ],
+  "XHand.UR5.Wall.Vertical": [
+    "lead"
+  ],
+  "Shadow.xArm6.Table.Parallel": [
+    "near"
+  ],
+  "Shadow.xArm6.Table.Vertical": [
+    "near"
+  ],
+  "Shadow.xArm6.Wall.Parallel": [
+    "high"
+  ],
+  "Shadow.xArm6.Wall.Vertical": [
+    "near"
+  ],
+  "Shadow.UR5.Table.Parallel": [
+    "zero"
+  ],
+  "Shadow.UR5.Table.Vertical": [
+    "lead"
+  ],
+  "Shadow.UR5.Wall.Parallel": [
+    "lead"
+  ],
+  "Shadow.UR5.Wall.Vertical": [
+    "high"
+  ],
+  "Wuji.xArm6.Table.Parallel": [
+    "lead"
+  ],
+  "Wuji.xArm6.Table.Vertical": [
+    "zero"
+  ],
+  "Wuji.xArm6.Wall.Parallel": [
+    "zero"
+  ],
+  "Wuji.xArm6.Wall.Vertical": [
+    "lead"
+  ],
+  "Wuji.UR5.Table.Parallel": [
+    "zero"
+  ],
+  "Wuji.UR5.Table.Vertical": [
+    "zero"
+  ],
+  "Wuji.UR5.Wall.Parallel": [
+    "zero"
+  ],
+  "Wuji.UR5.Wall.Vertical": [
+    "high"
+  ],
+  "XHandPro.xArm7.Table.Parallel": [
+    "gentle"
+  ],
+  "XHandPro.xArm7.Table.Vertical": [
+    "gentle"
+  ],
+  "XHandPro.xArm7.Wall.Parallel": [
+    "low"
+  ],
+  "XHandPro.xArm7.Wall.Vertical": [
+    "low"
+  ],
+  "XHandPro.Franka.Table.Parallel": [
+    "low"
+  ],
+  "XHandPro.Franka.Table.Vertical": [
+    "gentle"
+  ],
+  "XHandPro.Franka.Wall.Parallel": [
+    "low"
+  ],
+  "XHandPro.Franka.Wall.Vertical": [
+    "low"
+  ],
+  "XHandPro.xArm6.Table.Parallel": [
+    "gentle"
+  ],
+  "XHandPro.xArm6.Table.Vertical": [
+    "gentle"
+  ],
+  "XHandPro.xArm6.Wall.Parallel": [
+    "gentle"
+  ],
+  "XHandPro.xArm6.Wall.Vertical": [
+    "low"
+  ],
+  "XHandPro.UR5.Table.Parallel": [
+    "gentle"
+  ],
+  "XHandPro.UR5.Table.Vertical": [
+    "zero"
+  ],
+  "XHandPro.UR5.Wall.Parallel": [
+    "gentle"
+  ],
+  "XHandPro.UR5.Wall.Vertical": [
+    "gentle"
+  ],
+  "Sharpa.xArm7.Table.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.xArm7.Table.Vertical": [
+    "high",
+    "tilt34"
+  ],
+  "Sharpa.xArm7.Wall.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.xArm7.Wall.Vertical": [
+    "high",
+    "early"
+  ],
+  "Sharpa.Franka.Table.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.Franka.Table.Vertical": [
+    "high",
+    "early"
+  ],
+  "Sharpa.Franka.Wall.Parallel": [
+    "high",
+    "tilt34"
+  ],
+  "Sharpa.Franka.Wall.Vertical": [
+    "high",
+    "early"
+  ],
+  "Sharpa.xArm6.Table.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.xArm6.Table.Vertical": [
+    "high",
+    "early"
+  ],
+  "Sharpa.xArm6.Wall.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.xArm6.Wall.Vertical": [
+    "high",
+    "early"
+  ],
+  "Sharpa.UR5.Table.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.UR5.Table.Vertical": [
+    "high",
+    "tilt34"
+  ],
+  "Sharpa.UR5.Wall.Parallel": [
+    "high",
+    "early"
+  ],
+  "Sharpa.UR5.Wall.Vertical": [
+    "high",
+    "early"
+  ]
+}

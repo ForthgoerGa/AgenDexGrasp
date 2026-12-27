@@ -1,0 +1,13 @@
+{
+  "apply": "v1 cabinet AND unrounded settled world Z span >= 0.020 m",
+  "gate_sha256": "dd9f73fc0392e118d4f8ae63d59b2c5146421b3ef5bef1ebe089371eb72ff543",
+  "min_settled_height_m_inclusive": 0.02,
+  "missing": "pending",
+  "parent_rules_sha256": "a0cdf224677ea22562a97c2e9e21028e87071df3405f7a01cbe1c06fdb892952",
+  "parent_sha256": "8e2951217b8aac1f56cf652aef844ac91980618af25992c542552fd1ba8e299f",
+  "role": "target",
+  "split": "inherit",
+  "stage": "post-settle pre-control",
+  "task": "Cabinet",
+  "version": "cabinet-h20-v1"
+}

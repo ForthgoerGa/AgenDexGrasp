@@ -1,0 +1,11 @@
+task_id = "T5"
+name = "multi_object_grasping"
+status = "ready_v1"
+default_track = "G1"
+cardinalities = [2, 3, 4, 5, 6]
+min_lift_m = 0.10
+min_clearance_m = 0.10
+hold_s = 1.0
+require_all_targets_held = true
+separate_direct_vs_mediated_support = true
+rejected_counterexamples = ["partial_hold", "dropped_first_target"]

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dg-sim"
+version = "0.1.0"
+description = "This trusted package provides a deterministic CPU physics backend and loads the Isaac Sim driver for PhysX on demand."
+requires-python = ">=3.11"
+dependencies = ["dg-contracts", "dg-records", "dg-assets", "numpy"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.pyi", "py.typed"]

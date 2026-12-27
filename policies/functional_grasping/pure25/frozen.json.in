@@ -1,0 +1,92 @@
+{
+  "utc": "2026-12-20T10:40:41.841520+00:00",
+  "isaac_sim": "6.0.0-rc.59+release.41464.5f2772bc.gl",
+  "backend": "Kit / CPU PhysX TGS, 480 Hz",
+  "inputs": "object XYZ, environment XYZ, robot joint positions, fixed calibration",
+  "train_range": [
+    0,
+    128
+  ],
+  "test_range": [
+    1872,
+    2000
+  ],
+  "roster": {
+    "train": {
+      "objects": 128,
+      "categories": 83,
+      "families": 128
+    },
+    "test": {
+      "objects": 128,
+      "categories": 98,
+      "families": 123
+    }
+  },
+  "hands": {
+    "XHand": {
+      "policy": "five_agent",
+      "budget": 232,
+      "training_folder": "fifth"
+    },
+    "Shadow": {
+      "policy": "six_agent",
+      "budget": 174,
+      "training_folder": "sixth"
+    },
+    "Wuji": {
+      "policy": "four_agent",
+      "budget": 108,
+      "training_folder": "fourth"
+    }
+  },
+  "sha256": {
+    "release.py": "35ebe09763957bded3288d67001dcae7c0b1b17b3cd541e867d8fd6cc576ab9c",
+    "evaluate.py": "949bf440ed370ff09ed92c609f2b9bff23154ed2b53c3211fe5169ef3a5e10b8",
+    "audit.py": "c0b29495ab962db75fc954b6d5b616a8815ed933c573a5a27347f163ed941660",
+    "stats.py": "371b37ca4bd358c807ef84e3624b83d71d2254098855e43a907af28d824d282f",
+    "agent.py": "0c5b43fbab4fd37b61b189e8ef47dfeb22d3dd805962a231686934e4afac1e01",
+    "worker.py": "9555ef7deed224626f7eb69312d57d85b3b15fd69b007d86ca4af62c41ae4fa9",
+    "inputs.py": "956c9d81deb257abc24679430d29ae4930c5edb2a1c2a265c6a07a502cf9f19a",
+    "rawpool.py": "111723268a68f5b93c5d80eb082e0888f815d055b5a0a7950686aae07298dfe9",
+    "scene.py": "cfc447c68e2d069a786cb044a6a638b2d0d3377eb29aab02165dbe63c503a3f0",
+    "motor.py": "44176d73a2f0bde7c4bd717a420208831140cb3ce878c4b43f4bc6dc9158e739",
+    "physics_start.py": "0155412d5bdd93386163114825bea0de8153866467e2eeed5e4ec04006f2927e",
+    "physics.kit": "dbde792128a10abaa87e329e03f3f11880156d37794a7a1c12bcb9cb99c69ac2",
+    "rig.py": "3a417a51db7508c581f92c9ea305ced35a5ac808695d980e3c27880c82c9524c",
+    "kit.sh": "a8e8086004594c76aade58a88d631b7b3596b25de19967a64c135f94aca0f1e0",
+    "python.sh": "e20a28bb30096c58dee7016191cde6e013e739bab68fc65271b14d231260c5db",
+    "launch.sh": "2f05cb4f460c975f0abe5906625ca397b9f2900e1518f32a3c7062be180a41f2",
+    "policy.py": "6cbf89d6b517dd6cab16c0371917830fff4fa497819ca4024fd019bad8115d12",
+    "arm.py": "51fa35f12501a7969cce56d0a5f42520eb8a2ccf05c54ad1c83f75e98733bfcf",
+    "pads.py": "3727745a3c59894e049e458d9302dc8168872c241857324e769b755340d73aca",
+    "features.py": "b0788bb0a9512449df77f036e83407bde632f675e8a3c69c823d8cab66b2b6a6",
+    "geom.py": "9d288072d366ce9ab1f2e47ed0fbeaae49ee487f3be8167ebc83d35c175d2b16",
+    "grip20_shape.py": "98a86a35dbd6a7501f3e7fc10742d0b6659c7456577bc7c72be0a84da3435886",
+    "judge.py": "f651d1b8ddfdca1bcd38a2861b9ea1456471f01bf2e08ed95bb4304b09ffaf87",
+    "axis.npz": "29d2d3eda1accbcb57bd8a927b3647a0c334ccde32783449e52d4fbd8c4cf8fb",
+    "bound.npz": "b94ecf5f140b2dfbbef05bb6dd851f47c53c678e20bb7d0465a8d72de965b138",
+    "fit.py": "72e1f424f08d1c6f117198c4951773c9d55ccb92f2d830c757b924d55e9b268a",
+    "n0645.py": "b489b2644d9b369684dbcd2801214e840ce0e472e04524e91d5418e1d6f810b6",
+    "n0705.py": "6fa6057651e841212d1d6ab473bec2106db201bdc037f00404d31208473a9de8",
+    "n0725.py": "6fa6057651e841212d1d6ab473bec2106db201bdc037f00404d31208473a9de8",
+    "pinch.py": "827f300f140619dff30316e948d6cc096da4b344e67918f021571ae2ff0f8d75",
+    "segment.py": "856b6428c5bf2835071423c2094a6858a06d2a200f48da9ebf535fc46a59c5f7",
+    "four_agent.py": "81c5e0c1227c2e4b3e8be68b7d4dd33021c38ce43b68187fa97e1f41ee676a74",
+    "five_agent.py": "bf4b0b99a72b4c01c0555592b6bb1521a55a4bd318d767e6f62462b8a5619b10",
+    "six_agent.py": "6c432a2378c8ab7a45052bd6748e01c6a584bd51a0794acbeefec8421c40e4e8",
+    "seven_agent.py": "5863cfff6fcdc955865af0dd06f5245b9cb596a6e2672a1984e781b7c5954b42",
+    "eight_agent.py": "f20c98f31590892c81e5af1b08226001828bb7eace19a1172a31dd952c0efd30",
+    "../../../cross_a077_tri/tri.json": "f7cabcdc52d4ef40a1ec1723708572ebc2a3690c036f9e1210a3adbc4644ce65",
+    "../../../cross_a077_tri/code/a055.json": "4b5b5a309c5461c6cbb1c3fd12941409bca904a99e5b85e2f2664267f852e290",
+    "../../../cross_a077_tri/fit/rig0.pkl": "da9fb8608614818c0a4643fe9d2ba1267731eb5977ce0e3c43986f31f3602439",
+    "../../../cross_a077_tri/fit/rig8.pkl": "735192b3b5d9697bbf694488ba522a9dd30d4dc55edb8e31c42b8c8ddb78cede",
+    "../../../cross_a077_tri/fit/rig16.pkl": "264f72b2b37243244cf1c8c3a61efee0c5a91cb7a3f2874a8111c7a978e6ad5e",
+    "../../../fg_roles_v2/judge.py": "f651d1b8ddfdca1bcd38a2861b9ea1456471f01bf2e08ed95bb4304b09ffaf87",
+    "@SIM_ROOT@/VERSION": "2c678ddc2b0fc0f2d819ee728004487f8e7cb9b0be2877dd846813edb3796c90",
+    "../train/manifest.json": "a56c6b32679536cf64715bc28621327a7ca1937c1d5a90b43121930eead70e8f",
+    "../train/panel.jsonl": "c794012b5f77e169691a6489304b1908e465d7a8eb48c7ab1a2a6a3a1e1d6ee6",
+    "../test/manifest.json": "f50e20b43a25285e70dc4bd70feca76410f5118dd7009dbd884b330e33a3267e",
+    "../test/panel.jsonl": "7788175b77e5e5ae5e81b60facef8c0cf17991714570722146cbd82f3737b77f"
+  }
+}

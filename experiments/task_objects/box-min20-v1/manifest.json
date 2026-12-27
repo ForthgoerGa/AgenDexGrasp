@@ -1,0 +1,10 @@
+{
+  "files": {
+    "Box/challenging.txt": "1a515ab4523b58b3354ac9cdf8ec7b9a857c4bc9df8b1264f8a82a0c6d4b1d84",
+    "Box/general.txt": "4244f89dddfadfaeb4dd7058fe71442106fb58aa56328c308fefa92b903bdc91",
+    "Box/train_feasibility_v2.json": "f1fbb27efb290e46b25d324a462f38afb527e76f2b01e06c41f7c8414e0d3945"
+  },
+  "gate_sha256": "ae3e438a8b49d99c5ceb06fa4895579cd344e374652e8957b1145c953b9ace54",
+  "parent_sha256": "8e2951217b8aac1f56cf652aef844ac91980618af25992c542552fd1ba8e299f",
+  "version": "box-min20-v1"
+}

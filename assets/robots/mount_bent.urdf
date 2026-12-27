@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="mount_bent">
+  <link name="lh_connector">
+    <visual>
+      <geometry>
+        <mesh filename="components/mount_bent/xarm7_quick_replace_linkerhand_l30_bent/meshes/linkerhand_connector_bent.STL" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="components/mount_bent/xarm7_quick_replace_linkerhand_l30_bent/meshes/linkerhand_connector_bent.STL" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.0585" rpy="0 0 0" />
+      <mass value="0.48815" />
+      <inertia ixx="1.8e-4" ixy="0" ixz="0" iyy="1.9e-4" iyz="0" izz="2.3e-4" />
+    </inertial>
+  </link>
+</robot>

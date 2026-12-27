@@ -1,0 +1,95 @@
+{
+  "table": "Tables VI & VII: Performance comparison with learning-based methods (arXiv:2612.37328v2)",
+  "rows": [
+    {
+      "task": "General objects",
+      "baseline": "T(R,O) Grasp",
+      "embodiment": "Shadow, Allegro, Barrett",
+      "simulator": "Isaac Gym Preview 4",
+      "trials": 3000,
+      "baseline_sr_pct": 94.6,
+      "agendexgrasp_sr_pct": 98.1
+    },
+    {
+      "task": "Tiny objects",
+      "baseline": "DemoGrasp",
+      "embodiment": "Franka FR3 + Inspire Hand",
+      "simulator": "Isaac Gym Preview 4",
+      "trials": 376,
+      "baseline_sr_pct": 39.4,
+      "agendexgrasp_sr_pct": 68.6
+    },
+    {
+      "task": "Functional grasping",
+      "baseline": "CorDex",
+      "embodiment": "Inspire Hand",
+      "simulator": "Isaac Gym Preview 4",
+      "trials": 270,
+      "baseline_sr_pct": 60.0,
+      "agendexgrasp_sr_pct": 82.2
+    },
+    {
+      "task": "Multi-object grasping",
+      "baseline": "MoDex",
+      "embodiment": "Franka FR3 + Inspire Hand",
+      "simulator": "Isaac Gym Preview 4",
+      "trials": 10240,
+      "baseline_sr_pct": 59.2,
+      "agendexgrasp_sr_pct": 67.6
+    },
+    {
+      "task": "Dense clutter",
+      "baseline": "AdaClearGrasp",
+      "embodiment": "xArm7 + XHand",
+      "simulator": "ManiSkill 3 / SAPIEN 3.0.2",
+      "trials": 70,
+      "baseline_sr_pct": 76.0,
+      "agendexgrasp_sr_pct": 97.1
+    },
+    {
+      "task": "Bimanual grasping",
+      "baseline": "DexMimicGen",
+      "embodiment": "Two Franka Panda + Two Inspire Hands",
+      "simulator": "MuJoCo 3.8.1 / robosuite",
+      "trials": 100,
+      "baseline_sr_pct": 88.7,
+      "agendexgrasp_sr_pct": 100.0
+    },
+    {
+      "task": "In-cabinet grasping (ID)",
+      "baseline": "GR00T-N1.7 (BiDex-100)",
+      "embodiment": "Two Franka FR3 + Two Sharpa Hands",
+      "simulator": "MuJoCo (BiDex-100)",
+      "trials": 50,
+      "baseline_sr_pct": 70.0,
+      "agendexgrasp_sr_pct": 96.0
+    },
+    {
+      "task": "In-cabinet grasping (OOD)",
+      "baseline": "GR00T-N1.7 (BiDex-100)",
+      "embodiment": "Two Franka FR3 + Two Sharpa Hands",
+      "simulator": "MuJoCo (BiDex-100)",
+      "trials": 50,
+      "baseline_sr_pct": 0.0,
+      "agendexgrasp_sr_pct": 98.0
+    },
+    {
+      "task": "In-box grasping (ID)",
+      "baseline": "pi_0.5 (BiDex-100)",
+      "embodiment": "Two Franka FR3 + Two Sharpa Hands",
+      "simulator": "MuJoCo (BiDex-100)",
+      "trials": 50,
+      "baseline_sr_pct": 48.0,
+      "agendexgrasp_sr_pct": 90.0
+    },
+    {
+      "task": "In-box grasping (OOD)",
+      "baseline": "pi_0.5 (BiDex-100)",
+      "embodiment": "Two Franka FR3 + Two Sharpa Hands",
+      "simulator": "MuJoCo (BiDex-100)",
+      "trials": 50,
+      "baseline_sr_pct": 20.0,
+      "agendexgrasp_sr_pct": 90.0
+    }
+  ]
+}

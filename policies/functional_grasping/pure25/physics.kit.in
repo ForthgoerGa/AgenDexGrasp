@@ -1,0 +1,18 @@
+[package]
+title = "Isaac Sim Functional Grasp Physics"
+version = "6.0.0"
+
+[dependencies]
+"omni.usd" = {}
+"omni.physx" = {}
+"omni.physx.tensors" = {}
+"omni.physics.tensors" = {}
+
+[settings.app]
+name = "XHandPhysics"
+version = "6.0.0"
+settings.persistent = false
+window.enabled = false
+fastShutdown = true
+[settings.app.exts.folders]
+'++' = ["@SIM_ROOT@/exts", "@SIM_ROOT@/extscache","@SIM_ROOT@/extsPhysics","@SIM_ROOT@/extsDeprecated","@SIM_ROOT@/kit/exts","@SIM_ROOT@/kit/extscore"]

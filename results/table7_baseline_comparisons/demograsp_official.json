@@ -1,0 +1,47 @@
+{
+  "benchmark": "DemoGrasp",
+  "scope": "Scaled simulation stress test, fresh47 subset of 47 objects with 8 paired trials each. Native success at step 48.",
+  "reference": "DemoGrasp checkpoint",
+  "baseline": {
+    "successes": 148,
+    "n": 376,
+    "success_pct": 39.36,
+    "wilson_ci95_pct": [
+      34.55,
+      44.38
+    ]
+  },
+  "AgenDexGrasp": {
+    "successes": 258,
+    "n": 376,
+    "success_pct": 68.62,
+    "wilson_ci95_pct": [
+      63.76,
+      73.1
+    ]
+  },
+  "delta_pp": 29.26,
+  "paired": {
+    "both": 140,
+    "baseline_only": 8,
+    "candidate_only": 118,
+    "neither": 110,
+    "mcnemar_exact_two_sided_p": 3.1633163266191123e-26
+  },
+  "reported_test": "Two-sided object sign test excluding ties",
+  "object_sign_test": {
+    "wins": 33,
+    "losses": 3,
+    "ties": 11,
+    "p": 2.2721360437572002e-07
+  },
+  "object_bootstrap_delta95_pp": [
+    21.28,
+    37.77
+  ],
+  "source_sha256": {
+    "statistics.json": "e64eee40998ca56f835ec0999f58dc6ad58600957508bf140e88265c34d370ed",
+    "summary.json": "de1e67d8ae42992490bf636567194401dba2275e058cc3dd0c1b0341cc15c8b1",
+    "paired.jsonl": "4353c558a6c12fbd9cbffc553cdc0a01e4f6dccca917484c5174171c645fcc8d"
+  }
+}

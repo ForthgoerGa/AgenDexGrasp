@@ -1,0 +1,98 @@
+{
+  "id": "modular-table-v-g1-20261220",
+  "track": "G1",
+  "split": "sealed-test",
+  "environment_lock_sha256": "558356fa8d7e0c7097b83af67b580897a94a116721d45edcf572b1e22611a52b",
+  "schedule": "modular_eval.schedule",
+  "split_sha256": "78e7c12cd5a31ce13f28d4db00cdea7ad20e582b8aa3e3675a5c15e0a31cf761",
+  "screening_sha256": {
+    "full": "c9ab5a3259408d80a813002e2ddc666788de7f4329c630d0f66a52dddb69a8d9",
+    "strict_box": "03bf20b5fe756aff379636c5566d2b8deab13f0413dad6c6ef716c93a3529b76"
+  },
+  "engine": "isaac",
+  "hold_s": 1,
+  "attempt_limit": 4,
+  "episode_timeout_s": 240,
+  "initial_scenes": 1000,
+  "planned": 7500,
+  "tiers": {
+    "seen": ["seen_train_rig", 500],
+    "t1": ["tier1_compositional", 250],
+    "t2": ["tier2_unseen_hand", 250],
+    "t3": ["tier3_unseen_arm", 250],
+    "t4": ["tier4_full_unseen", 250]
+  },
+  "paired_with_seen": ["t3", "t4"],
+  "quotas": "equal within each task and tier",
+  "objects": {
+    "storage": "private controller only",
+    "exposure_check": "exclude training exposure for all roles before control",
+    "assignment": "precommit deterministic order before inventory, lock eligible scenes before control",
+    "default": "distinct primary target instances and source models across initial scenes",
+    "paired": "same scene index, seed, variant, objects and scene digest as the Seen control",
+    "audit": ["source_models", "groups", "instances", "seeds", "episodes", "repeats", "exclusions", "missing"]
+  },
+  "rosters": {
+    "full": [270, "5bb410e9c4834dea40d659bbfa8a19cd8a27a11a964b21bc16e77421b7215716"],
+    "strict_box": [255, "29fed40f63e2f3c758d8ca90e4834fa805d476195d7ec0d5a775f4195667aecb"]
+  },
+  "manifests": {
+    "task-general-v1": "8e2951217b8aac1f56cf652aef844ac91980618af25992c542552fd1ba8e299f",
+    "t6b-side20-v1": "dbbd383f4e6f8ae36e05ff376ae0c23a6ee4f4dbc01478c17c24007ff77c1db7",
+    "box-min20-v1": "f259c9176623f60391d4aeeec1ef3485bdfe4b1c710aaa66ba4068a7ccdb5617",
+    "cabinet-front-half-v3": "2998d6152641a90ecb19fafa89290edc6c86ec0c85f40a39ef76fce479c1df4e"
+  },
+  "tasks": {
+    "T3": {
+      "task": "T3",
+      "schedule_sha256": "2c29e07c1a70afb020691af1bd5e2e829d40d6c4ace686332d72a7dd31d7a039",
+      "roster": "full",
+      "profile": "task-general-v1",
+      "selection": "rules.t3",
+      "variants": {"dense": "dense_9_15", "ultra": "ultra_dense_16_25"}
+    },
+    "T5": {
+      "task": "T5",
+      "schedule_sha256": "0561f51e2b4408efa78bb5c1be62bb74dfb94aaa51efdcc8bb7b3924316a0da3",
+      "roster": "full",
+      "profile": "task-general-v1",
+      "selection": "rules.t5 on both scaled targets",
+      "recipe": "t5-pair-v1",
+      "variants": {"pair": "n=2"}
+    },
+    "T6": {
+      "task": "T6",
+      "schedule_sha256": "da2df3d67a34257ff5950598318efbfbfb02b3a236c013fc057a18933a369b4c",
+      "roster": "full",
+      "profile": "t6b-side20-v1",
+      "selection": "unchanged handled protocol, gate only handle-free raw collision pieces before carrier construction",
+      "variants": {"handles": "6A_handled", "handleless": "6B_handle_free"}
+    },
+    "Box": {
+      "task": "T7_in_box",
+      "schedule_sha256": "b7b0be5f5288c6d99d10d40f85435a7b7e7b5208515c06e7a152088ce6ac7959",
+      "roster": "strict_box",
+      "strict_box_seen": true,
+      "profile": "box-min20-v1",
+      "selection": "original target collision bounds before drop",
+      "variants": {"standard": "box_standard", "deep": "box_deep"}
+    },
+    "Cabinet": {
+      "task": "T7_in_cabinet",
+      "schedule_sha256": "a0c8fcb2f894e35c1e4e7bbdf1bef97dff96dcefa203581c0947c1916e82159f",
+      "roster": "full",
+      "profile": "cabinet-front-half-v3",
+      "selection": "C60 general M/S, settled target height at least 20 mm and both gaps strictly over 60 mm, v3 front-half placement and settled gate",
+      "reuse": "across distinct initial seeds, maximize distinct eligible source models then instances, balance repeats and rig coverage within variant in fixed seeded order",
+      "variants": {"standard": "cabinet_standard", "clutter": "cabinet_clutter"}
+    }
+  },
+  "report": {
+    "All-3": ["seen", "t1", "t2"],
+    "All-5": ["seen", "t1", "t2", "t3", "t4"],
+    "task": "sum wins divided by sum valid across variants and included tiers",
+    "mean": "equal weight across tasks before rounding",
+    "policy_failure": "valid loss",
+    "incomplete": "retain all gaps and invalid counts, no replacement based on outcomes"
+  }
+}

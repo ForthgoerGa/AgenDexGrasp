@@ -1,0 +1,150 @@
+{
+  "hand": "XHand3Cam",
+  "arm": "xArm7",
+  "side": "right",
+  "policy_sha256": "0017475263d8a06ba692eb1851034557f6c4c1dedb639044383986f456b87886",
+  "control_hz": 120.0,
+  "frames": 481,
+  "commands": 480,
+  "arm_dof": 7,
+  "hand_dof": 12,
+  "base_xyz_m": [
+    0.0,
+    0.0,
+    -0.1
+  ],
+  "base_quat_wxyz": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_names": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "joint7",
+    "right_hand_thumb_joint1",
+    "right_hand_thumb_joint2",
+    "right_hand_thumb_joint3",
+    "right_hand_index_spread_joint",
+    "right_hand_index_joint1",
+    "right_hand_index_joint2",
+    "right_hand_middle_joint1",
+    "right_hand_middle_joint2",
+    "right_hand_ring_joint1",
+    "right_hand_ring_joint2",
+    "right_hand_pinky_joint1",
+    "right_hand_pinky_joint2"
+  ],
+  "joint_limits_rad": [
+    [
+      -6.28318530718,
+      6.28318530718
+    ],
+    [
+      -2.059,
+      2.0944
+    ],
+    [
+      -6.28318530718,
+      6.28318530718
+    ],
+    [
+      -0.19198,
+      3.927
+    ],
+    [
+      -6.28318530718,
+      6.28318530718
+    ],
+    [
+      -1.69297,
+      3.14159265359
+    ],
+    [
+      -6.28318530718,
+      6.28318530718
+    ],
+    [
+      0.0,
+      1.832
+    ],
+    [
+      -0.7,
+      1.75
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      -0.174,
+      0.174
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ],
+    [
+      0.0,
+      1.92
+    ]
+  ],
+  "initial_robot_q_rad": [
+    -0.41499271,
+    -0.72507228,
+    -0.2062358,
+    0.82642338,
+    -0.13518598,
+    1.54091101,
+    -0.56547571,
+    1.12,
+    0.42,
+    0.22,
+    -0.05,
+    0.25,
+    0.23,
+    0.19,
+    0.18,
+    0.22,
+    0.23,
+    0.28,
+    0.3
+  ],
+  "palm_link": "right_hand_palm_link",
+  "fingertip_links": [
+    "right_hand_thumb_link3",
+    "right_hand_index_link2",
+    "right_hand_middle_link2",
+    "right_hand_ring_link2",
+    "right_hand_pinky_link2"
+  ]
+}

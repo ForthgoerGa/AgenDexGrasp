@@ -1,0 +1,11 @@
+task,baseline,embodiment,simulator,trials,baseline_sr_pct,agendexgrasp_sr_pct
+General objects,"T(R,O) Grasp","Shadow, Allegro, Barrett",Isaac Gym Preview 4,3000,94.6,98.1
+Tiny objects,DemoGrasp,Franka FR3 + Inspire Hand,Isaac Gym Preview 4,376,39.4,68.6
+Functional grasping,CorDex,Inspire Hand,Isaac Gym Preview 4,270,60.0,82.2
+Multi-object grasping,MoDex,Franka FR3 + Inspire Hand,Isaac Gym Preview 4,10240,59.2,67.6
+Dense clutter,AdaClearGrasp,xArm7 + XHand,ManiSkill 3 / SAPIEN 3.0.2,70,76.0,97.1
+Bimanual grasping,DexMimicGen,Two Franka Panda + Two Inspire Hands,MuJoCo 3.8.1 / robosuite,100,88.7,100.0
+In-cabinet grasping (ID),GR00T-N1.7 (BiDex-100),Two Franka FR3 + Two Sharpa Hands,MuJoCo (BiDex-100),50,70.0,96.0
+In-cabinet grasping (OOD),GR00T-N1.7 (BiDex-100),Two Franka FR3 + Two Sharpa Hands,MuJoCo (BiDex-100),50,0.0,98.0
+In-box grasping (ID),pi_0.5 (BiDex-100),Two Franka FR3 + Two Sharpa Hands,MuJoCo (BiDex-100),50,48.0,90.0
+In-box grasping (OOD),pi_0.5 (BiDex-100),Two Franka FR3 + Two Sharpa Hands,MuJoCo (BiDex-100),50,20.0,90.0

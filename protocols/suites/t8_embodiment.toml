@@ -1,0 +1,13 @@
+suite_id = "T8"
+name = "cross_embodiment_transfer"
+status = "suite_defined"
+baseline_embodiment = "xarm7_xhand_2camfe_right"
+staging_embodiments = [
+  "xarm7_xhand_3camfe_left",
+  "xarm7_leap_right",
+  "xarm7_wuji_left",
+  "xarm7_shadow_right_40l",
+  "xarm7_shadow_right_36l"
+]
+require_paired_initial_state = true
+forbid_seen_hand_as_zero_shot = true

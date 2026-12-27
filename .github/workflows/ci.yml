@@ -1,0 +1,104 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install system and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends apparmor bubblewrap python3-numpy python3-pil python3-scipy python3-venv python3-pip python3-setuptools
+          python3 -m venv --system-site-packages "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --only-binary=:all: trimesh==4.11.1 embreex==4.4.0 mujoco fast-simplification
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --no-deps --no-build-isolation -e .
+      - name: Configure unprivileged userns for bubblewrap sandbox tests
+        run: |
+          probe=(/usr/bin/bwrap --ro-bind / / --dev /dev --proc /proc --unshare-pid --unshare-net --die-with-parent true)
+          if ! "${probe[@]}"; then
+            sudo apparmor_parser --replace <<'PROFILE'
+          abi <abi/4.0>,
+          include <tunables/global>
+          profile bwrap /usr/bin/bwrap flags=(unconfined) {
+            userns,
+            include if exists <local/bwrap>
+          }
+          PROFILE
+            "${probe[@]}"
+          fi
+      - name: Run repository boundary, hygiene, unit, replay, and cross-embodiment suites
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" -B checks/verify.py
+
+  role-env-isolation:
+    needs: verify-and-test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify policy-only environment cannot import trusted or simulator modules
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3-numpy python3-venv python3-pip python3-setuptools
+          python3 -m venv --system-site-packages "$RUNNER_TEMP/policy-venv"
+          "$RUNNER_TEMP/policy-venv/bin/python" -m pip install --no-deps --no-build-isolation \
+            ./packages/dg_contracts \
+            ./packages/dg_sdk \
+            ./packages/dg_primitives \
+            ./library/skills \
+            ./library/entries
+          "$RUNNER_TEMP/policy-venv/bin/python" -m pip check
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/policy-venv/bin/python" -I -B - <<'PY'
+          import importlib
+          import importlib.util
+
+          for public_pkg in (
+              "dg_contracts",
+              "dg_sdk",
+              "dg_sdk.mcp_bridge",
+              "dg_sdk.sandbox_worker",
+              "dg_primitives",
+              "skills",
+              "entries",
+          ):
+              importlib.import_module(public_pkg)
+
+          for forbidden_pkg in (
+              "dg_records",
+              "dg_assets",
+              "dg_tasks",
+              "dg_sim",
+              "dg_observe",
+              "dg_judge",
+              "dg_gateway",
+              "dg_runner",
+              "omni",
+              "pxr",
+              "isaacsim",
+              "isaaclab",
+              "carb",
+              "warp",
+              "torch",
+          ):
+              assert importlib.util.find_spec(forbidden_pkg) is None, f"{forbidden_pkg} unexpectedly visible"
+          print("ROLE_ENV_ISOLATION_PASS")
+          PY

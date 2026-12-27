@@ -1,0 +1,37 @@
+{
+  "benchmark": "MoDex",
+  "scope": "FR3 Inspire proximity OOD geometry, 10 rounds of 1024 paired trials.",
+  "reference": "Archived MoDex PPO",
+  "baseline": {
+    "successes": 6065,
+    "n": 10240,
+    "success_pct": 59.23,
+    "wilson_ci95_pct": [
+      58.27,
+      60.18
+    ]
+  },
+  "AgenDexGrasp": {
+    "successes": 6926,
+    "n": 10240,
+    "success_pct": 67.64,
+    "wilson_ci95_pct": [
+      66.72,
+      68.54
+    ]
+  },
+  "delta_pp": 8.41,
+  "paired": {
+    "both": 4960,
+    "baseline_only": 1105,
+    "candidate_only": 1966,
+    "neither": 2209,
+    "mcnemar_exact_two_sided_p": 5.094037120342703e-55
+  },
+  "reported_test": "Paired trial McNemar",
+  "cell": "fr3inspire_prox_ood_geom",
+  "source_sha256": {
+    "metrics.json": "51fd5a098568712c7ab2d8a80bfba1e1270f783d933637cf8ee04d68ac3e11ac",
+    "summary.json": "46b31ed14727be3c25df21cc8e6d4cb4474d976f07f51f6d9306512fe96470e6"
+  }
+}

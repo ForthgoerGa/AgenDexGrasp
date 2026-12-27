@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgenDexGrasp public Tier-0 asset and embodiment catalog",
+  "type": "object",
+  "required": ["version", "objects", "embodiments"],
+  "properties": {
+    "version": {"type": "integer", "const": 1},
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset_id", "family_id", "name", "license_tier", "mass_kg", "friction", "bbox_extents_m"]
+      }
+    },
+    "embodiments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["embodiment_id", "side", "arm_dof", "hand_dof", "link_count", "urdf_sha256", "collision_aliases", "readiness"]
+      }
+    }
+  }
+}

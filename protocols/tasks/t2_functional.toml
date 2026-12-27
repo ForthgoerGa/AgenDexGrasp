@@ -1,0 +1,9 @@
+task_id = "T2"
+name = "functional_grasping"
+status = "protocol_defined"
+default_track = "G1"
+min_lift_m = 0.10
+min_clearance_m = 0.10
+hold_s = 1.0
+require_functional_zone_unobstructed = true
+rejected_counterexamples = ["blocked_aperture", "locked_mechanism"]
