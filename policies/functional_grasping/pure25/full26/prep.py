@@ -5,7 +5,7 @@ import release,inputs,trimesh,json
 from concurrent.futures import ProcessPoolExecutor
 release.verify()
 release.roster()
-assert release.sha(release.LOCK)=='4ef78ee1fb049070c14099341c36f3a0a43bc4f2df3c6eace72ab91fc494addc'
+assert release.sha(release.LOCK)=='05585de7ca4a65a2b1013d02dd64cb053a185eb3d5bef07ad0c1241063636df6'
 # Same geometry sampling and pose seeds, one cache shared across hands.
 for split,total in [('test',2000),('train',8000)]:
  inputs.rows=inputs.panel(split)

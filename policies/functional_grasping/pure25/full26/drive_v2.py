@@ -18,7 +18,7 @@ def run():
  monitor=(D/'run.lock').open('a')
  fcntl.flock(monitor,fcntl.LOCK_EX|fcntl.LOCK_NB)
  m=release.verify()
- assert release.sha(release.LOCK)=='4ef78ee1fb049070c14099341c36f3a0a43bc4f2df3c6eace72ab91fc494addc'
+ assert release.sha(release.LOCK)=='05585de7ca4a65a2b1013d02dd64cb053a185eb3d5bef07ad0c1241063636df6'
  release.roster()
  counts={'train':8000,'test':2000}
  protocol=dict(parent=release.sha(release.LOCK),hands=m['hands'],counts=counts,

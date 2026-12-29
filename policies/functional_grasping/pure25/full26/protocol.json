@@ -1,5 +1,5 @@
 {
-  "parent": "4ef78ee1fb049070c14099341c36f3a0a43bc4f2df3c6eace72ab91fc494addc",
+  "parent": "05585de7ca4a65a2b1013d02dd64cb053a185eb3d5bef07ad0c1241063636df6",
   "hands": {
     "XHand": {
       "policy": "five_agent",
@@ -23,8 +23,8 @@
   },
   "files": {
     "multi.py": "3b9691a748d2f85313b3cbf26438cf027a7c102d10f6084ee0ae2a5595517a2f",
-    "prep.py": "0f9352f02605e5c9f312a6fe9c728c0fbb7248f85532f432faa649129152621b",
-    "drive.py": "be973f8a042c492fa6a96c39f20294849cf81fa900c5f60527748c59f6e4c026"
+    "prep.py": "628bfab043fb755061f630d98489b9103f072c9426b4e343ea5a714f733a8898",
+    "drive.py": "b86ee1932b7d57fa4e29f42dcbb699eb481661397be94e2a82e80a14da683e99"
   },
   "seed": 426033,
   "metric": "wins / all reset-valid episodes whose predicted working direction agrees in sign with reference, irrespective of outcome",

@@ -10,6 +10,7 @@ def sha(path):
  return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def files():
  names='release.py evaluate.py audit.py stats.py agent.py worker.py inputs.py rawpool.py scene.py motor.py physics_start.py physics.kit rig.py kit.sh python.sh launch.sh policy.py arm.py pads.py features.py geom.py grip20_shape.py judge.py axis.npz bound.npz fit.py n0645.py n0705.py n0725.py pinch.py segment.py four_agent.py five_agent.py six_agent.py seven_agent.py eight_agent.py'.split()
+ names.extend(sorted(str(p) for p in Path('v424').rglob('*') if p.is_file() and p.suffix in ('.py','.json','.npz')))
  src='../../../cross_a077_tri/'
  names+=[src+s for s in ['tri.json','code/a055.json','fit/rig0.pkl','fit/rig8.pkl','fit/rig16.pkl']]
  names.extend(['../../../fg_roles_v2/judge.py',str(VERSION)])

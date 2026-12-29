@@ -10,7 +10,7 @@ class Planner:
         self.budget = settings['budget']
         self.policy = import_module(settings['policy']).Planner(h, spec, tpl)
 
-    def choose(self, pc, env, q, budget=None):
+    def choose(self, pc, env, q, budget=None, *, text=None, command=None):
         if budget is not None and budget != self.budget:
             raise ValueError('wrong budget for frozen policy')
-        return self.policy.choose(pc, env, q, self.budget)
+        return self.policy.choose(pc, env, q, self.budget, text=text, command=command)
