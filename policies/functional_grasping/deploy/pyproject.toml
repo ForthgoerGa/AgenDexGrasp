@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "functional-grasp-v427"
+version = "4.27.0"
+description = "Functional Grasp v427 closed-loop policy for xArm7 and three right hands"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[tool.setuptools]
+packages = ["fg427"]
+
+[tool.setuptools.package-data]
+fg427 = [
+    "runtime.json", "config/*.json", "cross_a077_tri/*.json", "cross_a077_tri/code/*.json",
+    "_engine/*.py", "_engine/*.npz", "_engine/*.json", "_engine/*.kit",
+    "_engine/v424/*.py", "_engine/v424/*.json", "_engine/v424/trees/*.npz",
+    "_engine/v426/*.py", "_engine/v427/*.py",
+]

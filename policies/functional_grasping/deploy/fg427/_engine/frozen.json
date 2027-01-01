@@ -1,0 +1,16 @@
+{
+  "hands": {
+    "XHand": {
+      "policy": "five_agent",
+      "budget": 232
+    },
+    "Shadow": {
+      "policy": "six_agent",
+      "budget": 174
+    },
+    "Wuji": {
+      "policy": "four_agent",
+      "budget": 108
+    }
+  }
+}

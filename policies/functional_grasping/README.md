@@ -12,6 +12,8 @@ Each frozen policy must contact the grasp region and leave the functional region
 
 ## Optional staged pickup
 
+[Functional Grasp v427](WRAP_v427.md) adds local support under a tool, agreement on which finger joins after lift, and modeled load checks. Use the [deployment adapter](deploy/README.md) for read-only previews and guarded robot integration. Its default screen can abstain.
+
 [Functional Grasp v426](WRAP_v426.md) adds a tabletop hook, a lift-triggered secondary squeeze and an independent contact-based sequence test for XHand, Wuji and Shadow. Import `v426.Planner` to opt in. The frozen benchmark above continues to use its existing entry point.
 
 ## Verify the files and run the judge self-test
