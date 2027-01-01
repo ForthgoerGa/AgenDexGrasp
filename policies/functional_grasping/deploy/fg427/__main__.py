@@ -6,7 +6,8 @@ from pathlib import Path
 import sys
 import numpy as np
 from . import HANDS, Site, Plan, NoPlan, example, load_json, __version__
-from .configuration import check, request
+from .configuration import check, request, site_digest
+from .recording import verify_capture
 from .bridge import inspect_pair
 from .checks import read_snapshot, verify_runtime
 from .gates import SCREENS, sha
@@ -25,6 +26,9 @@ def main():
     p.add_argument("--request", required=True, type=Path)
     p.add_argument("--frame", required=True, choices=["camera", "world"])
     p.add_argument("--site", type=Path)
+    p.add_argument(
+        "--metadata", type=Path, help="Capture metadata to verify before planning"
+    )
     p.add_argument("--screen", choices=SCREENS, default="under")
     p.add_argument("--check-only", action="store_true")
     p.add_argument("--out", type=Path)
@@ -48,8 +52,22 @@ def main():
     xyz, raw_q = read_snapshot(args.input)
     q = site.check_q(raw_q, initial=True)
     pc = site.cloud(xyz, frame=args.frame, initial=True)
+    meta = args.metadata
+    if (
+        args.input.name == "input.npz"
+        and args.input.with_name("metadata.json").exists()
+    ):
+        original = args.input.with_name("metadata.json")
+        check(
+            meta is None or meta.resolve() == original.resolve(), "conflicting metadata"
+        )
+        meta = original
+    if meta is not None:
+        verify_capture(load_json(meta), site, args.frame, pc, q, len(xyz))
     report = dict(
         hand=site.hand,
+        capture_matched=meta is not None,
+        site_sha256=site_digest(site.cfg),
         version=427,
         screen=args.screen,
         request=req,

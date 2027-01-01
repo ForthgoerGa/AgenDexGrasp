@@ -117,7 +117,7 @@ class XArm7IO:
         if type(code) is not int or code != 0 or time.monotonic() >= deadline:
             return False
         return (
-            self.permitted() is True
+            self._enabled(deadline)
             and self.send_hand(hand, deadline) is True
             and time.monotonic() <= deadline
         )

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>功能抓取 · 只读预演</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0c151d;--card:#12212d;--text:#e8f0f3;--quiet:#a2b9c6;--mint:#63e8c1;--orange:#ffb760;--line:#2c4353;--blue:#8db8ff;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--line)}
+header>div,main,footer{width:min(1220px,94%);margin:auto}
+header>div,.row,.buttons,.events,.status,.legend,.end,.titles{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header>div{padding:16px 0;gap:18px}
+.brand{font-size:18px;font-weight:650;letter-spacing:-.3px}
+.brand svg{vertical-align:-4px;margin-right:9px;color:var(--mint)}
+.version{font:13px ui-monospace,monospace;color:var(--quiet)}
+.status{color:var(--mint);font-weight:550;gap:6px}
+.status:before{content:"";width:7px;height:7px;background:currentColor;border-radius:50%}
+header .status,.end{margin-left:auto}
+.titles{justify-content:space-between;padding:24px 0 20px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(24px,3.4vw,35px);line-height:1.3;letter-spacing:-.8px;overflow-wrap:anywhere}
+h2{font-size:18px;letter-spacing:-.3px}
+h3{font-weight:600;font-size:15px}
+.sub{margin-top:6px;color:var(--quiet)}
+small,.sub,.legend,footer,button,select,.note{font-size:13px}
+small,.legend,footer,.note{color:var(--quiet)}
+.phone{display:none}
+.label{border:1px solid color-mix(in srgb,currentColor 43%,transparent);font-weight:550;padding:6px 12px;border-radius:7px;color:var(--mint);background:#122c2b}
+.declined{color:var(--orange);background:#30261c}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(350px,1fr);gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;min-width:0}
+.pad{padding:19px 22px}
+.row{justify-content:space-between;gap:8px}
+.buttons{gap:5px}
+button,select{font-family:inherit;color:var(--text);background:#182d3d;border:1px solid #385465;border-radius:7px;padding:6px 12px;cursor:pointer}
+button:hover,button.on{border-color:var(--mint);color:var(--mint)}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
+canvas{width:100%;display:block}
+#xyz{height:315px;cursor:grab;touch-action:none;background:#101f2a}
+#xyz:active{cursor:grabbing}
+.legend{gap:14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--orange)}
+i.other{background:#89a9cd}
+i.light{background:var(--mint)}
+i.heavy{background:var(--blue)}
+#fig{padding:14px 22px 17px;border-top:1px solid var(--line)}
+#span{color:var(--orange)}
+#zoom{white-space:nowrap}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 0 15px}
+.metrics strong{font-size:22px;display:block;font-weight:600;overflow-wrap:anywhere}
+.metrics b{font:600 21px ui-monospace,monospace;display:block}
+#primary{color:var(--mint)}
+.sep{padding:14px 0;border-top:1px solid var(--line)}
+.events{gap:12px 22px;margin:8px 0 3px}
+.events span{color:var(--quiet);font-size:13px}
+.events b{display:block;color:var(--text);font:600 16px/1.55 ui-monospace,monospace}
+.events span:last-child b{color:var(--mint)}
+.desc{background:#192c3b;padding:11px 14px;border-radius:7px;color:#c2d6df;font-size:13px}
+#motion{margin-top:16px}
+#angles{height:182px;margin:12px 0 3px}
+#joint{max-width:100%;min-width:200px}
+#sample{display:block;margin:7px 18px 10px 56px;width:calc(100% - 74px);accent-color:var(--orange);cursor:pointer}
+#position{font-size:14px;color:var(--orange)}
+#phase{margin-top:7px;color:#bcdae4;display:flex;flex-wrap:wrap;gap:6px 20px}
+#phase span{font-size:14px}
+#phase span:first-child{color:var(--mint)}
+#phase span+span{color:var(--blue)}
+#jump{gap:8px}
+#jump button{font-size:12px;padding:4px 9px}
+#clock{font-size:13px;color:var(--quiet)}
+.foot{padding-top:14px;border-top:1px solid var(--line);margin-top:10px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:13px}
+td,th{padding:8px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--quiet)}
+td:first-child,th:first-child{text-align:left}
+details{margin-top:16px}
+summary{cursor:pointer;color:var(--mint)}
+.scroll{overflow:auto;margin-top:10px}
+footer{display:flex;gap:6px 18px;justify-content:space-between;padding:18px 0 32px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media(max-width:890px){.grid{grid-template-columns:1fr}#xyz{height:295px}.pad{padding:16px}.brand{font-size:15px}.legend{gap:8px 15px}.titles{padding:18px 0}header>div{gap:8px}.version{font-size:11px}}
+@media(max-width:580px){header>div{padding:12px 0}.brand svg{width:19px;margin-right:5px}header .status{font-size:12px}#xyz{height:234px}#fig{padding:12px 15px}#joint{width:100%;margin-top:5px}.version{display:none}.end{margin-left:0}.label{font-size:13px}button{padding:6px 10px}.events{gap:8px 17px}h2{font-size:17px}.metrics strong{font-size:19px}#angles{height:164px}.row{gap:6px}.titles{gap:12px}}
+</style>
+</head>
+<body>
+<header><div>
+<span class="brand"><svg width="24" height="23" viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M3 3v9a10 10 0 0 0 20 0V5M10 2v10m6-9v9"/></svg>AgenDexGrasp</span>
+<span class="version">FUNCTIONAL GRASP　/　v427</span><span class="status">只读预演 · 无设备输出</span>
+</div></header>
+<main>
+<div class="titles"><div><h1 id="instruction"></h1><p class="sub" id="subtitle"></p></div><span class="label" id="state"></span></div>
+<div class="grid">
+<section class="tile">
+<div class="row pad"><h2>目标区域</h2><div class="buttons"><button id="iso" class="on">轴测</button><button id="top">俯视</button><button id="side">侧视</button></div></div>
+<canvas id="xyz" tabindex="0" aria-label="分割点云。拖动或按方向键旋转，按 Home 复位"></canvas>
+<div id="fig"><div class="row"><div class="legend"><span><i></i>预测区域</span><span><i class="other"></i>其余点</span></div><small id="zoom">拖动或用方向键旋转</small></div>
+<div class="row" style="margin-top:8px"><strong id="span"></strong><small id="scale"></small></div></div>
+</section>
+<section class="tile pad">
+<div class="row"><h2 id="eventTitle">补握时序</h2><small id="plan"></small></div>
+<div id="statusArea"></div><p class="desc" id="context"></p>
+</section></div>
+<section id="motion" class="tile pad" hidden>
+<div class="row"><div><h2>关节位置参考</h2><div class="legend"><span><i class="light"></i>150 g 重建</span><span><i class="heavy"></i>495 g 重建</span><span>虚线标记离桌时刻</span></div></div>
+<select id="joint" aria-label="选择策略关节"></select></div>
+<canvas id="angles" aria-label="两条模拟关节参考随控制拍变化，纵轴为度"></canvas>
+<input type="range" min="0" value="0" step="1" id="sample" aria-label="沿模拟时间查看两条参考">
+<div class="row"><div><output id="position" for="sample"></output>　<span id="clock"></span></div><div class="buttons" id="jump"></div></div>
+<div id="phase" aria-live="polite"></div>
+<div class="row foot"><small id="summary"></small><small>图中每 3 拍采样，保留离桌和补握时刻。峰值按完整路径计算。</small></div>
+<details><summary>查看所有关节的速度和加速度峰值</summary><div class="scroll"><table><thead><tr>
+<th>驱动名</th><th>150 g · rad/s</th><th>495 g · rad/s</th><th>150 g · rad/s²</th><th>495 g · rad/s²</th></tr></thead><tbody id="tbody"></tbody></table></div></details>
+</section>
+</main>
+<footer><span id="key"></span><span>点云来自规划起点。接触与离桌为模拟预测，真机抓握结果未知。</span></footer>
+<script id="record" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+(()=>{
+const d=JSON.parse(document.getElementById('record').textContent), $=id=>document.getElementById(id);
+const finger=['拇指','食指','中指','无名指','小指'], role={handle:'手柄',work:'工作端',left:'左端',middle:'中段',right:'右端'};
+const el=(type,parent,value,cls)=>{let x=document.createElement(type);parent.appendChild(x);if(value!==undefined)x.textContent=value;if(cls)x.className=cls;return x};
+$('instruction').textContent=d.instruction;
+$('subtitle').textContent='xArm7 × '+d.hand+'　/　'+role[d.region]+' · '+(d.mode==='wrap'?'包握':'捏取')+'　/　筛选 '+d.screen;
+$('state').textContent=d.active?'两次预演通过 · 待现场审核':'已拒绝 · 无动作';
+if(!d.active)$('state').classList.add('declined');
+$('plan').textContent=d.name?'候选 '+d.name:'无候选';
+$('key').textContent=(d.calibrated?'现场配置':'未签核配置')+'　·　点云 SHA-256 '+d.xyz_sha256.slice(0,12);
+$('span').textContent=d.selected.toLocaleString('en-US')+' / 8,192 点　·　轴向 '+d.interval.map(v=>(v*100).toFixed(0)+'%').join(' – ');
+$('scale').textContent='主轴长度 '+d.length_mm+' mm';
+const status=$('statusArea'),facts=el('div',status,undefined,'metrics');
+const metric=(name,value,id)=>{const cell=el('div',facts);el('small',cell,name);let b=el('strong',cell,value);b.id=id};
+if(d.active){
+ metric('主指',finger[d.primary],'primary');
+ metric('两次预演均承重的辅助指',d.same.map(i=>finger[i]).join('、'),'assist');
+ for(const c of d.checks){
+   let line=el('section',status,undefined,'sep');
+   let head=el('div',line,undefined,'row');el('h3',head,c.grams+' g 重建');
+   el('small',head,'压桌峰值 '+c.desk.toFixed(2)+' N');
+   let events=el('div',line,undefined,'events');
+   const add=(tag,value)=>el('b',el('span',events,tag),value);
+   add('离桌拍',c.off);add('反馈触发拍',c.controller);
+   for(const [j,offset] of c.assist)add(finger[j]+'承重','+'+Math.round(1000*offset/120)+' ms');
+   el('small',line,'保持漂移 '+c.drift.toFixed(2)+' mm　·　转角 '+c.turn.toFixed(2)+'°');
+ }
+ $('context').textContent='按 120 Hz 仿真计算，补握时间从离桌起算。区域方向'+((d.region==='work'||d.region==='handle')?'投票置信度为 '+(100*d.confidence).toFixed(1)+'%，请核对橙色区域。':'按几何分段确定，请核对橙色区域。');
+ $('motion').hidden=false;
+}else{
+ $('eventTitle').textContent='本次预演未放行';
+ metric('筛选条件',d.screen,'gate');
+ metric('候选等级',d.level===null?'—':d.level+' / 5','level');
+ const line=el('section',status,undefined,'sep');
+ const why=d.reason==='region_confidence'?'抓取区域的方向置信度未达到现场设置。':
+  d.reason==='screen'?'候选未通过所选接触、支撑或补握条件。':'未找到合格的动作。';
+ el('h3',line,why);el('p',line,'未生成关节预演路径。','sub');
+ $('context').textContent='检查目标是否完整、遮挡是否严重以及预测区域是否与指令一致。确认手眼标定、桌面高度和关节零点后重新采集。';
+}
+const cloud=d.cloud,can=$('xyz'),chart=$('angles'),axis=d.axis;
+let yaw=Math.atan2(axis[1],axis[0]), pitch=.55;
+while(yaw>Math.PI/2)yaw-=Math.PI;
+while(yaw< -Math.PI/2)yaw+=Math.PI;
+const baseYaw=yaw;
+const center=[0,1,2].map(i=>{let xs=cloud.map(q=>q[i]);return (Math.min(...xs)+Math.max(...xs))/2});
+const dimensions=canvas=>{
+ const w=canvas.clientWidth,h=canvas.clientHeight,r=Math.min(window.devicePixelRatio||1,2);
+ canvas.width=Math.round(w*r);canvas.height=Math.round(h*r);
+ const g=canvas.getContext('2d');g.setTransform(r,0,0,r,0,0);g.font='12px system-ui';return [g,w,h];
+};
+function drawCloud(){
+ const [g,w,h]=dimensions(can),co=Math.cos(yaw),si=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+ if(w<80||h<80)return;
+ const project=([x,y,z,mask])=>{
+  x-=center[0];y-=center[1];z-=center[2];
+  const a=x*co+y*si,b=-x*si+y*co;
+  return [a,-z*cp-b*sp,z*sp-b*cp,mask];
+ };
+ const scene=cloud.map(project).sort((a,b)=>a[2]-b[2]);
+ const ext=i=>Math.max(...scene.map(p=>Math.abs(p[i])));
+ const scale=Math.min((w-52)/(2*ext(0)),(h-72)/(2*ext(1))),dep=Math.max(1,ext(2));
+ const toScreen=a=>[w/2+a[0]*scale,h/2-5+a[1]*scale];
+ g.strokeStyle='#284052';g.lineWidth=.7;
+ const grid=scale*10>28?10:20,lim=Math.ceil(Math.max(w,h)/scale/grid)*grid*2;
+ function line(a,b){g.beginPath();g.moveTo(...a);g.lineTo(...b);g.stroke()}
+ for(let i=-lim;i<=lim;i+=grid){
+    const p=(x,y)=>toScreen(project([center[0]+x,center[1]+y,0]));
+    line(p(i,-lim),p(i,lim));line(p(-lim,i),p(lim,i));
+ }
+ const dot=Math.max(1,Math.min(2.4,scale*.62));
+ for(const a of scene){
+   const [x,y]=toScreen(a);
+   g.globalAlpha=.65+.34*a[2]/dep;g.fillStyle=a[3]?'#ffb760':'#89a9cd';
+   g.beginPath();g.arc(x,y,dot,0,2*Math.PI);g.fill();
+ }
+ g.globalAlpha=1;g.strokeStyle='#d8e8ef';g.fillStyle='#c2d6df';g.lineWidth=1.4;
+ const n=[1,2,5,10,20,50,100].filter(v=>scale*v<w*.19).pop()||1;
+ line([17,h-18],[17+n*scale,h-18]);for(const x of [17,17+n*scale])line([x,h-22],[x,h-14]);
+ g.fillText(n+' mm',23+n*scale,h-14);
+ const ax=[[co,si*sp,'#f8a58b','X'],[si,-co*sp,'#76e5bb','Y'],[0,-cp,'#94c0ff','Z']];
+ for(const [x,y,color,name] of ax){
+   if(Math.hypot(x,y)<.1)continue;
+   g.strokeStyle=color;g.fillStyle=color;
+   line([w-47,h-39],[w-47+22*x,h-39+22*y]);g.fillText(name,w-51+30*x,h-35+30*y)
+ }
+}
+const pose=(mode)=>{
+ yaw=mode==='top'?0:baseYaw;pitch=mode==='top'?Math.PI/2:mode==='side'?0:.55;
+ for(const button of document.querySelectorAll('button'))button.classList.toggle('on',button.id===mode);
+ drawCloud()
+};
+for(const k of ['iso','top','side'])$(k).onclick=()=>pose(k);
+const turn=(a,b)=>{
+ yaw+=a;pitch=Math.max(-Math.PI/2,Math.min(Math.PI/2,pitch+b));
+ for(const button of document.querySelectorAll('button'))button.classList.remove('on');
+ drawCloud();
+};
+let drag=null;
+can.onpointerdown=e=>{can.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};
+can.onpointermove=e=>{if(!drag)return;turn((e.clientX-drag[0])*.008,(e.clientY-drag[1])*.008);drag=[e.clientX,e.clientY]};
+can.onpointerup=can.onpointercancel=can.onlostpointercapture=()=>{drag=null};
+can.onkeydown=e=>{const step={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,.12],ArrowDown:[0,-.12]}[e.key];if(step){turn(...step);e.preventDefault()}else if(e.key==='Home'){pose('iso');e.preventDefault()}};
+function drawAngles(){
+ if(!d.active)return;
+ const [g,w,h]=dimensions(chart),j=+$('joint').value;
+ const path=d.angles.map(p=>p.map(q=>q[j])),lo=Math.min(...path.flat()),hi=Math.max(...path.flat());
+ const range=Math.max(hi-lo,.5),x=t=>56+(w-74)*t/479,y=a=>12+(h-42)*(.5+(.5*(lo+hi)-a)/range);
+ g.lineWidth=1;g.strokeStyle='#314957';g.fillStyle='#a2b9c6';g.textAlign='right';
+ for(let n=0;n<=4;n++){
+    const p=12+(h-42)*n/4;
+    g.fillText(((hi+lo)/2+range*(.5-n/4)).toFixed(1)+'°',48,p+4);
+    g.beginPath();g.moveTo(56,p);g.lineTo(w-18,p);g.stroke();
+ }
+ g.textAlign='center';
+ for(let t of [0,120,240,360,479])g.fillText(String(t),x(t),h-7);
+ for(const k of [0,1]){
+    g.strokeStyle=k?'#8db8ff':'#63e8c1';g.lineWidth=1;
+    const px=x(d.checks[k].off);g.setLineDash([3,4]);
+    g.beginPath();g.moveTo(px,8);g.lineTo(px,h-26);g.stroke();
+    g.lineWidth=k?1.8:2.6;g.setLineDash(k?[5,5]:[]);
+    g.beginPath();path[k].forEach((p,i)=>g.lineTo(x(d.ticks[i]),y(p)));g.stroke();g.setLineDash([]);
+ }
+ const i=+$('sample').value, t=d.ticks[i];
+ $('position').textContent='第 '+t+' 拍 · '+(t/120).toFixed(3)+' s';
+ $('clock').textContent='预演 120 Hz　/　现场参考 '+(1/d.period_s).toFixed(1)+' Hz';
+ $('sample').setAttribute('aria-valuetext',$('position').textContent);
+ $('phase').replaceChildren();
+ g.beginPath();g.lineWidth=1.3;g.moveTo(x(t),8);g.lineTo(x(t),h-27);g.strokeStyle='#ffb760';g.stroke();
+ for(const [k,c] of d.checks.entries()){
+   const q=path[k][i],when=c.assist.filter(([f,lag])=>c.off+lag<=t).map(([f])=>finger[f]);
+   const state=t<c.off?'离桌前':when.length?'已开始补握 · '+when.join('、'):'离桌后 · 等待补握';
+   el('span',$('phase'),c.grams+' g　'+q.toFixed(2)+'°　'+state);
+   g.fillStyle=k?'#8db8ff':'#63e8c1';g.beginPath();g.arc(x(t),y(q),k?3:5,0,2*Math.PI);g.fill()
+ }
+ const peak=a=>Math.max(a[0][j],a[1][j]).toFixed(2);
+ $('summary').textContent='控制拍 0 – 479　·　速度峰值 '+peak(d.speed)+' rad/s　·　加速度峰值 '+peak(d.accel)+' rad/s²';
+}
+if(d.active){
+ d.names.forEach((name,j)=>{
+    const o=el('option',$('joint'),(j<7?'机械臂　':'手部　')+name);o.value=j;
+    const tr=el('tr',$('tbody'));el('td',tr,d.drivers[j]);for(const s of [...d.speed,...d.accel])el('td',tr,s[j].toFixed(3));
+ });
+ const travel=d.names.map((_,j)=>j<7?-1:Math.abs(d.angles[0].at(-1)[j]-d.angles[0][0][j]));
+ const sample=$('sample');
+ sample.max=d.ticks.length-1;
+ sample.value=d.ticks.indexOf(d.checks[0].off);
+ sample.oninput=drawAngles;
+ function go(label,t){
+   const b=el('button',$('jump'),label+' · '+t);
+   b.onclick=()=>{sample.value=d.ticks.indexOf(t);drawAngles()};
+ }
+ for(const c of d.checks){
+   go(c.grams+' g 离桌',c.off);
+   for(const [j,lag] of c.assist)go(c.grams+' g '+finger[j]+'补握',c.off+lag);
+ }
+ $('joint').value=travel.indexOf(Math.max(...travel));$('joint').onchange=drawAngles;
+}
+function render(){drawCloud();drawAngles()}
+window.addEventListener('resize',render);
+render();
+})();
+</script>
+</body>
+</html>

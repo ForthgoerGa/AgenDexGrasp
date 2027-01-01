@@ -52,7 +52,14 @@ def assemble(assets, target):
         dest.write_bytes(data)
     shutil.copy2(manifest, target / "fg427")
     shutil.copy2(ROOT.parents[1] / "LICENSE", target)
-    for path in ("pyproject.toml", "read_only.py", "requirements-isaacsim.txt", "README.md"):
+    for path in (
+        "pyproject.toml",
+        "read_only.py",
+        "preview_page.py",
+        "preview_template.html",
+        "requirements-isaacsim.txt",
+        "README.md",
+    ):
         shutil.copy2(DEPLOY / path, target)
     print(f"Checked and staged {len(sources)} files in {target}")
 

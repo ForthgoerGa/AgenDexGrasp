@@ -6,13 +6,15 @@ from pathlib import Path
 import time
 import numpy as np
 from .bridge import _read
-from .configuration import Site, check
+from .configuration import Site, check, site_digest
 from .gates import sha
 
 
 def capture(io, config, directory):
     """Write one snapshot in the frame supplied by the tracker, with an audit record."""
     site = Site(config)
+    if hasattr(io, "site"):
+        check(io.site.cfg == site.cfg, "reader and capture site differ")
     obs, q = _read(io, site)
     q = site.check_q(q, initial=True)
     cloud = site.cloud(obs.xyz, frame=obs.frame, initial=True)
@@ -21,6 +23,7 @@ def capture(io, config, directory):
         hand=site.hand,
         frame=obs.frame,
         calibration_id=site.cfg["calibration_id"],
+        site_sha256=site_digest(site.cfg),
         target_id=obs.target_id,
         cloud_time=obs.cloud_time,
         joint_time=obs.joint_time,
@@ -41,10 +44,34 @@ def capture(io, config, directory):
     return report
 
 
+def verify_capture(record, site, frame, cloud, q, raw_count):
+    """Match capture metadata to the normalized input before starting PhysX."""
+    expected = dict(
+        version=427,
+        hand=site.hand,
+        frame=frame,
+        calibration_id=site.cfg["calibration_id"],
+        site_sha256=site_digest(site.cfg),
+        xyz_sha256=sha(cloud),
+        q_sha256=sha(q),
+        joint_order=list(site.names),
+        raw_points=raw_count,
+        output=False,
+        verified_grasp=None,
+    )
+    for key, value in expected.items():
+        check(
+            key in record and type(record[key]) is type(value) and record[key] == value,
+            f"capture mismatch for {key}",
+        )
+
+
 def survey(io, config, *, samples=120):
     """Measure idle input timing. No plan, acknowledgement, motor access or writes."""
     check(type(samples) is int and 2 <= samples <= 3600, "invalid survey length")
     site = Site(config)
+    if hasattr(io, "site"):
+        check(io.site.cfg == site.cfg, "reader and survey site differ")
     before = None
     q_last = None
     start = time.monotonic()

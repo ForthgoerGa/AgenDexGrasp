@@ -4,7 +4,7 @@
   ],
   "files": {
     "__init__.py": "012f2847d2f09e5d423b77c7966bb57b147a106f4089dcdf941eb23e8cee2a32",
-    "__main__.py": "889a5b2c2d57e1eb352d1a0076d706aee70c03a09b77bc227ba66c2e55ba43df",
+    "__main__.py": "f09ae2f8147d92bb14e76bc5218f7d5cd9889196e56f4004432a339619cd7438",
     "_engine/Shadow.npz": "aec1863ff3ef690a0aed3a2c5e88fa6ecbed2b1ea08d3b51295735e6d274b1b0",
     "_engine/Wuji.npz": "3e98b0eb5ff9eec0797e1a1c7fbf9ae555e5ed75380185dd31a0e33b5958b7f5",
     "_engine/XHand.npz": "8d96cb4426194a63514fdb84bcb36c38b764fa7448b73691b2bcef66aa06735f",
@@ -112,7 +112,7 @@
     "_engine/v427/search.py": "e2022558568a5e171d78f91ce096545d4426db59394c8a15dd4ef9acf878cea3",
     "_engine/v427/seat.py": "9acc24287a0316272872b30d83ca50eb486fd3877fad977edd0088e2e04833fc",
     "_engine/v427/tripod.py": "4755e5b26cdc21c8f2f4316cfd1149b4b73ea7d8dde31a05a9c08ab2f8d06685",
-    "bridge.py": "06c0236474b11dbb4b5ea58f3ad497abd3a64c9186c36c005acae9ade10b9a32",
+    "bridge.py": "06bdc3eab3dcf3959986c8e8099b5b0ff867b2406306a81cab5333427440f789",
     "checks.py": "f8398f0d20325039610d336a8ce86be4e5ebadb4a245a0405232d5839322b625",
     "client.py": "23f72a0c73d8e16016f85caf909b5409ac55b1473fffed66bcd2db5d4fcdc4e6",
     "config/Shadow.example.json": "b7bef1df4797460585a0afd787d33d15fcea9222a32fcd79d85e8bad6997842a",
@@ -121,15 +121,15 @@
     "config/Wuji.model.json": "19977c057ccf7892a56b86f6f355c3078fb410eef5d82e90359a2c7a01ea6168",
     "config/XHand.example.json": "d5ac3ea2c8001fad11252a753cfa471d7264d9627eb22692c1f83bfc5a8007d6",
     "config/XHand.model.json": "aa5a8f9e3135a33736a80540dbe33aaba7c5f59ed5185a15d2f982a5c521e8e6",
-    "configuration.py": "3b01fe6c06b68b9c7650b86b16c33a75f92d29ec9a83e89492b68d8ff7fe14e3",
+    "configuration.py": "27373b511b55b0d634db6803e5a728ded20270ff17e081647494ca17e772528f",
     "cross_a077_tri/code/a055.json": "4b5b5a309c5461c6cbb1c3fd12941409bca904a99e5b85e2f2664267f852e290",
     "cross_a077_tri/tri.json": "f7cabcdc52d4ef40a1ec1723708572ebc2a3690c036f9e1210a3adbc4644ce65",
     "depth.py": "763dcb1044063cf0912e9c9aed8241a8116b036539e251a306c7ec08f61bdbbd",
     "gates.py": "99f5ab83591cac35599202907edf71ff0905cb4f15969e07aebded76f3304b64",
-    "recording.py": "382a2d448eacc15994a0f0b854b561cc80abaa30dcc2711e3454d5d2d9017708",
+    "recording.py": "2295f84816155d459771c487d13236658ae1e13498facd6734ef5d7a3223973e",
     "wire.py": "a3c4ba72da09300ac5381ff6c5c527f463329b76c26035847235e8ac40a0d22b",
     "worker.py": "cb2b7b134270473495f3dc4d16f898da7345ed53a9a8d9975f02532aae64b6e3",
-    "xarm7.py": "e205a6d4c8031c75005fc9d58bcada0ffbc8406fa8925a3f48de638bce4dc27a"
+    "xarm7.py": "b3182db0aba7fbdddf8dbb7e9eb5d4ceace4656843ce97a2ca756f7a00a9a004"
   },
   "protocol_sha256": "2f94c7f658846bb94de4f7775cb30b987769178782e203715eb4b4288c3d5bf2",
   "version": "4.27.0"

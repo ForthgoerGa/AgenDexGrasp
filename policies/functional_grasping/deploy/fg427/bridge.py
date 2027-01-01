@@ -25,6 +25,7 @@ class Observation:
 class RobotIO(Protocol):
     def read(self) -> Observation: ...
     def permitted(self) -> bool: ...
+    def approve_preview(self, paths: np.ndarray, period: float) -> bool: ...
     def send(self, positions: dict[str, float], deadline: float) -> bool: ...
     def hold(self, positions: dict[str, float], deadline: float) -> bool: ...
     def stop(self, reason: str) -> None: ...
@@ -286,15 +287,22 @@ def run(
         check(
             all(
                 callable(getattr(io, k, None))
-                for k in ("read", "permitted", "send", "hold", "stop")
+                for k in (
+                    "read",
+                    "permitted",
+                    "approve_preview",
+                    "send",
+                    "hold",
+                    "stop",
+                )
             ),
             "incomplete driver",
         )
         if hasattr(io, "allow_output"):
             check(io.allow_output is True, "adapter is read-only")
         check(io.permitted() is True, "driver interlock")
-        if hasattr(io, "site"):
-            check(io.site.cfg == site.cfg, "driver and planner site differ")
+    if hasattr(io, "site"):
+        check(io.site.cfg == site.cfg, "driver and planner site differ")
     initial, q0 = _read(io, site)
     try:
         plan = Plan(
@@ -337,11 +345,10 @@ def run(
         if not enable_output:
             return report
         try:
-            if hasattr(io, "approve_preview"):
-                check(
-                    io.approve_preview(plan.previews.copy(), site.period) is True,
-                    "site preflight declined",
-                )
+            check(
+                io.approve_preview(plan.previews.copy(), site.period) is True,
+                "site preflight declined",
+            )
             plan.channel.settimeout(site.period)
             final, measured, fresh = _drive(io, plan, initial)
         except BaseException as exc:

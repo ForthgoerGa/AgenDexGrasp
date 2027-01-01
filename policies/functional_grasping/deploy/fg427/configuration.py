@@ -32,6 +32,14 @@ def check(ok, label):
         raise ValueError(label)
 
 
+def site_digest(cfg):
+    """Identify every setting, even for commissioning files without an ID."""
+    normalized = json.dumps(
+        cfg, sort_keys=True, ensure_ascii=True, allow_nan=False, separators=(",", ":")
+    )
+    return hashlib.sha256(normalized.encode("ascii")).hexdigest()
+
+
 def number(x, key):
     check(type(x) in (int, float) and math.isfinite(x), key)
     return float(x)
